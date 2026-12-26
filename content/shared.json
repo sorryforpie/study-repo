@@ -1,0 +1,4488 @@
+{
+  "ect/selection": [
+    "depression/ect/rank",
+    "depression/ect/response",
+    "medical/catatonia/definitive",
+    "ocd/stimulation/ect",
+    "medical/catatonia-care/ect"
+  ],
+  "ect/placement": [
+    "depression/ect/first",
+    "depression/ect/second",
+    "depression/ect/trade",
+    "neuroscience/embryology/planum"
+  ],
+  "ect/medication": [
+    "depression/ect/meds",
+    "stabilizers/valproate-interactions/other"
+  ],
+  "ect/recovery": [
+    "depression/ect/medical",
+    "depression/ect/cognition"
+  ],
+  "ect/continuation": [
+    "depression/ect/course",
+    "depression/ect/recurrence",
+    "depression/ect/prevention"
+  ],
+  "ect/magnetic": [
+    "depression/stimulation/place",
+    "depression/stimulation/course",
+    "depression/stimulation/protocol",
+    "depression/stimulation/bilateral",
+    "depression/stimulation/response",
+    "depression/stimulation/pattern",
+    "depression/stimulation/intermittent",
+    "depression/stimulation/continuous",
+    "depression/stimulation/accelerated",
+    "depression/stimulation/mst",
+    "depression/stimulation/ect",
+    "depression/rtms/shape",
+    "depression/rtms/rmt",
+    "depression/rtms/frequency",
+    "depression/rtms/alternative",
+    "depression/rtms/medial",
+    "depression/rtms/course",
+    "depression/rtms/rates",
+    "depression/rtms/maintenance",
+    "depression/rtms/booster",
+    "depression/rtms/combined",
+    "depression/rtms/pain",
+    "depression/rtms/hardware",
+    "depression/rtms/seizure",
+    "depression/neuromodulation/mst-data"
+  ],
+  "ect/other": [
+    "depression/stimulation/tdcs",
+    "depression/stimulation/vns",
+    "depression/stimulation/vns-limits",
+    "depression/stimulation/dbs",
+    "depression/neuromodulation/tdcs-action",
+    "depression/neuromodulation/tdcs-target",
+    "depression/neuromodulation/tdcs-evidence",
+    "depression/neuromodulation/tdcs-safety",
+    "depression/neuromodulation/vns-course",
+    "depression/neuromodulation/vns-voice",
+    "depression/neuromodulation/dbs-circuit",
+    "depression/neuromodulation/dbs-targets",
+    "depression/neuromodulation/dbs-results",
+    "depression/neuromodulation/dbs-risks"
+  ],
+  "psychotherapy/development": [
+    "lifespan/piaget/stages",
+    "lifespan/piaget/permanence",
+    "lifespan/piaget/concrete",
+    "lifespan/piaget/formal",
+    "development/autism-treatment/cbt"
+  ],
+  "psychotherapy/attachment": [
+    "lifespan/attachment/harlow",
+    "lifespan/attachment/pre",
+    "lifespan/attachment/making",
+    "lifespan/attachment/clear",
+    "lifespan/attachment/stranger",
+    "lifespan/attachment/separation",
+    "lifespan/attachment/object",
+    "lifespan/attachment/later",
+    "lifespan/attachment/design",
+    "lifespan/attachment/secure",
+    "lifespan/attachment/resistant",
+    "lifespan/attachment/avoidant",
+    "lifespan/attachment/disorganized",
+    "lifespan/attachment/diagnosis",
+    "personality/psychodynamics/secure",
+    "personality/psychodynamics/preoccupied",
+    "personality/psychodynamics/dismissive",
+    "personality/psychodynamics/fearful",
+    "personality/psychodynamics/variation",
+    "personality/psychodynamics/avoidant"
+  ],
+  "psychotherapy/dbt": [
+    "personality/therapies/balance",
+    "personality/therapies/hierarchy",
+    "personality/therapies/modules",
+    "personality/therapies/format"
+  ],
+  "psychotherapy/mentalization": [
+    "personality/therapy-methods/mentalization",
+    "personality/therapy-methods/compare",
+    "personality/therapy-methods/sequence",
+    "personality/therapy-methods/schema",
+    "personality/therapy-methods/experiential",
+    "personality/therapy-methods/systems",
+    "depression/therapy-phase/act",
+    "depression/therapy-phase/mbct",
+    "depression/comorbidity/metacognitive",
+    "ocd/psychological/mbct"
+  ],
+  "psychotherapy/interviewing": [
+    "substances/assessment/stage",
+    "substances/assessment/prepare",
+    "substances/assessment/maintain",
+    "anxiety/generalized/engagement"
+  ],
+  "psychotherapy/traits": [
+    "personality/dimensional/psy",
+    "personality/dimensional/ant",
+    "personality/dimensional/neg",
+    "personality/dimensional/det",
+    "personality/dimensional/dis",
+    "personality/dimensional/share",
+    "personality/formulation/traits"
+  ],
+  "depression/episode": [
+    "bipolar/diagnosis/one",
+    "bipolar/diagnosis/two",
+    "trauma/adjustment/onset"
+  ],
+  "depression/presentation": [
+    "bipolar/recognition/atypical"
+  ],
+  "depression/features": [
+    "psychosis/catatonia/position",
+    "psychosis/catatonia/resistance",
+    "perinatal/timing/window",
+    "depression/lifestyle/light-dose"
+  ],
+  "depression/persistent": [
+    "depression/therapy-phase/cbasp"
+  ],
+  "depression/irritability": [
+    "development/adhd-course/dmdd",
+    "bipolar/youth/childhood"
+  ],
+  "depression/premenstrual": [
+    "bipolar/cycle/chart"
+  ],
+  "depression/secondary": [
+    "bipolar/induced/steroids"
+  ],
+  "depression/medical": [
+    "depression/stroke/risk",
+    "depression/neurology/ms-care"
+  ],
+  "depression/stroke": [
+    "depression/medical/stroke",
+    "depression/medical/location",
+    "depression/neurology/stroke"
+  ],
+  "depression/burden": [
+    "studies/ace/mental"
+  ],
+  "depression/assessment": [
+    "depression/screening/limit",
+    "bipolar/recognition/mdq"
+  ],
+  "depression/screening": [
+    "depression/assessment/phq-two",
+    "perinatal/screening/disagreement"
+  ],
+  "depression/care": [
+    "depression/monitoring/interval",
+    "professional/collaborative/model",
+    "professional/collaborative/case"
+  ],
+  "depression/safety": [
+    "depression/interactions/transition",
+    "emergencies/suicide/status",
+    "emergencies/suicide/inquiry",
+    "emergencies/suicide/collateral",
+    "emergencies/suicide/contract",
+    "emergencies/suicide/access",
+    "emergencies/suicide/bridge"
+  ],
+  "depression/initial": [
+    "depression/ect/rank",
+    "depression/psychotherapy/first",
+    "professional/choosing/mild"
+  ],
+  "depression/psychotherapy": [
+    "psychotherapy/cbt/activation",
+    "psychotherapy/ipt/focus"
+  ],
+  "depression/therapy-phase": [
+    "depression/maintenance/booster"
+  ],
+  "depression/lifestyle": [
+    "bipolar/depressive-features/seasonal"
+  ],
+  "depression/antidepressants": [
+    "depression/interactions/two-d",
+    "depression/interactions/fluvoxamine"
+  ],
+  "depression/later-lines": [
+    "depression/inadequate-response/maoi",
+    "depression/interactions/maoi-food"
+  ],
+  "depression/selection": [
+    "bipolar/recognition/features",
+    "psychosis/catatonia/contexts"
+  ],
+  "depression/tolerability": [
+    "studies/cipriani/head",
+    "studies/cipriani/certainty",
+    "pharmacology/adverse/baseline",
+    "pharmacology/adverse/underreporting",
+    "pharmacology/adverse/approach",
+    "pharmacology/adverse/early",
+    "pharmacology/safety/host",
+    "pharmacology/safety/exposure"
+  ],
+  "depression/interactions": [
+    "depression/discontinuation/high",
+    "pharmacology/bleeding/mechanism",
+    "pharmacology/bleeding/relative",
+    "pharmacology/combinations/tamoxifen",
+    "pharmacology/combinations/tramadol",
+    "pharmacology/combinations/beta",
+    "pharmacology/cyp/tizanidine"
+  ],
+  "depression/biomarkers": [
+    "depression/inadequate-response/exposure"
+  ],
+  "depression/complementary": [
+    "depression/supplements/omega-risk",
+    "ethics/complementary/explore",
+    "ethics/complementary/limits"
+  ],
+  "depression/supplements": [
+    "depression/complementary/wort-safety"
+  ],
+  "depression/comorbidity": [
+    "anxiety/comorbidity/dual",
+    "depression/complex-mood/priority"
+  ],
+  "depression/anxious-comorbidity": [
+    "trauma/psychotherapy/pe",
+    "ocd/overlap/depression"
+  ],
+  "depression/complex-mood": [
+    "development/adhd-mood/evidence",
+    "personality/borderline/recovery"
+  ],
+  "depression/concurrent-substances": [
+    "substances/alcohol-concurrent/remission",
+    "bipolar/cannabis/evidence",
+    "professional/choosing/alcohol"
+  ],
+  "depression/medical-assessment": [
+    "depression/monitoring/discordance"
+  ],
+  "depression/systemic-illness": [
+    "depression/interactions/nsaid",
+    "depression/monitoring/hepatic",
+    "medical/heart/triage",
+    "medical/heart/mortality",
+    "medical/oncology/team",
+    "medical/oncology/selection"
+  ],
+  "depression/neurology": [
+    "depression/stroke/lability"
+  ],
+  "depression/metabolic-health": [
+    "bipolar/metabolic-criteria/count",
+    "depression/monitoring/metabolic"
+  ],
+  "depression/mood-eating": [
+    "eating/binge/features",
+    "eating/binge-treatment/primary"
+  ],
+  "depression/digital": [
+    "depression/assessment/telehealth"
+  ],
+  "depression/monitoring": [
+    "studies/star-d/thresholds",
+    "assessment/depression-scales/phq",
+    "assessment/depression-scales/remit",
+    "assessment/depression-scales/bands"
+  ],
+  "depression/maintenance": [
+    "depression/care/relapse"
+  ],
+  "depression/discontinuation": [
+    "depression/interactions/transition"
+  ],
+  "depression/inadequate-response": [
+    "studies/star-d/switch",
+    "studies/star-d/sequence",
+    "pharmacology/switching/rima",
+    "studies/star-d/strata",
+    "studies/star-d/analysis"
+  ],
+  "depression/adjuncts": [
+    "depression/monitoring/lithium",
+    "studies/star-d/adjunct",
+    "antipsychotics/partial-agonists/augment",
+    "antipsychotics/partial-agonists/depression",
+    "antipsychotics/cariprazine/interactions"
+  ],
+  "depression/rapid": [
+    "depression/monitoring/ketamine",
+    "bipolar/cannabis/depression"
+  ],
+  "depression/ect": [
+    "ect/stimulus/titration",
+    "ect/continuation/taper",
+    "ect/recovery/mitigate"
+  ],
+  "depression/stimulation": [
+    "ect/magnetic/induction",
+    "depression/rtms/rmt",
+    "depression/rtms/hardware",
+    "ect/magnetic/crest-remission",
+    "ect/magnetic/crest-memory"
+  ],
+  "depression/rtms": [
+    "depression/stimulation/protocol",
+    "depression/stimulation/intermittent"
+  ],
+  "depression/neuromodulation": [
+    "ect/magnetic/mst",
+    "ect/magnetic/trial",
+    "ect/magnetic/reorientation",
+    "ect/other/circuit",
+    "ect/magnetic/crest",
+    "ect/magnetic/crest-response",
+    "ect/magnetic/crest-remission",
+    "ect/magnetic/crest-memory"
+  ],
+  "depression/youth": [
+    "studies/tads/responses",
+    "studies/tads/safety",
+    "studies/tads/arms",
+    "studies/tads/slope"
+  ],
+  "depression/youth-response": [
+    "studies/tads/tordia",
+    "bipolar/youth/family",
+    "studies/tads/adverse",
+    "studies/tads/classification"
+  ],
+  "depression/menopause": [
+    "depression/antidepressants/desvenlafaxine",
+    "bipolar/cycle/menopause"
+  ],
+  "depression/late-life": [
+    "depression/late-treatment/current"
+  ],
+  "depression/late-treatment": [
+    "depression/monitoring/electrolytes",
+    "depression/interactions/older"
+  ],
+  "bipolar/diagnosis": [
+    "depression/episode/threshold",
+    "depression/episode/impact",
+    "depression/episode/polarity"
+  ],
+  "bipolar/phenomenology": [
+    "bipolar/diagnosis/sleep",
+    "sleep/shifts/mood",
+    "depression/lifestyle/wake"
+  ],
+  "bipolar/specifiers": [
+    "depression/features/mix-list",
+    "depression/features/anx-grade",
+    "perinatal/timing/window"
+  ],
+  "bipolar/course": [
+    "studies/step-bd/onset",
+    "studies/step-bd/cohort",
+    "studies/step-bd/stop",
+    "studies/step-bd/functioning"
+  ],
+  "bipolar/recognition": [
+    "perinatal/screening/mdq"
+  ],
+  "bipolar/differential": [
+    "development/adhd-mood/redflags",
+    "personality/borderline/cognition",
+    "psychosis/schizoaffective/independent",
+    "personality/borderline/bipolar"
+  ],
+  "bipolar/induced": [
+    "psychosis/induced/insight"
+  ],
+  "bipolar/suicide": [
+    "depression/safety/crisis"
+  ],
+  "bipolar/principles": [
+    "bipolar/update/long-term"
+  ],
+  "bipolar/psychosocial": [
+    "studies/step-bd/recovery",
+    "psychotherapy/family/bipolar"
+  ],
+  "bipolar/agitation": [
+    "psychosis/movement/restless",
+    "emergencies/agitation-drugs/goal",
+    "emergencies/agitation-drugs/loxapine",
+    "emergencies/agitation-drugs/severe",
+    "antipsychotics/sedating/im",
+    "antipsychotics/sedating/repeat",
+    "antipsychotics/sedating/benzodiazepine",
+    "stabilizers/valproate-interactions/lorazepam",
+    "emergencies/agitation-drugs/lorazepam-safety"
+  ],
+  "bipolar/mania": [
+    "bipolar/update/mania",
+    "bipolar/monitoring/lithium",
+    "antipsychotics/partial-agonists/bipolar",
+    "antipsychotics/sedating/bipolar",
+    "antipsychotics/meals/mania",
+    "stabilizers/lithium-dose/initial",
+    "antipsychotics/risperidone/mania",
+    "antipsychotics/sedating/mania",
+    "stabilizers/valproate-dose/start",
+    "stabilizers/carbamazepine/first",
+    "antipsychotics/cariprazine/mania"
+  ],
+  "bipolar/mania-selection": [
+    "bipolar/specifiers/rapid",
+    "bipolar/depressive-features/seasonal"
+  ],
+  "bipolar/refractory-mania": [
+    "bipolar/update/third",
+    "stabilizers/carbamazepine/combination",
+    "stabilizers/valproate-interactions/epoxide",
+    "stabilizers/oxcarbazepine/sodium"
+  ],
+  "bipolar/bipolar-depression": [
+    "bipolar/update/cariprazine",
+    "bipolar/update/first",
+    "studies/step-bd/bolder",
+    "antipsychotics/sedating/depressive",
+    "stabilizers/lamotrigine-dose/standard",
+    "stabilizers/lamotrigine-dose/valproate",
+    "stabilizers/lamotrigine-safety/response",
+    "antipsychotics/cariprazine/depression",
+    "antipsychotics/meals/bipolar-dose",
+    "bipolar/update/second",
+    "bipolar/depressive-options/second"
+  ],
+  "bipolar/depressive-options": [
+    "bipolar/update/second",
+    "bipolar/update/lumateperone",
+    "studies/step-bd/outcome",
+    "studies/step-bd/switch"
+  ],
+  "bipolar/depressive-features": [
+    "bipolar/specifiers/mixed"
+  ],
+  "bipolar/prevention": [
+    "bipolar/psychosocial/maintenance",
+    "stabilizers/lithium-dose/stop",
+    "studies/step-bd/residual"
+  ],
+  "bipolar/maintenance": [
+    "bipolar/update/long-term",
+    "bipolar/monitoring/lithium",
+    "antipsychotics/depot/bipolar",
+    "antipsychotics/aripiprazole-lai/indications",
+    "stabilizers/lithium-dose/reduce",
+    "studies/step-bd/polarity"
+  ],
+  "bipolar/bipolar-two": [
+    "bipolar/diagnosis/hypomania"
+  ],
+  "bipolar/bipolar-two-depression": [
+    "bipolar/update/two"
+  ],
+  "bipolar/bipolar-two-maintenance": [
+    "bipolar/update/inconsistency",
+    "stabilizers/lamotrigine-dose/gap"
+  ],
+  "bipolar/update": [
+    "bipolar/bipolar-depression/quetiapine",
+    "antipsychotics/cariprazine/half-life",
+    "bipolar/mania/mono",
+    "bipolar/mania/combo",
+    "bipolar/mania/second",
+    "bipolar/maintenance/first",
+    "bipolar/maintenance/second"
+  ],
+  "bipolar/youth": [
+    "studies/paediatric/mania",
+    "development/adhd-mood/evidence",
+    "studies/paediatric/cost",
+    "antipsychotics/meals/youth"
+  ],
+  "bipolar/older-adults": [
+    "bipolar/safety/referral",
+    "stabilizers/lithium-dose/age",
+    "stabilizers/lithium-interactions/calcium"
+  ],
+  "bipolar/cycle": [
+    "depression/premenstrual/differential",
+    "perinatal/planning/contraception",
+    "studies/step-bd/cycling"
+  ],
+  "bipolar/substance-use": [
+    "substances/alcohol-medication/threshold",
+    "bipolar/cannabis/recommendation",
+    "studies/step-bd/substances"
+  ],
+  "bipolar/cannabis": [
+    "substances/cannabis-care/therapy"
+  ],
+  "bipolar/comorbidity": [
+    "ocd/overlap/switch",
+    "development/adhd-mood/evidence",
+    "studies/step-bd/comorbid"
+  ],
+  "bipolar/physical": [
+    "bipolar/monitoring/weight",
+    "depression/metabolic-health/bone"
+  ],
+  "bipolar/metabolic-criteria": [
+    "bipolar/monitoring/labs"
+  ],
+  "bipolar/monitoring": [
+    "bipolar/older-adults/levels",
+    "antipsychotics/prolactin-workup/screen",
+    "stabilizers/lithium-monitoring/stable",
+    "stabilizers/lithium-monitoring/organ",
+    "stabilizers/valproate-dose/platelets",
+    "stabilizers/carbamazepine-monitoring/sodium"
+  ],
+  "bipolar/safety": [
+    "perinatal/planning/valproate",
+    "stabilizers/lithium-renal/change",
+    "stabilizers/lithium-effects/dress",
+    "stabilizers/carbamazepine-skin/first",
+    "stabilizers/valproate-safety/warning"
+  ],
+  "perinatal/timing": [
+    "depression/episode/threshold",
+    "bipolar/diagnosis/hypomania"
+  ],
+  "perinatal/presentation": [
+    "trauma/ptsd/counts"
+  ],
+  "perinatal/assessment": [
+    "depression/safety/formulate",
+    "trauma/ipv-risk/pregnancy",
+    "trauma/ipv-risk/unplanned"
+  ],
+  "perinatal/screening": [
+    "depression/screening/exclude"
+  ],
+  "perinatal/care": [
+    "perinatal/screening/function"
+  ],
+  "perinatal/lifestyle": [
+    "perinatal/bipolar/prevention",
+    "perinatal/postpartum-activity/timing",
+    "perinatal/postpartum-activity/outcomes",
+    "perinatal/postpartum-activity/sleep"
+  ],
+  "perinatal/psychotherapy": [
+    "psychotherapy/ipt/transition"
+  ],
+  "perinatal/planning": [
+    "bipolar/monitoring/initial",
+    "stabilizers/valproate-reproduction/eligible",
+    "stabilizers/valproate-reproduction/test",
+    "stabilizers/carbamazepine-interactions/contraception",
+    "stabilizers/oxcarbazepine/contraception",
+    "stabilizers/topiramate/contraception",
+    "antipsychotics/cariprazine/contraception"
+  ],
+  "perinatal/lactation": [
+    "perinatal/lithium/avoid",
+    "perinatal/antipsychotics/clozapine",
+    "perinatal/anxiety/milk",
+    "perinatal/anticonvulsants/feeding",
+    "perinatal/anticonvulsants/milk",
+    "perinatal/antipsychotics/data",
+    "perinatal/somatic/postpartum"
+  ],
+  "perinatal/depression": [
+    "perinatal/screening/bipolar",
+    "perinatal/planning/dosing"
+  ],
+  "perinatal/antidepressant-safety": [
+    "perinatal/lactation/lowest",
+    "perinatal/planning/dosing"
+  ],
+  "perinatal/anxiety": [
+    "ocd/perinatal/support",
+    "stabilizers/gabapentinoids/pregnancy",
+    "stabilizers/gabapentinoids/milk",
+    "perinatal/historical/sedatives"
+  ],
+  "perinatal/lithium": [
+    "bipolar/safety/renal",
+    "stabilizers/lithium-monitoring/recheck",
+    "stabilizers/lithium-renal/illness"
+  ],
+  "perinatal/anticonvulsants": [
+    "perinatal/planning/folate",
+    "perinatal/planning/contraception",
+    "stabilizers/valproate-reproduction/infant",
+    "stabilizers/valproate-reproduction/paternal",
+    "stabilizers/oxcarbazepine/pregnancy",
+    "stabilizers/topiramate/fetal",
+    "stabilizers/oxcarbazepine/milk"
+  ],
+  "perinatal/antipsychotics": [
+    "bipolar/physical/antipsychotics",
+    "perinatal/antipsychotic-labels/quetiapine",
+    "perinatal/antipsychotic-labels/risperidone",
+    "perinatal/antipsychotic-labels/consta"
+  ],
+  "perinatal/bipolar": [
+    "perinatal/lithium/restart",
+    "perinatal/antipsychotics/metabolic",
+    "perinatal/antipsychotic-labels/aripiprazole",
+    "perinatal/antipsychotic-labels/risperidone",
+    "stabilizers/valproate-reproduction/pregnancy"
+  ],
+  "perinatal/bipolar-depression": [
+    "perinatal/anticonvulsants/postpartum",
+    "perinatal/antipsychotic-labels/quetiapine",
+    "stabilizers/valproate-reproduction/pregnancy"
+  ],
+  "perinatal/psychosis": [
+    "perinatal/safety/obsession"
+  ],
+  "perinatal/psychosis-care": [
+    "perinatal/lithium/monitor"
+  ],
+  "perinatal/safety": [
+    "perinatal/psychosis/early",
+    "antipsychotics/sedating/benzodiazepine"
+  ],
+  "perinatal/somatic": [
+    "ect/pregnancy/viable",
+    "ect/pregnancy/previable"
+  ],
+  "perinatal/complementary": [
+    "depression/complementary/wort-safety"
+  ],
+  "perinatal/other-exposures": [
+    "substances/alcohol-concurrent/oud",
+    "substances/cannabis-youth/prenatal",
+    "substances/cannabis-adverse/pregnancy",
+    "perinatal/pregnancy-alcohol/scope",
+    "perinatal/pregnancy-alcohol/referral",
+    "perinatal/virtual-substance-care/hybrid",
+    "substances/opioid-pregnancy/depot"
+  ],
+  "perinatal/historical": [
+    "perinatal/antidepressant-safety/cardiac",
+    "perinatal/lithium/choice",
+    "perinatal/lactation/snri",
+    "perinatal/anticonvulsants/feeding",
+    "perinatal/antipsychotics/clozapine"
+  ],
+  "psychosis/symptoms": [
+    "bipolar/phenomenology/thought",
+    "sleep/benign/hallucinations"
+  ],
+  "psychosis/negative": [
+    "psychosis/safety/secondary",
+    "antipsychotics/dopamine/reward"
+  ],
+  "psychosis/delusional": [
+    "ocd/appearance/insight"
+  ],
+  "psychosis/duration": [
+    "psychosis/schizophrenia/duration",
+    "psychosis/schizophrenia/active",
+    "psychosis/schizophrenia/function"
+  ],
+  "psychosis/schizophrenia": [
+    "psychosis/schizoaffective/majority"
+  ],
+  "psychosis/trajectory": [
+    "psychosis/assessment/dup"
+  ],
+  "psychosis/schizoaffective": [
+    "bipolar/differential/psychotic"
+  ],
+  "psychosis/induced": [
+    "substances/cannabis-care/psychosis",
+    "medical/other-immune/attribution",
+    "substances/cannabinoid-psychiatry/psychosis",
+    "substances/cannabis-youth/psychosis",
+    "professional/addiction-screening/features",
+    "professional/addiction-screening/limits"
+  ],
+  "psychosis/medical": [
+    "psychosis/assessment/encephalitis",
+    "medical/encephalitis/psychosis",
+    "medical/nmda/specific",
+    "medical/other-immune/attribution",
+    "medical/encephalitis/panel",
+    "medical/neurosyphilis/mental",
+    "geriatrics/niemann-pick/adult"
+  ],
+  "psychosis/catatonia": [
+    "depression/selection/catatonia",
+    "medical/catatonia/transition",
+    "medical/catatonia/nms",
+    "medical/catatonia/definitive",
+    "medical/catatonia/scale",
+    "medical/catatonia-care/eeg",
+    "medical/catatonia-care/challenge",
+    "medical/catatonia-care/response",
+    "medical/catatonia-care/ect",
+    "medical/catatonia-care/antipsychotic"
+  ],
+  "psychosis/guidance": [
+    "psychosis/assessment/wait"
+  ],
+  "psychosis/high-risk": [
+    "personality/cluster-a/schizotypal-threshold",
+    "psychosis/prevention-services/entry",
+    "psychosis/prevention-services/service",
+    "psychosis/prevention-services/choice",
+    "psychosis/prevention-risk/trajectory",
+    "psychosis/prevention-risk/later",
+    "assessment/psychosis-scales/cops"
+  ],
+  "psychosis/assessment": [
+    "psychosis/safety/toxicology"
+  ],
+  "psychosis/safety": [
+    "psychosis/assessment/history",
+    "emergencies/violence/process",
+    "emergencies/violence/privacy"
+  ],
+  "psychosis/monitoring": [
+    "psychosis/metabolism/early",
+    "antipsychotics/monitoring/lab",
+    "antipsychotics/prolactin-workup/screen",
+    "professional/choosing/schizophrenia"
+  ],
+  "psychosis/metabolism": [
+    "studies/catie/safety",
+    "bipolar/metabolic-criteria/waist",
+    "antipsychotics/monitoring/pathways",
+    "antipsychotics/monitoring/severe",
+    "antipsychotics/monitoring/obesity"
+  ],
+  "psychosis/cardiac": [
+    "studies/cutlass/qt",
+    "antipsychotics/meals/qt",
+    "antipsychotics/tolerability/torsades"
+  ],
+  "psychosis/movement": [
+    "neuroscience/dopamine-pathways/nigral",
+    "antipsychotics/acute-eps/treatment",
+    "antipsychotics/akathisia/beta",
+    "antipsychotics/tardive-treatment/preferred"
+  ],
+  "psychosis/community": [
+    "psychosis/pathways/housing-first",
+    "professional/heat/schizophrenia",
+    "professional/heat/check"
+  ],
+  "psychosis/pathways": [
+    "psychosis/community/icm"
+  ],
+  "psychosis/rehabilitation": [
+    "psychosis/community/chime"
+  ],
+  "psychosis/adult-drugs": [
+    "studies/catie/attrition",
+    "studies/cutlass/endpoint"
+  ],
+  "psychosis/maintenance": [
+    "studies/catie/design",
+    "antipsychotics/depot/contrast",
+    "antipsychotics/paliperidone-lai/loading",
+    "antipsychotics/aripiprazole-lai/single"
+  ],
+  "psychosis/resistance": [
+    "studies/catie/efficacy",
+    "studies/cutlass/qol",
+    "antipsychotics/clozapine/label",
+    "antipsychotics/clozapine-dose/first",
+    "antipsychotics/clozapine-anc/schedule",
+    "antipsychotics/clozapine-heart/time"
+  ],
+  "psychosis/coexisting": [
+    "psychosis/induced/primary",
+    "psychosis/prevention-services/cannabis",
+    "psychosis/prevention-services/goal"
+  ],
+  "psychosis/dual-treatment": [
+    "substances/alcohol-medication/threshold",
+    "professional/addiction-medication/psychosis"
+  ],
+  "psychosis/smoking": [
+    "depression/interactions/one-a",
+    "antipsychotics/clozapine-level/smoke"
+  ],
+  "psychosis/youth": [
+    "psychosis/high-risk/instruments"
+  ],
+  "psychosis/youth-therapy": [
+    "psychosis/rehabilitation/dose",
+    "psychosis/rehabilitation/partners"
+  ],
+  "psychosis/youth-drugs": [
+    "studies/paediatric/safety",
+    "antipsychotics/meals/youth",
+    "antipsychotics/monitoring/youth",
+    "antipsychotics/sedating/thyroid",
+    "antipsychotics/prolactin-workup/paediatric"
+  ],
+  "psychosis/youth-course": [
+    "psychosis/resistance/exposure",
+    "antipsychotics/clozapine-start/ages"
+  ],
+  "pharmacology/kinetics": [
+    "neuroscience/signalling/partial",
+    "neuroscience/signalling/antagonist",
+    "neuroscience/signalling/inverse",
+    "neuroscience/signalling/down",
+    "antipsychotics/dopamine/adaptation",
+    "depression/biomarkers/routine",
+    "depression/biomarkers/targeted",
+    "substances/alcohol-medication/renal",
+    "depression/dose-adjustments/duloxetine",
+    "depression/dose-adjustments/desvenlafaxine",
+    "depression/dose-adjustments/venlafaxine",
+    "depression/dose-adjustments/levomilnacipran",
+    "depression/dose-adjustments/paroxetine"
+  ],
+  "pharmacology/principles": [
+    "depression/monitoring/response",
+    "depression/monitoring/remission",
+    "studies/star-d/outcome",
+    "studies/star-d/cumulative",
+    "depression/youth/canada",
+    "depression/late-treatment/trial"
+  ],
+  "pharmacology/ssri": [
+    "depression/antidepressants/ssri-list",
+    "depression/antidepressants/citalopram",
+    "depression/antidepressants/escitalopram",
+    "depression/antidepressants/fluoxetine",
+    "depression/antidepressants/fluvoxamine",
+    "depression/antidepressants/paroxetine",
+    "depression/antidepressants/sertraline",
+    "depression/tolerability/qt",
+    "ocd/medication/consistent",
+    "ocd/medication/fluvoxamine",
+    "ocd/medication/paroxetine",
+    "ocd/medication/sertraline",
+    "eating/bulimia-medication/dose",
+    "perinatal/antidepressant-safety/cardiac",
+    "perinatal/antidepressant-safety/miscarriage",
+    "perinatal/antidepressant-safety/vascular",
+    "perinatal/antidepressant-safety/pnas",
+    "perinatal/antidepressant-safety/pphn",
+    "perinatal/lactation/lowest",
+    "perinatal/lactation/others",
+    "pharmacology/cyp/fluvoxamine",
+    "pharmacology/cyp/ppi",
+    "pharmacology/combinations/tamoxifen",
+    "pharmacology/combinations/tramadol"
+  ],
+  "pharmacology/snri": [
+    "depression/antidepressants/snri-list",
+    "depression/antidepressants/venlafaxine",
+    "depression/antidepressants/desvenlafaxine",
+    "depression/antidepressants/duloxetine",
+    "depression/antidepressants/levomilnacipran",
+    "depression/antidepressants/preference",
+    "anxiety/dose-ranges/venlafaxine",
+    "anxiety/dose-ranges/duloxetine",
+    "ocd/medication/snri",
+    "perinatal/lactation/snri"
+  ],
+  "pharmacology/other": [
+    "depression/antidepressants/bupropion",
+    "depression/antidepressants/mirtazapine",
+    "depression/antidepressants/vilazodone",
+    "depression/antidepressants/vilazodone-food",
+    "depression/antidepressants/vortioxetine",
+    "depression/antidepressants/other",
+    "depression/later-lines/trazodone",
+    "depression/later-lines/mechanism",
+    "eating/an-medication/bupropion",
+    "emergencies/bupropion/formulation",
+    "emergencies/bupropion/mechanism",
+    "emergencies/bupropion/risks",
+    "depression/interactions/bupropion-risk",
+    "depression/interactions/bupropion-liver",
+    "depression/interactions/bupropion-switch"
+  ],
+  "neuroscience/wakefulness": [
+    "neuroscience/hypothalamus/clock",
+    "sleep/narcolepsy/autoimmune",
+    "sleep/narcolepsy-tests/csf"
+  ],
+  "neuroscience/dopamine-pathways": [
+    "neuroscience/basal/da"
+  ],
+  "neuroscience/reward": [
+    "neuroscience/limbic/salience",
+    "substances/cannabis/cbd",
+    "substances/cannabis-care/epilepsy",
+    "substances/cannabinoid-psychiatry/psychosis"
+  ],
+  "neuroscience/hypothalamus": [
+    "neuroscience/dopamine-pathways/pituitary",
+    "neuroscience/wakefulness/orexin",
+    "neuroscience/wakefulness/photic"
+  ],
+  "neuroscience/memory": [
+    "neuroscience/glutamate/ltp",
+    "geriatrics/early-change/risk-factors",
+    "neuroscience/limbic/limbic-cortex"
+  ],
+  "neuroscience/limbic": [
+    "neuroscience/reward/shared",
+    "neuroscience/memory/papez",
+    "neuroscience/memory/tract",
+    "neuroscience/memory/perforant",
+    "depression/neuromodulation/dbs-targets",
+    "ocd/stimulation/dbs-targets"
+  ],
+  "neuroscience/connections": [
+    "neuroscience/memory/papez",
+    "neuroscience/basal/coronal",
+    "neuroscience/hypothalamus/stalk"
+  ],
+  "neuroscience/brainstem": [
+    "neuroscience/norepinephrine/origin"
+  ],
+  "psychotherapy/cbt": [
+    "depression/psychotherapy/first",
+    "depression/comorbidity/unified"
+  ],
+  "studies/star-d": [
+    "depression/adjuncts/lithium",
+    "depression/antidepressants/citalopram",
+    "depression/inadequate-response/switch-or-add"
+  ],
+  "pharmacology/tricyclics": [
+    "depression/later-lines/tca",
+    "depression/later-lines/common",
+    "depression/later-lines/clomipramine",
+    "depression/later-lines/desipramine",
+    "depression/later-lines/nortriptyline",
+    "depression/later-lines/protriptyline",
+    "depression/inadequate-response/tca",
+    "ocd/medication/tricyclic",
+    "depression/interactions/overdose",
+    "anxiety/dose-ranges/tcas",
+    "emergencies/tca/prediction",
+    "emergencies/tca/bicarb",
+    "emergencies/tca/flumazenil",
+    "depression/later-lines/imipramine"
+  ],
+  "pharmacology/maoi": [
+    "depression/later-lines/maoi",
+    "depression/later-lines/moclobemide",
+    "depression/later-lines/unavailable",
+    "depression/interactions/maoi-drugs",
+    "depression/interactions/maoi-food",
+    "depression/interactions/rima",
+    "anxiety/dose-ranges/phenelzine",
+    "anxiety/dose-ranges/maoi",
+    "substances/toxicology/selegiline",
+    "depression/later-lines/meal"
+  ],
+  "pharmacology/switching": [
+    "depression/inadequate-response/maoi",
+    "depression/discontinuation/finish",
+    "depression/discontinuation/timing",
+    "depression/discontinuation/relapse",
+    "depression/discontinuation/high",
+    "depression/discontinuation/low",
+    "depression/discontinuation/moderate",
+    "depression/discontinuation/routine",
+    "depression/discontinuation/brief",
+    "depression/discontinuation/severe",
+    "depression/discontinuation/support",
+    "depression/discontinuation/hyperbolic",
+    "depression/adjuncts/lithium",
+    "depression/adjuncts/thyroid",
+    "depression/adjuncts/modafinil",
+    "depression/adjuncts/pindolol",
+    "emergencies/serotonin/agents",
+    "emergencies/serotonin/timing",
+    "depression/inadequate-response/shorter",
+    "depression/inadequate-response/direction",
+    "ect/medication/maoi",
+    "stabilizers/carbamazepine-interactions/maoi",
+    "anxiety/gad-drugs/buspirone-dose",
+    "anxiety/treatment/buspirone-cautions"
+  ],
+  "pharmacology/adverse": [
+    "depression/tolerability/sexual",
+    "depression/tolerability/sexual-bands",
+    "depression/tolerability/weight",
+    "depression/tolerability/gi",
+    "depression/tolerability/sexual-class",
+    "depression/tolerability/rates",
+    "depression/tolerability/bowel",
+    "depression/tolerability/appetite",
+    "depression/tolerability/sleep",
+    "emergencies/serotonin/man"
+  ],
+  "pharmacology/safety": [
+    "depression/tolerability/qt",
+    "depression/interactions/sodium",
+    "depression/interactions/sodium-onset",
+    "depression/interactions/pressure",
+    "depression/interactions/liver",
+    "depression/interactions/activation",
+    "depression/interactions/older",
+    "depression/interactions/age-gradient",
+    "depression/interactions/historical",
+    "depression/interactions/transition",
+    "depression/interactions/worsening",
+    "emergencies/bupropion/qt",
+    "emergencies/bupropion/magnesium",
+    "antipsychotics/sedating/siadh",
+    "late-life/antidepressant-safety/symptoms"
+  ],
+  "pharmacology/bleeding": [
+    "depression/interactions/nsaid"
+  ],
+  "pharmacology/cyp": [
+    "depression/interactions/two-d",
+    "depression/interactions/fluvoxamine",
+    "depression/interactions/one-a",
+    "depression/interactions/three-a",
+    "depression/interactions/prodrug",
+    "depression/interactions/efflux",
+    "depression/interactions/lower",
+    "depression/interactions/higher",
+    "pharmacology/kinetics/conjugation",
+    "psychosis/smoking/metabolism",
+    "antipsychotics/risperidone/fraction",
+    "antipsychotics/meals/exposure",
+    "pharmacology/other/metabolism"
+  ],
+  "pharmacology/combinations": [
+    "pharmacology/cyp/fluvoxamine",
+    "psychosis/smoking/metabolism",
+    "pharmacology/cyp/ppi",
+    "pharmacology/bleeding/warfarin",
+    "pharmacology/switching/pressor",
+    "pharmacology/switching/analgesics",
+    "pharmacology/switching/linezolid",
+    "emergencies/lithium/renal",
+    "emergencies/lithium/di",
+    "sleep/narcolepsy-treatment/contraception",
+    "stabilizers/topiramate/contraception",
+    "stabilizers/carbamazepine-interactions/contraception",
+    "stabilizers/lamotrigine-interactions/start",
+    "stabilizers/lamotrigine-interactions/stop",
+    "stabilizers/valproate-interactions/lorazepam",
+    "stabilizers/oxcarbazepine/contraception"
+  ],
+  "pharmacology/benzodiazepines": [
+    "anxiety/dose-ranges/alprazolam",
+    "anxiety/dose-ranges/clonazepam",
+    "anxiety/dose-ranges/diazepam",
+    "anxiety/dose-ranges/others",
+    "neuroscience/gaba/classes",
+    "neuroscience/gaba/pentamer",
+    "neuroscience/gaba/site",
+    "neuroscience/gaba/subunit",
+    "neuroscience/gaba/phasic",
+    "pharmacology/kinetics/conjugation",
+    "substances/sedative-withdrawal/classification",
+    "substances/sedative-withdrawal/single",
+    "substances/sedative-withdrawal/range",
+    "substances/sedative-withdrawal/others",
+    "substances/sedative-withdrawal/time",
+    "substances/benzodiazepines/indication",
+    "substances/benzodiazepines/renewal",
+    "substances/benzodiazepines/rate",
+    "substances/benzodiazepines/switch",
+    "substances/benzodiazepines/risks",
+    "professional/choosing/benzo",
+    "emergencies/agitation-drugs/lorazepam-safety"
+  ],
+  "substances/benzodiazepines": [
+    "pharmacology/benzodiazepines/onset",
+    "pharmacology/benzodiazepines/accumulation"
+  ],
+  "emergencies/hyperthermia": [
+    "emergencies/serotonin/temperature",
+    "emergencies/serotonin/heat",
+    "emergencies/nms/farm",
+    "medical/catatonia/transition",
+    "medical/catatonia/nms",
+    "medical/catatonia/definitive"
+  ],
+  "emergencies/nms": [
+    "emergencies/nms-care/first",
+    "antipsychotics/dopamine/nigrostriatal",
+    "antipsychotics/clozapine-effects/movement",
+    "stabilizers/lithium-interactions/haloperidol"
+  ],
+  "emergencies/nms-care": [
+    "emergencies/nms/treatment-risk",
+    "antipsychotics/monitoring/switch",
+    "psychosis/monitoring/lowest",
+    "stabilizers/lithium-interactions/clozapine",
+    "emergencies/hyperthermia/malignant"
+  ],
+  "emergencies/serotonin": [
+    "pharmacology/switching/linezolid",
+    "pharmacology/combinations/tramadol",
+    "pharmacology/combinations/cold",
+    "stabilizers/lithium-interactions/ssri"
+  ],
+  "emergencies/lithium": [
+    "pharmacology/combinations/lithium",
+    "emergencies/lithium-care/features",
+    "emergencies/lithium-care/chronic",
+    "emergencies/lithium-care/levels",
+    "emergencies/lithium-care/post",
+    "stabilizers/lithium-toxicity/movement",
+    "stabilizers/lithium-toxicity/gi",
+    "stabilizers/lithium-interactions/nsaid",
+    "stabilizers/lithium-interactions/diuretics"
+  ],
+  "emergencies/lithium-care": [
+    "emergencies/lithium/level",
+    "emergencies/lithium/serial",
+    "emergencies/lithium/di",
+    "stabilizers/lithium/distribution",
+    "stabilizers/lithium/tubule",
+    "stabilizers/lithium/half-life"
+  ],
+  "emergencies/tremor": [
+    "emergencies/lithium/tremor",
+    "antipsychotics/acute-eps/postural",
+    "antipsychotics/acute-eps/rabbit",
+    "stabilizers/lithium-effects/rates",
+    "stabilizers/lithium-effects/tremor",
+    "medical/parkinson/trap"
+  ],
+  "emergencies/ingestion": [
+    "substances/toxicology/screen",
+    "substances/toxicology/confirm",
+    "substances/toxicology/missed",
+    "substances/toxicology/benzodiazepines",
+    "emergencies/lithium-care/charcoal",
+    "emergencies/acetaminophen/line",
+    "emergencies/alcohols/anion",
+    "emergencies/alcohols/osmol",
+    "emergencies/alcohols/blockade",
+    "emergencies/salicylates/mixed",
+    "stabilizers/valproate-ammonia/toxicity",
+    "stabilizers/carbamazepine-monitoring/overdose",
+    "stabilizers/lamotrigine-safety/overdose",
+    "assessment/acute-interview/fine",
+    "antipsychotics/clozapine-level/overdose",
+    "antipsychotics/clozapine-level/pressor"
+  ],
+  "emergencies/toxidromes": [
+    "substances/dissociatives/signs",
+    "substances/dissociatives/management",
+    "substances/cannabis-acute/criteria",
+    "substances/cannabis-acute/mental",
+    "substances/stimulant-acute/medication",
+    "substances/stimulant-acute/psychosis",
+    "substances/sedatives/overdose",
+    "substances/sedatives/antagonism",
+    "substances/sedatives/contraindicated",
+    "substances/opioid-acute/danger",
+    "emergencies/antimuscarinic/agents"
+  ],
+  "emergencies/opioid": [
+    "substances/opioid-acute/danger",
+    "substances/naloxone/response",
+    "substances/naloxone/repeat",
+    "substances/naloxone/recurrence",
+    "substances/naloxone/action",
+    "substances/naloxone/titration",
+    "substances/naloxone/monitor",
+    "substances/naloxone/support",
+    "substances/sedatives/contraindicated"
+  ],
+  "substances/naloxone": [
+    "emergencies/opioid/medetomidine",
+    "emergencies/opioid/flumazenil",
+    "substances/youth-formulary/naloxone",
+    "substances/federal-custody/overdose",
+    "emergencies/opioid/recurrent"
+  ],
+  "substances/mixed-withdrawal": [
+    "emergencies/opioid/withdrawal",
+    "emergencies/opioid/mixed"
+  ],
+  "emergencies/antimuscarinic": [
+    "emergencies/toxidromes/seizure"
+  ],
+  "emergencies/tca": [
+    "pharmacology/tricyclics/cardiotoxicity",
+    "stabilizers/carbamazepine-interactions/assay"
+  ],
+  "emergencies/acetaminophen": [
+    "emergencies/nac/early",
+    "emergencies/nac/regimen",
+    "emergencies/nac/criteria"
+  ],
+  "emergencies/nac": [
+    "emergencies/acetaminophen/valid",
+    "emergencies/acetaminophen/limits",
+    "emergencies/acetaminophen/line",
+    "emergencies/acetaminophen/delayed"
+  ],
+  "emergencies/salicylates": [
+    "emergencies/alcohols/anion"
+  ],
+  "emergencies/triage": [
+    "emergencies/ingestion/vestibule",
+    "emergencies/ingestion/blood",
+    "bipolar/agitation/features",
+    "bipolar/agitation/mimic",
+    "forensics/ontario-assessment/period",
+    "forensics/ontario-assessment/justice",
+    "ethics/urgent-duty/refusal",
+    "ethics/urgent-duty/detain",
+    "assessment/differential/vindicate"
+  ],
+  "emergencies/de-escalation": [
+    "emergencies/restraint/threshold",
+    "emergencies/restraint/trauma",
+    "professional/trainee-safety/alarm",
+    "professional/trainee-safety/doors"
+  ],
+  "emergencies/agitation-drugs": [
+    "antipsychotics/sedating/im",
+    "antipsychotics/sedating/repeat",
+    "antipsychotics/sedating/benzodiazepine",
+    "bipolar/agitation/first",
+    "bipolar/agitation/aripiprazole",
+    "bipolar/agitation/lorazepam",
+    "bipolar/agitation/loxapine",
+    "substances/withdrawal-care/high",
+    "substances/withdrawal-care/protocol",
+    "substances/stimulant-acute/psychosis",
+    "emergencies/restraint/after",
+    "antipsychotics/acute-eps/acute-dose",
+    "antipsychotics/acute-eps/risk",
+    "antipsychotics/acute-eps/airway",
+    "medical/brain-injury/emergency",
+    "stabilizers/valproate-interactions/lorazepam"
+  ],
+  "emergencies/suicide": [
+    "depression/safety/prior",
+    "depression/safety/formulate",
+    "depression/safety/dynamic",
+    "depression/safety/comorbidity",
+    "depression/safety/scale",
+    "depression/safety/setting",
+    "depression/safety/early",
+    "depression/safety/social",
+    "depression/safety/external",
+    "depression/safety/crisis",
+    "psychosis/safety/questions",
+    "psychosis/safety/commands",
+    "professional/media/werther",
+    "professional/media/papageno"
+  ],
+  "emergencies/violence": [
+    "psychosis/safety/context",
+    "psychosis/safety/predictors",
+    "psychosis/safety/targets",
+    "forensics/violence/change",
+    "forensics/violence/protection",
+    "forensics/violence/scenario",
+    "forensics/violence/plan",
+    "forensics/violence/victim",
+    "forensics/protect/three",
+    "forensics/protect/scope",
+    "forensics/protect/timing",
+    "forensics/protect/warn",
+    "forensics/protect/restrict",
+    "trauma/ipv-assessment/emergency",
+    "trauma/ipv-urgent/neck",
+    "trauma/ipv-urgent/separation"
+  ],
+  "emergencies/crisis": [
+    "personality/borderline/priority",
+    "personality/borderline/admission",
+    "personality/borderline/alternative",
+    "personality/borderline/emergency",
+    "psychotherapy/dbt-practice/tolerance",
+    "psychotherapy/dbt-practice/plan",
+    "psychotherapy/dbt-practice/review",
+    "professional/trainee-safety/substance",
+    "emergencies/de-escalation/environment"
+  ],
+  "personality/borderline": [
+    "emergencies/suicide/status",
+    "emergencies/suicide/contract",
+    "emergencies/suicide/drivers",
+    "eating/contexts/bpd",
+    "bipolar/differential/pattern"
+  ],
+  "psychotherapy/dbt-practice": [
+    "emergencies/suicide/contract",
+    "emergencies/suicide/drivers"
+  ],
+  "late-life/depression-care": [
+    "depression/late-treatment/current",
+    "depression/late-treatment/avoid",
+    "depression/late-treatment/trial",
+    "depression/late-treatment/partial"
+  ],
+  "late-life/older-bipolar": [
+    "bipolar/older-adults/onset",
+    "bipolar/older-adults/workup",
+    "bipolar/older-adults/mania",
+    "bipolar/older-adults/depression",
+    "bipolar/older-adults/maintenance",
+    "bipolar/older-adults/lithium-dose",
+    "bipolar/older-adults/levels",
+    "bipolar/older-adults/effects"
+  ],
+  "forensics/violence": [
+    "emergencies/violence/base",
+    "emergencies/violence/history",
+    "emergencies/violence/now",
+    "emergencies/violence/patients",
+    "emergencies/violence/process",
+    "emergencies/violence/privacy",
+    "trauma/ipv-perpetration/ask",
+    "trauma/ipv-perpetration/separate"
+  ],
+  "forensics/psychopathy": [
+    "personality/cluster-b/ages",
+    "personality/cluster-b/threshold",
+    "personality/cluster-b/remorse",
+    "personality/cluster-b/mania",
+    "personality/antisocial-course/timing",
+    "personality/antisocial-course/recognition",
+    "personality/antisocial-course/adoption",
+    "personality/antisocial-course/risk"
+  ],
+  "personality/antisocial-course": [
+    "forensics/psychopathy/one",
+    "forensics/psychopathy/two",
+    "forensics/psychopathy/plan",
+    "forensics/psychopathy/meds",
+    "development/disruptive/adult"
+  ],
+  "forensics/sexual-risk": [
+    "sexuality/pedophilic/action",
+    "sexuality/pedophilic/risks",
+    "sexuality/paraphilia-treatment/scope",
+    "sexuality/paraphilia-treatment/level-one",
+    "sexuality/paraphilia-treatment/level-two",
+    "sexuality/paraphilia-treatment/level-three",
+    "sexuality/paraphilia-treatment/level-four",
+    "sexuality/paraphilia-treatment/level-five",
+    "sexuality/paraphilia-treatment/level-six",
+    "sexuality/paraphilia-treatment/safety"
+  ],
+  "sexuality/paraphilias": [
+    "forensics/sexual-risk/measurement",
+    "forensics/sexual-risk/outcome",
+    "forensics/sexual-risk/drugs"
+  ],
+  "sexuality/paraphilia-treatment": [
+    "forensics/sexual-risk/psychotherapy",
+    "forensics/sexual-risk/strengths",
+    "forensics/sexual-risk/classes",
+    "forensics/sexual-risk/drugs",
+    "sexuality/androgen-blockers/cumulative"
+  ],
+  "forensics/review-board": [
+    "forensics/unfit/paths",
+    "forensics/unfit/prima"
+  ],
+  "forensics/fitness": [
+    "forensics/orders/duration",
+    "forensics/orders/authority"
+  ],
+  "forensics/responsibility": [
+    "forensics/mental-disorder/cooper",
+    "forensics/mental-disorder/bouchard",
+    "forensics/mental-disorder/sources"
+  ],
+  "antipsychotics/generations": [
+    "psychosis/adult-drugs/classes",
+    "studies/cutlass/class"
+  ],
+  "antipsychotics/dopamine": [
+    "psychosis/safety/secondary",
+    "antipsychotics/serotonin/one-a",
+    "neuroscience/dopamine-pathways/pituitary",
+    "neuroscience/basal/da"
+  ],
+  "antipsychotics/serotonin": [
+    "antipsychotics/dopamine/serotonin",
+    "antipsychotics/tolerability/histamine"
+  ],
+  "antipsychotics/tolerability": [
+    "emergencies/nms/pathways",
+    "emergencies/nms/farm",
+    "psychosis/movement/choice",
+    "psychosis/cardiac/thresholds"
+  ],
+  "antipsychotics/monitoring": [
+    "psychosis/monitoring/baseline",
+    "psychosis/monitoring/month",
+    "psychosis/monitoring/later",
+    "psychosis/monitoring/accountability",
+    "psychosis/metabolism/criteria",
+    "psychosis/metabolism/thresholds",
+    "bipolar/monitoring/weight",
+    "bipolar/monitoring/labs",
+    "psychosis/metabolism/metformin"
+  ],
+  "antipsychotics/sedating": [
+    "bipolar/bipolar-depression/quetiapine",
+    "depression/adjuncts/quetiapine",
+    "psychosis/metabolism/stopping",
+    "stabilizers/valproate-interactions/quetiapine",
+    "pharmacology/cyp/quetiapine"
+  ],
+  "antipsychotics/risperidone": [
+    "antipsychotics/depot/consta",
+    "antipsychotics/paliperidone-lai/loading",
+    "geriatrics/agitation-drugs/risperidone",
+    "geriatrics/agitation-drugs/risk",
+    "antipsychotics/risperidone-lai/identity",
+    "antipsychotics/risperidone-lai/exposure",
+    "antipsychotics/risperidone-lai/steady",
+    "pharmacology/cyp/risperidone"
+  ],
+  "antipsychotics/meals": [
+    "bipolar/agitation/second",
+    "bipolar/maintenance/ziprasidone",
+    "psychosis/cardiac/thresholds"
+  ],
+  "antipsychotics/partial-agonists": [
+    "psychosis/movement/aripiprazole",
+    "bipolar/maintenance/aripiprazole",
+    "geriatrics/agitation-drugs/brexpiprazole"
+  ],
+  "antipsychotics/depot": [
+    "psychosis/maintenance/offer",
+    "psychosis/maintenance/trial",
+    "psychosis/maintenance/registry",
+    "psychosis/maintenance/design",
+    "psychosis/resistance/depot",
+    "antipsychotics/risperidone-lai/identity",
+    "antipsychotics/risperidone-lai/initial",
+    "antipsychotics/risperidone-lai/interval",
+    "antipsychotics/risperidone-lai/schedule"
+  ],
+  "antipsychotics/paliperidone-lai": [
+    "antipsychotics/risperidone/low",
+    "antipsychotics/trinza/conversion"
+  ],
+  "antipsychotics/trinza": [
+    "antipsychotics/paliperidone-lai/units",
+    "antipsychotics/paliperidone-lai/renal"
+  ],
+  "antipsychotics/aripiprazole-lai": [
+    "antipsychotics/partial-agonists/kinetics",
+    "antipsychotics/partial-agonists/impulse"
+  ],
+  "antipsychotics/conventional-lai": [
+    "antipsychotics/generations/medium",
+    "psychosis/movement/timing"
+  ],
+  "antipsychotics/clozapine": [
+    "studies/catie/efficacy",
+    "studies/catie/two-e",
+    "studies/cutlass/population",
+    "studies/cutlass/qol",
+    "psychosis/resistance/indication",
+    "psychosis/resistance/rates",
+    "psychosis/resistance/aggression"
+  ],
+  "antipsychotics/clozapine-start": [
+    "psychosis/youth-course/eeg",
+    "psychosis/monitoring/baseline",
+    "antipsychotics/clozapine-anc/baseline"
+  ],
+  "antipsychotics/clozapine-dose": [
+    "antipsychotics/clozapine-follow-up/brief",
+    "antipsychotics/clozapine-level/infection",
+    "medical/catatonia-care/clozapine"
+  ],
+  "antipsychotics/clozapine-anc": [
+    "antipsychotics/clozapine-follow-up/low",
+    "antipsychotics/clozapine-follow-up/recovery"
+  ],
+  "antipsychotics/clozapine-follow-up": [
+    "antipsychotics/clozapine-dose/restart",
+    "antipsychotics/clozapine-anc/ben-bands"
+  ],
+  "antipsychotics/clozapine-level": [
+    "psychosis/resistance/duration",
+    "psychosis/resistance/levels",
+    "substances/cannabis-products/smoke"
+  ],
+  "antipsychotics/clozapine-heart": [
+    "antipsychotics/clozapine-level/valproate",
+    "antipsychotics/clozapine-level/sedatives"
+  ],
+  "antipsychotics/clozapine-effects": [
+    "perinatal/antipsychotics/clozapine",
+    "ocd/overlap/schizo-care",
+    "emergencies/nms/farm"
+  ],
+  "antipsychotics/prolactin": [
+    "antipsychotics/tolerability/prl",
+    "neuroscience/dopamine-pathways/pituitary"
+  ],
+  "antipsychotics/prolactin-workup": [
+    "antipsychotics/prolactin/reference",
+    "antipsychotics/prolactin/ask"
+  ],
+  "antipsychotics/prolactin-care": [
+    "antipsychotics/prolactin-workup/urgent",
+    "antipsychotics/prolactin-workup/marked"
+  ],
+  "antipsychotics/acute-eps": [
+    "psychosis/movement/observe",
+    "psychosis/movement/active",
+    "psychosis/movement/scales",
+    "medical/parkinson/trap"
+  ],
+  "antipsychotics/akathisia": [
+    "psychosis/movement/restless",
+    "psychosis/movement/aripiprazole",
+    "antipsychotics/cariprazine/akathisia"
+  ],
+  "antipsychotics/tardive": [
+    "psychosis/movement/dyskinesia",
+    "psychosis/movement/timing",
+    "psychosis/movement/aims"
+  ],
+  "antipsychotics/tardive-treatment": [
+    "antipsychotics/tardive/withdraw",
+    "antipsychotics/tardive/substitute",
+    "medical/huntington/indications",
+    "medical/huntington/contra",
+    "medical/huntington/supervision",
+    "medical/huntington/cyp"
+  ],
+  "geriatrics/agitation-drugs": [
+    "antipsychotics/partial-agonists/alzheimer",
+    "antipsychotics/partial-agonists/indication",
+    "substances/cannabis-products/nabilone-stop",
+    "studies/cognition/citad",
+    "studies/cognition/tradeoff"
+  ],
+  "stabilizers/lithium": [
+    "bipolar/mania-selection/lithium",
+    "bipolar/mania-selection/psychosis-choice",
+    "bipolar/maintenance/lithium",
+    "bipolar/suicide/lithium"
+  ],
+  "stabilizers/lithium-dose": [
+    "bipolar/monitoring/lithium",
+    "bipolar/bipolar-depression/lithium",
+    "depression/adjuncts/lithium",
+    "bipolar/prevention/lithium-stop"
+  ],
+  "stabilizers/lithium-monitoring": [
+    "bipolar/monitoring/lithium-tests",
+    "bipolar/monitoring/lithium",
+    "perinatal/lithium/levels",
+    "professional/heat/lithium"
+  ],
+  "stabilizers/lithium-renal": [
+    "bipolar/safety/renal",
+    "bipolar/safety/risk",
+    "bipolar/safety/referral",
+    "emergencies/lithium/di"
+  ],
+  "stabilizers/lithium-effects": [
+    "bipolar/safety/skin",
+    "bipolar/safety/endocrine",
+    "emergencies/lithium/tremor",
+    "medical/calcium/pth",
+    "medical/thyroid/drug",
+    "medical/calcium/familial"
+  ],
+  "stabilizers/lithium-interactions": [
+    "bipolar/older-adults/levels",
+    "ect/medication/lithium-time",
+    "stabilizers/topiramate/lithium"
+  ],
+  "stabilizers/lithium-toxicity": [
+    "emergencies/lithium/acute",
+    "emergencies/lithium/chronic",
+    "emergencies/lithium/both",
+    "emergencies/lithium/baseline",
+    "emergencies/lithium/silent",
+    "emergencies/lithium-care/levels",
+    "emergencies/lithium-care/features",
+    "emergencies/lithium-care/chronic",
+    "emergencies/lithium-care/rebound",
+    "emergencies/lithium/serial"
+  ],
+  "perinatal/antipsychotic-labels": [
+    "perinatal/bipolar/first-milk",
+    "perinatal/antipsychotics/clozapine",
+    "antipsychotics/cariprazine/lactation"
+  ],
+  "stabilizers/valproate": [
+    "bipolar/principles/divalproex",
+    "bipolar/mania-selection/divalproex",
+    "bipolar/maintenance/divalproex",
+    "bipolar/youth/mania-later"
+  ],
+  "stabilizers/valproate-dose": [
+    "bipolar/monitoring/trough",
+    "bipolar/monitoring/divalproex",
+    "bipolar/monitoring/valproate-course"
+  ],
+  "stabilizers/valproate-safety": [
+    "stabilizers/valproate-dose/surgical",
+    "stabilizers/valproate-dose/platelets",
+    "stabilizers/valproate-ammonia/check",
+    "antipsychotics/acute-eps/medications"
+  ],
+  "stabilizers/valproate-ammonia": [
+    "stabilizers/valproate-safety/metabolic",
+    "stabilizers/valproate-safety/polg",
+    "stabilizers/valproate/free",
+    "stabilizers/topiramate/acidosis",
+    "medical/hepatic/ammonia"
+  ],
+  "stabilizers/valproate-interactions": [
+    "stabilizers/valproate-ammonia/combination",
+    "stabilizers/valproate-reproduction/hormones",
+    "antipsychotics/clozapine-level/valproate",
+    "substances/cannabis-epilepsy/valproate",
+    "substances/cannabis-epilepsy/intensify"
+  ],
+  "stabilizers/valproate-reproduction": [
+    "perinatal/anticonvulsants/feeding",
+    "perinatal/anticonvulsants/malformations",
+    "perinatal/anticonvulsants/phenotype"
+  ],
+  "stabilizers/carbamazepine": [
+    "bipolar/mania-selection/carbamazepine",
+    "bipolar/maintenance/carbamazepine",
+    "bipolar/monitoring/carbamazepine",
+    "stabilizers/oxcarbazepine/active",
+    "stabilizers/oxcarbazepine/cyp"
+  ],
+  "stabilizers/carbamazepine-monitoring": [
+    "bipolar/monitoring/carbamazepine-tests",
+    "stabilizers/carbamazepine-skin/first"
+  ],
+  "stabilizers/carbamazepine-skin": [
+    "bipolar/safety/rash",
+    "stabilizers/carbamazepine-monitoring/report"
+  ],
+  "stabilizers/carbamazepine-interactions": [
+    "stabilizers/carbamazepine/induction",
+    "stabilizers/valproate-interactions/epoxide"
+  ],
+  "stabilizers/lamotrigine": [
+    "bipolar/bipolar-depression/lamotrigine",
+    "bipolar/maintenance/lamotrigine",
+    "bipolar/bipolar-two-maintenance/lamotrigine",
+    "depression/adjuncts/lamotrigine",
+    "stabilizers/valproate-interactions/lamotrigine"
+  ],
+  "stabilizers/lamotrigine-dose": [
+    "bipolar/bipolar-depression/lamotrigine",
+    "stabilizers/valproate-interactions/halves",
+    "stabilizers/lamotrigine/inducers"
+  ],
+  "stabilizers/lamotrigine-interactions": [
+    "perinatal/anticonvulsants/kinetics",
+    "perinatal/anticonvulsants/postpartum",
+    "perinatal/planning/lamotrigine"
+  ],
+  "stabilizers/lamotrigine-safety": [
+    "stabilizers/lamotrigine-dose/gap",
+    "stabilizers/lamotrigine-dose/slower"
+  ],
+  "stabilizers/oxcarbazepine": [
+    "stabilizers/carbamazepine-skin/cross",
+    "stabilizers/carbamazepine-interactions/systems"
+  ],
+  "stabilizers/topiramate": [
+    "stabilizers/valproate-ammonia/combination",
+    "stabilizers/valproate-ammonia/cold",
+    "substances/alcohol-alternatives/dose",
+    "substances/alcohol-alternatives/higher",
+    "substances/alcohol-alternatives/interact",
+    "eating/binge-treatment/anticonvulsant",
+    "anxiety/dose-ranges/topiramate"
+  ],
+  "stabilizers/gabapentinoids": [
+    "anxiety/dose-ranges/gabapentinoids",
+    "anxiety/social-drugs/pregabalin",
+    "bipolar/comorbidity/anxiolytics",
+    "substances/alcohol-alternatives/form",
+    "substances/alcohol-alternatives/dose-gaba",
+    "substances/alcohol-alternatives/diversion"
+  ],
+  "stabilizers/antiseizure-effects": [
+    "stabilizers/valproate-safety/marrow",
+    "stabilizers/carbamazepine-monitoring/rare",
+    "stabilizers/lamotrigine-safety/meningitis",
+    "stabilizers/topiramate/ocular",
+    "stabilizers/gabapentinoids/severe",
+    "stabilizers/oxcarbazepine/reaction"
+  ],
+  "substances/alcohol-alternatives": [
+    "stabilizers/topiramate/alcohol",
+    "stabilizers/topiramate/bicarbonate",
+    "stabilizers/gabapentinoids/taper",
+    "professional/addiction-medication/alternatives",
+    "professional/addiction-medication/disulfiram"
+  ],
+  "geriatrics/brain-injury": [
+    "sleep/brain-injury/time",
+    "sleep/brain-injury/screen",
+    "sleep/brain-injury/interaction",
+    "sleep/brain-injury/cognition",
+    "medical/concussion/mri",
+    "medical/concussion/activity",
+    "medical/concussion/predict",
+    "medical/brain-injury/axons",
+    "medical/brain-injury/contusion",
+    "medical/brain-injury/extra",
+    "medical/brain-injury/beta",
+    "medical/brain-injury/stall",
+    "medical/brain-injury/behaviour",
+    "medical/brain-injury/screen"
+  ],
+  "forensics/corrections": [
+    "forensics/legal-system/custody",
+    "ethics/loyalty/torture",
+    "ethics/loyalty/charter",
+    "substances/opioids/custody",
+    "substances/federal-custody/policy",
+    "substances/federal-custody/scope",
+    "substances/federal-custody/sharing",
+    "substances/federal-custody/overdose"
+  ],
+  "forensics/high-risk": [
+    "forensics/sentencing/stage"
+  ],
+  "forensics/assessment": [
+    "forensics/legal-system/expert",
+    "forensics/legal-system/mohan",
+    "forensics/legal-system/gate",
+    "professional/testimony/retainer",
+    "professional/testimony/conflict",
+    "professional/testimony/assumption",
+    "forensics/third-party/consequences",
+    "forensics/third-party/privilege"
+  ],
+  "forensics/driving": [
+    "ect/recovery/driving",
+    "sleep/osa-care/risk",
+    "sleep/osa-care/verify",
+    "sleep/osa-care/commercial",
+    "professional/liability/belt",
+    "geriatrics/dementia-care/driving",
+    "geriatrics/dementia-care/driver-followup"
+  ],
+  "forensics/protect": [
+    "emergencies/violence/now",
+    "emergencies/violence/process",
+    "trauma/ipv-urgent/police",
+    "trauma/ipv-law/bond",
+    "ethics/confidentiality/notice",
+    "ethics/privacy/pipeda",
+    "ethics/confidentiality/risk"
+  ],
+  "forensics/reporting": [
+    "forensics/protect/three",
+    "forensics/protect/scope",
+    "forensics/driving/ontario",
+    "forensics/driving/aviation",
+    "forensics/driving/railway",
+    "forensics/driving/marine",
+    "ethics/maid-practice/thirty",
+    "ethics/maid-practice/ontario",
+    "trauma/ipv-children/report",
+    "trauma/ipv-children/participate",
+    "ethics/sexual-consent/agency",
+    "assessment/management/report"
+  ],
+  "forensics/community": [
+    "forensics/ontario-cto/threshold",
+    "forensics/ontario-cto/outside",
+    "forensics/ontario-cto/consent",
+    "forensics/community-evidence/canada",
+    "forensics/community-evidence/octet",
+    "forensics/community-care/admit"
+  ],
+  "forensics/ontario-cto": [
+    "forensics/community/diversion",
+    "forensics/community/preventive",
+    "forensics/community/supports",
+    "forensics/community-care/cooperate",
+    "forensics/community-care/admit",
+    "ethics/capacity/timing",
+    "ethics/capacity/appeal"
+  ],
+  "forensics/ontario-admission": [
+    "forensics/civil-commitment/treatment",
+    "forensics/civil-commitment/procedures",
+    "ethics/capacity/delay",
+    "ethics/capacity/pending",
+    "ethics/capacity/timing",
+    "ethics/capacity/appeal",
+    "ethics/substitute/admission",
+    "ethics/substitute/place",
+    "ethics/urgent-consent/objection"
+  ],
+  "childhood/stimulants": [
+    "eating/binge-treatment/vyvanse-dose",
+    "pharmacology/cyp/stimulants"
+  ],
+  "eating/binge-treatment": [
+    "childhood/stimulants/vyvanse",
+    "sleep/sleepwalking/eating"
+  ],
+  "medical/encephalitis": [
+    "psychosis/assessment/encephalitis",
+    "geriatrics/rapid-decline/immune"
+  ],
+  "medical/nmda": [
+    "medical/encephalitis/support",
+    "medical/encephalitis/panel",
+    "medical/paraneoplastic/empiric",
+    "medical/paraneoplastic/dual",
+    "medical/paraneoplastic/escalate",
+    "medical/paraneoplastic/severity"
+  ],
+  "medical/other-immune": [
+    "medical/encephalitis/possible"
+  ],
+  "medical/paraneoplastic": [
+    "medical/nmda/teratoma",
+    "medical/encephalitis/panel"
+  ],
+  "medical/catatonia": [
+    "psychosis/catatonia/threshold",
+    "psychosis/catatonia/medical",
+    "psychosis/catatonia/causes",
+    "psychosis/catatonia/safety",
+    "medical/nmda/catatonia",
+    "medical/catatonia-care/immobility",
+    "medical/catatonia-care/specificity",
+    "medical/catatonia-care/ect"
+  ],
+  "medical/thiamine": [
+    "substances/withdrawal-care/wernicke",
+    "substances/withdrawal-care/treat",
+    "substances/withdrawal-care/prophylaxis",
+    "substances/withdrawal-care/risk",
+    "substances/withdrawal-care/korsakoff",
+    "geriatrics/secondary-cognition/nonalcohol",
+    "geriatrics/secondary-cognition/partial",
+    "geriatrics/secondary-cognition/anatomy",
+    "geriatrics/secondary-cognition/longitudinal",
+    "geriatrics/secondary-cognition/imaging"
+  ],
+  "substances/withdrawal-care": [
+    "medical/thiamine/caine",
+    "medical/thiamine/metabolism",
+    "perinatal/pregnancy-alcohol/disclosure",
+    "substances/youth-hospital/withdrawal",
+    "late-life/delirium-medication/thiamine"
+  ],
+  "geriatrics/secondary-cognition": [
+    "medical/thiamine/caine",
+    "medical/thiamine/conversation",
+    "medical/thiamine/cerebellar",
+    "medical/hiv/signals",
+    "medical/hiv/mild",
+    "medical/hiv/workup",
+    "medical/hiv/suppression",
+    "medical/hiv/escape"
+  ],
+  "medical/huntington": [
+    "geriatrics/huntington/gene",
+    "geriatrics/huntington/ranges",
+    "geriatrics/huntington/intermediate",
+    "geriatrics/huntington/presentation",
+    "geriatrics/huntington/mental",
+    "geriatrics/huntington/chorea",
+    "geriatrics/huntington/imaging",
+    "geriatrics/huntington/testing",
+    "antipsychotics/tardive-treatment/target",
+    "antipsychotics/tardive-treatment/older"
+  ],
+  "geriatrics/huntington": [
+    "medical/huntington/anticipation",
+    "medical/huntington/movement",
+    "medical/huntington/chorea",
+    "medical/huntington/planning",
+    "medical/huntington/contra",
+    "medical/huntington/supervision",
+    "medical/huntington/cyp",
+    "medical/huntington/age"
+  ],
+  "medical/multiple-sclerosis": [
+    "depression/neurology/ms",
+    "depression/neurology/ms-safety",
+    "depression/neurology/ms-care",
+    "bipolar/differential/neurology",
+    "geriatrics/other-causes/demyelination",
+    "geriatrics/other-causes/context",
+    "geriatrics/other-causes/course"
+  ],
+  "medical/parkinson": [
+    "geriatrics/parkinson/motor",
+    "geriatrics/parkinson/frequency",
+    "geriatrics/parkinson/associations",
+    "geriatrics/parkinson/risk",
+    "geriatrics/parkinson-treatment/levodopa",
+    "geriatrics/parkinson-treatment/agonists",
+    "geriatrics/parkinson-treatment/maob",
+    "geriatrics/parkinson-treatment/comt",
+    "geriatrics/parkinson-treatment/amantadine",
+    "geriatrics/parkinson-treatment/rehab",
+    "geriatrics/parkinson-psychiatry/off",
+    "geriatrics/parkinson-psychiatry/first",
+    "geriatrics/parkinson-psychiatry/risks",
+    "geriatrics/parkinson-psychiatry/apathy",
+    "geriatrics/parkinson-psychiatry/engage",
+    "geriatrics/parkinson-psychosis/order",
+    "geriatrics/parkinson-psychosis/antipsychotic",
+    "medical/huntington/indications"
+  ],
+  "geriatrics/parkinson": [
+    "medical/parkinson/prodrome",
+    "medical/parkinson/trap",
+    "medical/parkinson/gait",
+    "medical/parkinson/sequence"
+  ],
+  "geriatrics/parkinson-psychiatry": [
+    "medical/parkinson/screen",
+    "medical/parkinson/predictors"
+  ],
+  "medical/brain-injury": [
+    "geriatrics/brain-injury/mechanism",
+    "geriatrics/brain-injury/gcs",
+    "geriatrics/brain-injury/loc",
+    "geriatrics/brain-injury/amnesia",
+    "geriatrics/brain-injury/attention",
+    "geriatrics/brain-injury/emotional",
+    "geriatrics/brain-injury/risk",
+    "geriatrics/brain-injury/unexpected",
+    "sleep/brain-injury/melatonin",
+    "sleep/brain-injury/trazodone",
+    "sleep/brain-injury/monitor"
+  ],
+  "medical/concussion": [
+    "geriatrics/brain-injury/physical",
+    "geriatrics/brain-injury/unexpected",
+    "sleep/brain-injury/first",
+    "medical/brain-injury/extra",
+    "assessment/anxiety-scales/primary",
+    "assessment/anxiety-scales/pcl-score"
+  ],
+  "depression/dose-adjustments": [
+    "late-life/anxiety-treatment/label-qt",
+    "late-life/anxiety-treatment/label-cyp"
+  ],
+  "medical/epilepsy": [
+    "depression/neurology/timing",
+    "depression/neurology/worsen",
+    "depression/neurology/sequence",
+    "depression/neurology/avoid",
+    "somatic/functional-seizures/overlap",
+    "somatic/functional-seizures/video",
+    "stabilizers/antiseizure-effects/levetiracetam",
+    "stabilizers/antiseizure-effects/perampanel",
+    "medical/encephalitis/lgi1",
+    "medical/medication/pattern",
+    "medical/medication/agents",
+    "substances/cannabis-epilepsy/approval",
+    "substances/cannabis-epilepsy/valproate",
+    "substances/cannabis-epilepsy/sedation",
+    "psychosis/medical/epilepsy"
+  ],
+  "somatic/functional-seizures": [
+    "medical/epilepsy/absence",
+    "medical/epilepsy/automatisms",
+    "medical/epilepsy/postictal",
+    "trauma/amnesia/associated",
+    "trauma/identity/mimics",
+    "medical/epilepsy/help",
+    "medical/epilepsy/aid"
+  ],
+  "medical/heart": [
+    "depression/systemic-illness/overlap",
+    "depression/systemic-illness/mechanisms",
+    "depression/systemic-illness/screen",
+    "depression/systemic-illness/post"
+  ],
+  "medical/oncology": [
+    "depression/systemic-illness/risk",
+    "depression/systemic-illness/inflammation",
+    "depression/systemic-illness/paroxetine",
+    "pharmacology/combinations/tamoxifen",
+    "medical/palliative/triggers",
+    "medical/palliative/haloperidol"
+  ],
+  "medical/palliative": [
+    "late-life/delirium-decisions/definitions",
+    "late-life/delirium-decisions/reversible",
+    "late-life/delirium-decisions/sedation",
+    "late-life/delirium-risk/terminal",
+    "medical/oncology/team",
+    "ethics/maid-practice/respond",
+    "ethics/urgent-consent/dnr",
+    "ethics/urgent-consent/rasouli",
+    "late-life/delirium-medication/route",
+    "late-life/delirium-medication/old-dose"
+  ],
+  "medical/delirium": [
+    "late-life/delirium/core",
+    "late-life/delirium/observe",
+    "late-life/delirium/time",
+    "late-life/delirium/motor",
+    "late-life/delirium-screening/algorithm",
+    "late-life/delirium-screening/fourat",
+    "late-life/delirium-workup/immediate",
+    "late-life/delirium-workup/metabolic",
+    "late-life/delirium-workup/urine",
+    "late-life/delirium-workup/imaging",
+    "late-life/delirium-workup/eeg",
+    "late-life/delirium-prevention/help",
+    "late-life/delirium-medication/threshold",
+    "medical/palliative/triggers",
+    "late-life/delirium-medication/effect",
+    "late-life/delirium-recovery/medications",
+    "medical/hepatic/alternatives",
+    "assessment/lifespan-history/three",
+    "medical/hepatic/ammonia"
+  ],
+  "late-life/delirium-decisions": [
+    "medical/palliative/terminal",
+    "ethics/capacity/two"
+  ],
+  "substances/tobacco": [
+    "psychosis/smoking/prevalence",
+    "psychosis/smoking/metabolism",
+    "antipsychotics/clozapine-level/smoke",
+    "substances/youth-vaping/survey",
+    "substances/youth-vaping/screen",
+    "substances/youth-vaping/tools"
+  ],
+  "substances/cessation": [
+    "psychosis/smoking/motivate",
+    "psychosis/smoking/options",
+    "psychosis/smoking/watch",
+    "substances/youth-vaping-care/goals",
+    "substances/youth-vaping-care/approval",
+    "substances/nicotine/varenicline-course",
+    "substances/nicotine/varenicline-kidney"
+  ],
+  "substances/nicotine": [
+    "psychosis/smoking/nrt",
+    "substances/alcohol-concurrent/nicotine",
+    "professional/addiction-medication/duration",
+    "substances/youth-vaping-care/estimate",
+    "substances/youth-vaping-care/patch",
+    "substances/youth-vaping-care/bupropion",
+    "substances/youth-vaping-care/varenicline",
+    "depression/interactions/brugada"
+  ],
+  "substances/opioid-pregnancy": [
+    "perinatal/other-exposures/methadone",
+    "perinatal/other-exposures/neonatal",
+    "perinatal/other-exposures/feeding",
+    "perinatal/other-exposures/postpartum",
+    "perinatal/other-exposures/milk",
+    "perinatal/other-exposures/onset",
+    "perinatal/other-exposures/observation",
+    "perinatal/other-exposures/esc",
+    "perinatal/other-exposures/finnegan",
+    "perinatal/other-exposures/room",
+    "perinatal/other-exposures/medication",
+    "perinatal/other-exposures/naloxone"
+  ],
+  "substances/assessment": [
+    "psychotherapy/brief-interventions/model",
+    "psychotherapy/brief-interventions/advice",
+    "psychotherapy/brief-interventions/unready",
+    "psychotherapy/interviewing/purpose",
+    "professional/concurrent/service",
+    "professional/concurrent/reverse",
+    "professional/concurrent/telescoping",
+    "professional/integrated-care/models",
+    "substances/youth-hospital/entry",
+    "substances/youth-hospital/use",
+    "substances/youth-screening/s2bi"
+  ],
+  "sexuality/androgen-blockers": [
+    "stabilizers/lithium-interactions/diuretics"
+  ],
+  "sexuality/feminizing": [
+    "pharmacology/combinations/direction"
+  ],
+  "sexuality/sexual-effects": [
+    "pharmacology/adverse/baseline",
+    "pharmacology/adverse/underreporting",
+    "depression/tolerability/sexual",
+    "depression/tolerability/sexual-class",
+    "depression/tolerability/sexual-bands",
+    "pharmacology/adverse/approach",
+    "pharmacology/adverse/prolactin",
+    "antipsychotics/prolactin/ask",
+    "stabilizers/lithium-effects/sexual"
+  ],
+  "sexuality/erectile-care": [
+    "pharmacology/other/priapism"
+  ],
+  "sexuality/gender-assessment": [
+    "sexuality/interests/identity"
+  ],
+  "anxiety/late-life": [
+    "late-life/anxiety-assessment/gai",
+    "late-life/anxiety-assessment/dementia",
+    "late-life/anxiety-treatment/steps",
+    "late-life/anxiety-treatment/class",
+    "late-life/anxiety-treatment/compare",
+    "late-life/anxiety-treatment/qt",
+    "late-life/anxiety-treatment/pregabalin"
+  ],
+  "anxiety/dose-ranges": [
+    "late-life/anxiety-treatment/venlafaxine",
+    "late-life/anxiety-treatment/qt",
+    "late-life/anxiety-treatment/label-qt",
+    "late-life/anxiety-treatment/label-cyp"
+  ],
+  "sleep/youth": [
+    "childhood/child-sleep/sequence",
+    "childhood/child-sleep/adjust",
+    "childhood/child-sleep/indication",
+    "childhood/child-sleep/timing",
+    "childhood/child-sleep/safety",
+    "childhood/child-sleep/strategy"
+  ],
+  "sleep/hypnotics": [
+    "geriatrics/deprescribing-antipsychotics/evidence-sleep",
+    "geriatrics/deprescribing-antipsychotics/stop-sleep",
+    "geriatrics/deprescribing-antipsychotics/residence",
+    "substances/benzodiazepines/rate",
+    "substances/benzodiazepines/rebound",
+    "substances/benzodiazepines/substitute",
+    "perinatal/anxiety/z-drugs"
+  ],
+  "sleep/regulation": [
+    "neuroscience/wakefulness/targets",
+    "neuroscience/wakefulness/subtypes",
+    "neuroscience/wakefulness/melatonin"
+  ],
+  "sleep/brain-injury": [
+    "geriatrics/post-stroke-fatigue/screen",
+    "geriatrics/post-stroke-fatigue/medication",
+    "sleep/narcolepsy-treatment/pregnancy",
+    "sleep/narcolepsy-treatment/contraception",
+    "sleep/narcolepsy-treatment/mod-mood",
+    "sleep/narcolepsy-treatment/mod-skin"
+  ],
+  "sleep/kleine-levin": [
+    "geriatrics/other-causes/comparison"
+  ],
+  "sleep/narcolepsy": [
+    "geriatrics/niemann-pick/cataplexy"
+  ],
+  "sleep/narcolepsy-treatment": [
+    "pharmacology/combinations/pill",
+    "bipolar/safety/other",
+    "substances/sedatives/ghb"
+  ],
+  "sleep/hypersomnolence": [
+    "geriatrics/parkinson-psychosis/modafinil",
+    "sleep/narcolepsy-treatment/pregnancy"
+  ],
+  "sleep/osa-care": [
+    "geriatrics/post-stroke-fatigue/apnea",
+    "sleep/narcolepsy-treatment/pregnancy",
+    "sleep/narcolepsy-treatment/contraception"
+  ],
+  "sleep/central": [
+    "geriatrics/post-stroke-fatigue/apnea"
+  ],
+  "sleep/delayed": [
+    "sleep/circadian/phase",
+    "sleep/circadian/chronotherapy",
+    "childhood/child-sleep/phase"
+  ],
+  "sleep/irregular": [
+    "geriatrics/deprescribing-antipsychotics/residence"
+  ],
+  "sleep/shifts": [
+    "sleep/narcolepsy-treatment/pregnancy",
+    "sleep/narcolepsy-treatment/contraception",
+    "sleep/narcolepsy-treatment/mod-mood",
+    "sleep/narcolepsy-treatment/mod-skin",
+    "bipolar/diagnosis/sleep"
+  ],
+  "sleep/terrors": [
+    "anxiety/panic/nocturnal"
+  ],
+  "sleep/sleepwalking": [
+    "forensics/mental-disorder/factors"
+  ],
+  "sleep/nightmares": [
+    "trauma/drugs/nightmares",
+    "trauma/drugs/sleep"
+  ],
+  "sleep/rbd": [
+    "geriatrics/parkinson-psychosis/rbd",
+    "geriatrics/psychosis-dementia/rbd",
+    "geriatrics/lewy-bodies/sleep",
+    "geriatrics/lewy-bodies/revised",
+    "geriatrics/lewy-bodies/indicative"
+  ],
+  "sleep/rls-care": [
+    "geriatrics/parkinson-psychosis/rls",
+    "geriatrics/parkinson-psychosis/driving",
+    "geriatrics/parkinson-treatment/agonists",
+    "substances/gambling/medication"
+  ],
+  "somatic/imposed": [
+    "forensics/reporting/child"
+  ],
+  "somatic/fibromyalgia-drugs": [
+    "stabilizers/gabapentinoids/fibromyalgia",
+    "stabilizers/gabapentinoids/pregabalin-renal",
+    "stabilizers/gabapentinoids/opioids",
+    "depression/dose-adjustments/alcohol",
+    "depression/dose-adjustments/duloxetine",
+    "depression/dose-adjustments/jaundice"
+  ],
+  "somatic/fibromyalgia-limits": [
+    "substances/opioid-pain/initial",
+    "substances/cannabis-care/historical",
+    "substances/cannabis-pain/fibromyalgia"
+  ],
+  "somatic/crps": [
+    "somatic/symptoms/response",
+    "somatic/symptoms/pain"
+  ],
+  "substances/alcohol-concurrent": [
+    "depression/dose-adjustments/alcohol",
+    "depression/dose-adjustments/jaundice",
+    "professional/choosing/alcohol",
+    "professional/addiction-medication/ssri"
+  ],
+  "sexuality/pelvic": [
+    "somatic/symptoms/pain",
+    "somatic/symptoms/medical"
+  ],
+  "anxiety/perinatal": [
+    "perinatal/anxiety/first",
+    "perinatal/anxiety/second",
+    "perinatal/anxiety/third",
+    "perinatal/anxiety/avoid"
+  ],
+  "anxiety/generalized": [
+    "anxiety/assessment/gad-window",
+    "anxiety/gad-drugs/first",
+    "anxiety/gad-drugs/other-first",
+    "anxiety/gad-drugs/sequence"
+  ],
+  "anxiety/panic": [
+    "anxiety/assessment/mac-panic",
+    "professional/cultural-distress/soul",
+    "professional/cultural-distress/support"
+  ],
+  "ocd/recognition": [
+    "anxiety/assessment/mac-ocd",
+    "somatic/health-fears/ocd",
+    "personality/cluster-c/ocd",
+    "psychosis/symptoms/delusion"
+  ],
+  "trauma/ptsd": [
+    "anxiety/assessment/mac-ptsd",
+    "assessment/anxiety-scales/checklist",
+    "assessment/anxiety-scales/primary",
+    "assessment/anxiety-scales/pcl-score",
+    "assessment/anxiety-scales/pcl-pattern"
+  ],
+  "sleep/lemborexant": [
+    "sleep/hypnotics/action",
+    "sleep/hypnotics/effect",
+    "sleep/hypnotics/adverse",
+    "sleep/hypnotics/active"
+  ],
+  "substances/alcohol-evidence": [
+    "perinatal/other-exposures/naltrexone",
+    "substances/youth-formulary/acamprosate"
+  ],
+  "late-life/delirium-medication": [
+    "medical/delirium/harms",
+    "substances/withdrawal-care/treat"
+  ],
+  "medical/wilson": [
+    "childhood/developmental-syndromes/wilson",
+    "emergencies/tremor/wilson",
+    "geriatrics/niemann-pick/differential"
+  ],
+  "childhood/developmental-syndromes": [
+    "medical/wilson/tests"
+  ],
+  "medical/hiv": [
+    "geriatrics/secondary-cognition/pattern",
+    "geriatrics/secondary-cognition/risk",
+    "geriatrics/secondary-cognition/frequency",
+    "geriatrics/secondary-cognition/course",
+    "geriatrics/secondary-cognition/acute",
+    "geriatrics/secondary-cognition/investigation",
+    "trauma/ipv-urgent/pep",
+    "trauma/ipv-urgent/timing",
+    "geriatrics/secondary-cognition/evidence",
+    "medical/neurosyphilis/hiv"
+  ],
+  "late-life/delirium-workup": [
+    "medical/hepatic/precipitants",
+    "medical/hepatic/ammonia",
+    "medical/thyroid/illness"
+  ],
+  "medical/thyroid": [
+    "stabilizers/lithium-effects/thyroid",
+    "bipolar/safety/endocrine",
+    "medical/other-immune/term",
+    "medical/other-immune/antibodies",
+    "stabilizers/lithium-monitoring/organ"
+  ],
+  "medical/calcium": [
+    "stabilizers/lithium-effects/calcium",
+    "eating/instability/calcium"
+  ],
+  "medical/electrolytes": [
+    "depression/interactions/sodium",
+    "depression/interactions/sodium-onset",
+    "late-life/antidepressant-safety/symptoms",
+    "late-life/antidepressant-safety/sodium",
+    "eating/refeeding/demyelination",
+    "eating/instability/electrical",
+    "eating/complications/rhythm",
+    "bipolar/monitoring/carbamazepine-tests"
+  ],
+  "medical/medication": [
+    "depression/secondary/agents",
+    "depression/secondary/specific",
+    "depression/secondary/safety",
+    "bipolar/differential/medications",
+    "bipolar/induced/steroids",
+    "psychosis/induced/agents",
+    "psychosis/induced/overlap",
+    "anxiety/assessment/medications",
+    "anxiety/assessment/psychotropic",
+    "sleep/induced/drugs",
+    "medical/parkinson/meds",
+    "medical/hepatic/sedatives",
+    "late-life/delirium-workup/exposure"
+  ],
+  "anxiety/assessment": [
+    "medical/thyroid/activation",
+    "assessment/anxiety-scales/gad",
+    "assessment/anxiety-scales/ham"
+  ],
+  "geriatrics/case-finding": [
+    "medical/b12/metabolites"
+  ],
+  "ect/pregnancy": [
+    "perinatal/somatic/urgent",
+    "perinatal/somatic/safety",
+    "perinatal/somatic/postpartum",
+    "perinatal/somatic/position",
+    "perinatal/somatic/anaesthesia"
+  ],
+  "ethics/maid-safeguards": [
+    "ethics/maid/tracks",
+    "ethics/maid/consent",
+    "ethics/substitute/forms"
+  ],
+  "ethics/maid-practice": [
+    "ethics/maid/crisis",
+    "ethics/maid/mental",
+    "ethics/maid-voluntariness/raising",
+    "ethics/maid-voluntariness/threats",
+    "forensics/reporting/maid"
+  ],
+  "studies/youth": [
+    "ocd/youth/pots",
+    "ocd/youth/remission",
+    "ocd/youth/effect",
+    "ocd/youth/p2",
+    "ocd/youth/p2-results",
+    "childhood/tic-care/trial",
+    "childhood/tic-care/hrt",
+    "childhood/tic-care/cbit"
+  ],
+  "ocd/youth": [
+    "studies/youth/response"
+  ],
+  "antipsychotics/cariprazine": [
+    "bipolar/update/cariprazine",
+    "depression/adjuncts/cariprazine",
+    "antipsychotics/akathisia/barnes"
+  ],
+  "ethics/consent": [
+    "forensics/negligence/consent",
+    "ethics/disclosure/reibl",
+    "ethics/disclosure/content",
+    "ethics/capacity/two",
+    "ect/assessment/risks"
+  ],
+  "ethics/capacity": [
+    "forensics/civil-commitment/treatment",
+    "late-life/delirium-decisions/tool",
+    "forensics/ontario-admission/review",
+    "forensics/ontario-admission/advice-exceptions"
+  ],
+  "forensics/civil-commitment": [
+    "ethics/capacity/two",
+    "ethics/capacity/starson",
+    "forensics/statutory-principles/charter",
+    "forensics/disability-rights/positions",
+    "forensics/disability-rights/asymmetry",
+    "substances/assessment/coercion",
+    "substances/assessment/coercion-evidence"
+  ],
+  "ethics/substitute": [
+    "ethics/capacity/specific",
+    "late-life/delirium-decisions/substitute"
+  ],
+  "ethics/minors": [
+    "forensics/reporting/child",
+    "sexuality/access/capacity",
+    "trauma/ipv-children/report",
+    "ethics/sexual-consent/general",
+    "ethics/sexual-consent/parents",
+    "ethics/research/qc-research",
+    "ethics/research/dissent",
+    "forensics/ontario-admission/child",
+    "forensics/ontario-admission/advice-age",
+    "ethics/substitute/ages",
+    "forensics/reporting/age",
+    "forensics/reporting/emotional",
+    "forensics/reporting/privilege",
+    "forensics/ontario-admission/child-rights"
+  ],
+  "ethics/urgent-consent": [
+    "ethics/substitute/wishes",
+    "ethics/consent/withdraw"
+  ],
+  "ethics/maid": [
+    "ethics/capacity/appreciate",
+    "ethics/maid-capacity/causal",
+    "ethics/maid-voluntariness/distinction"
+  ],
+  "ect/assessment": [
+    "ethics/consent/withdraw",
+    "ethics/consent/written"
+  ],
+  "professional/cannabis": [
+    "substances/cannabis-youth/age",
+    "substances/cannabis-youth/labels",
+    "substances/cannabis-youth/services",
+    "substances/cannabinoid-psychiatry/conclusion",
+    "substances/cannabis-care/policy",
+    "substances/cannabis-authorization/transition",
+    "substances/cannabis-authorization/clinician",
+    "substances/cannabis-authorization/registration",
+    "substances/cannabis-authorization/quantity",
+    "substances/cannabis-authorization/duration",
+    "substances/cannabis-authorization/delivery",
+    "substances/cannabis-follow-up/bc-assessment",
+    "substances/cannabis-follow-up/ontario"
+  ],
+  "substances/cannabis-authorization": [
+    "professional/cannabis/roles",
+    "professional/cannabis/police"
+  ],
+  "substances/cannabis-youth": [
+    "childhood/youth-cannabis/acute",
+    "childhood/youth-cannabis/driving",
+    "childhood/youth-cannabis/iq",
+    "substances/youth-vaping/terms",
+    "substances/youth-vaping/lung"
+  ],
+  "childhood/youth-cannabis": [
+    "substances/cannabis-youth/age",
+    "substances/cannabis-youth/survey",
+    "substances/cannabis-youth/storage",
+    "substances/youth-vaping/contents",
+    "substances/youth-vaping/mood",
+    "substances/youth-vaping/vitamin",
+    "substances/youth-vaping-care/cannabis",
+    "substances/cannabis-acute/body",
+    "substances/cannabis-care/psychosis",
+    "substances/cannabis-acute/onset"
+  ],
+  "substances/cannabinoid-psychiatry": [
+    "bipolar/cannabis/recommendation",
+    "bipolar/cannabis/history",
+    "bipolar/cannabis/suicide",
+    "substances/cannabis-pain/anxiety",
+    "substances/cannabis-pain/depression"
+  ],
+  "substances/cannabis-care": [
+    "substances/cannabis-follow-up/adaptation",
+    "substances/cannabis-adverse/chs",
+    "substances/cannabis-adverse/interval",
+    "psychosis/prevention-services/cannabis",
+    "psychosis/prevention-services/goal",
+    "psychosis/prevention-services/approach",
+    "substances/youth-screening/cast",
+    "substances/youth-screening/cudit",
+    "childhood/youth-cannabis/iq"
+  ],
+  "substances/cannabis-follow-up": [
+    "professional/cannabis/competence",
+    "substances/cannabis-care/policy",
+    "substances/cannabis-care/contraindications",
+    "substances/cannabis-authorization/quantity"
+  ],
+  "substances/cannabis-products": [
+    "substances/cannabis-adverse/interval",
+    "substances/cannabis-care/historical-time",
+    "substances/cannabis-authorization/equivalence"
+  ],
+  "substances/cannabis-adverse": [
+    "substances/cannabis-care/contraindications",
+    "substances/cannabis-care/older",
+    "substances/cannabis-products/smoke",
+    "substances/cannabinoid-psychiatry/suicide",
+    "substances/cannabis-products/oral-cbd",
+    "substances/cannabis-products/nabilone-risk",
+    "substances/cannabis-products/nabilone-stop"
+  ],
+  "substances/medical-cannabis": [
+    "substances/cannabis-products/nabilone",
+    "substances/cannabis-products/nabiximols",
+    "substances/cannabis-epilepsy/approval"
+  ],
+  "substances/cannabis-evidence": [
+    "geriatrics/agitation-drugs/refractory",
+    "childhood/tic-medication/cannabinoid"
+  ],
+  "trauma/drugs": [
+    "substances/cannabinoid-psychiatry/ptsd",
+    "substances/cannabis-pain/anxiety",
+    "trauma/ipv-care/medication"
+  ],
+  "sleep/induced": [
+    "substances/cannabinoid-psychiatry/sleep",
+    "substances/cannabis-pain/sleep"
+  ],
+  "development/autism-treatment": [
+    "substances/cannabis-epilepsy/autism"
+  ],
+  "professional/review": [
+    "research/safety/culture",
+    "research/safety/track",
+    "research/safety/hindsight",
+    "research/safety/protection",
+    "research/safety/follow",
+    "research/improvement/audit",
+    "research/improvement/prospective"
+  ],
+  "research/safety": [
+    "professional/review/participate",
+    "ethics/safety/protection",
+    "ethics/safety/limit",
+    "ethics/safety/previous"
+  ],
+  "research/improvement": [
+    "professional/review/scorecard",
+    "professional/review/external"
+  ],
+  "ethics/loyalty": [
+    "ethics/consent/fiduciary",
+    "ethics/disclosure/reibl",
+    "forensics/assessment/dual",
+    "ethics/research/roles",
+    "substances/federal-custody/sharing"
+  ],
+  "ethics/code": [
+    "ethics/consent/autonomy",
+    "ethics/consent/tensions",
+    "forensics/reporting/abuse",
+    "forensics/reporting/fitness",
+    "ethics/equity/trc",
+    "professional/teamwork/duty",
+    "sexuality/access/identity",
+    "sexuality/access/scope"
+  ],
+  "ethics/conscience": [
+    "ethics/urgent-consent/threshold",
+    "ethics/maid-practice/objection",
+    "sexuality/access/conscience",
+    "sexuality/access/refer"
+  ],
+  "professional/physician": [
+    "forensics/reporting/fitness",
+    "forensics/reporting/response",
+    "forensics/reporting/care",
+    "ethics/stigma/self"
+  ],
+  "professional/burnout": [
+    "professional/physician/distinction",
+    "professional/physician/program",
+    "ethics/stigma/self",
+    "ethics/code/peers",
+    "assessment/anxiety-scales/gad"
+  ],
+  "research/trials": [
+    "ethics/research/register",
+    "ethics/research/new",
+    "ethics/research/phase",
+    "ethics/placebo/equipoise",
+    "ethics/placebo/active",
+    "ethics/placebo/noninferior",
+    "studies/star-d/design",
+    "studies/cutlass/compare",
+    "psychosis/maintenance/design"
+  ],
+  "ethics/research": [
+    "ethics/loyalty/disclose",
+    "ethics/placebo/equipoise",
+    "ethics/placebo/requirements"
+  ],
+  "ethics/equity": [
+    "ethics/research/indigenous",
+    "professional/culture/humility",
+    "professional/indigenous-care/resources"
+  ],
+  "ethics/placebo": [
+    "research/trials/mask"
+  ],
+  "research/appraisal": [
+    "depression/care/evidence-high",
+    "depression/care/evidence-low",
+    "depression/care/lines",
+    "bipolar/principles/levels",
+    "psychosis/guidance/design"
+  ],
+  "research/design": [
+    "studies/ace/design",
+    "studies/step-bd/causal"
+  ],
+  "research/validity": [
+    "substances/oat/confounding",
+    "substances/opioid-pregnancy/inference"
+  ],
+  "research/inference": [
+    "studies/cutlass/endpoint",
+    "studies/cutlass/qol",
+    "studies/cutlass/symptoms"
+  ],
+  "research/tests": [
+    "studies/catie/design",
+    "studies/catie/olanzapine"
+  ],
+  "research/risk": [
+    "studies/cipriani/placebo",
+    "substances/alcohol-medication/any",
+    "substances/alcohol-medication/heavy"
+  ],
+  "research/effects": [
+    "studies/cutlass/ranking",
+    "studies/cutlass/direction"
+  ],
+  "research/synthesis": [
+    "studies/cipriani/network",
+    "studies/cipriani/certainty",
+    "studies/cipriani/indirect"
+  ],
+  "research/diagnosis": [
+    "depression/screening/trial",
+    "depression/screening/accuracy",
+    "depression/screening/overdiagnosis"
+  ],
+  "epidemiology/mood": [
+    "depression/burden/trend",
+    "depression/burden/unipolar",
+    "depression/persistent/burden",
+    "bipolar/recognition/canada",
+    "bipolar/recognition/international",
+    "psychotherapy/genetics/heritability",
+    "bipolar/course/relatives",
+    "depression/presentation/family"
+  ],
+  "epidemiology/bipolar": [
+    "bipolar/course/age",
+    "bipolar/course/recurrence",
+    "bipolar/course/social",
+    "bipolar/course/trajectory",
+    "bipolar/course/function",
+    "bipolar/course/coexisting",
+    "bipolar/suicide/attempts",
+    "bipolar/suicide/absolute",
+    "bipolar/comorbidity/frequency",
+    "bipolar/comorbidity/ocd",
+    "bipolar/comorbidity/adhd",
+    "bipolar/comorbidity/prevalence",
+    "bipolar/substance-use/prevalence",
+    "bipolar/physical/longevity",
+    "bipolar/physical/burden"
+  ],
+  "epidemiology/depression": [
+    "depression/presentation/prevalence",
+    "depression/presentation/onset",
+    "depression/presentation/slower",
+    "depression/presentation/recurrence",
+    "depression/assessment/static",
+    "depression/assessment/physical",
+    "depression/assessment/substances",
+    "depression/assessment/dynamic",
+    "depression/assessment/focused",
+    "depression/burden/course",
+    "depression/persistent/history",
+    "depression/persistent/predictors",
+    "perinatal/timing/prevalence",
+    "perinatal/planning/timing"
+  ],
+  "epidemiology/irritability": [
+    "depression/irritability/population",
+    "depression/irritability/family",
+    "depression/irritability/trigger",
+    "bipolar/youth/switch",
+    "development/adhd-course/dmdd"
+  ],
+  "epidemiology/psychosis": [
+    "psychosis/trajectory/prevalence",
+    "psychosis/trajectory/onset",
+    "psychosis/trajectory/sex",
+    "psychosis/trajectory/genes",
+    "psychosis/trajectory/environment",
+    "psychosis/youth/age",
+    "psychosis/schizoaffective/frequency",
+    "psychosis/schizoaffective/outcome",
+    "psychosis/safety/mortality",
+    "psychosis/safety/context",
+    "psychosis/safety/predictors",
+    "psychosis/monitoring/mortality",
+    "psychosis/youth-drugs/risk",
+    "ocd/overlap/schizophrenia"
+  ],
+  "epidemiology/attention": [
+    "childhood/adhd-age/rates",
+    "childhood/adhd-age/familial",
+    "childhood/adhd-age/ascertainment",
+    "development/adhd/timing",
+    "development/adhd-course/prevalence",
+    "development/adhd-course/temperament",
+    "development/adhd-course/birth",
+    "development/adhd-course/exposures",
+    "childhood/adhd-overlap/burden",
+    "childhood/adhd-overlap/ages",
+    "childhood/adhd-overlap/borderline",
+    "childhood/adhd-conditions/learning",
+    "childhood/adhd-conditions/eating",
+    "childhood/adhd-conditions/autism",
+    "development/adhd-course/externalizing"
+  ],
+  "epidemiology/behaviour": [
+    "development/oppositional/prevalence",
+    "development/oppositional/future",
+    "development/oppositional/trajectory",
+    "development/conduct-course/frequency",
+    "development/conduct-course/community",
+    "development/conduct-course/later",
+    "development/conduct-course/education",
+    "development/impulse-course/frequency",
+    "development/impulse-course/biology",
+    "development/impulse-course/coexist",
+    "development/conduct-course/family"
+  ],
+  "epidemiology/tics": [
+    "development/tic-patterns/prevalence",
+    "development/tic-patterns/genetic",
+    "development/tic-patterns/severity",
+    "development/tic-patterns/triggers",
+    "development/tic-patterns/adult",
+    "development/tic-patterns/impact",
+    "development/tic-differential/adhd",
+    "development/tic-differential/ocd",
+    "development/tic-differential/development"
+  ],
+  "epidemiology/autism": [
+    "childhood/autism-detection/rates",
+    "childhood/autism-detection/recurrence",
+    "childhood/autism-detection/timing",
+    "development/autism-course/predictors",
+    "development/autism-course/mental",
+    "development/autism-course/timing",
+    "childhood/autism-comorbidity/children",
+    "childhood/autism-comorbidity/medical",
+    "childhood/autism-evidence/syndromes",
+    "perinatal/planning/bias"
+  ],
+  "epidemiology/anxiety": [
+    "anxiety/assessment/prevalence",
+    "anxiety/assessment/onset",
+    "anxiety/assessment/vulnerability",
+    "anxiety/assessment/multiple",
+    "anxiety/assessment/burden",
+    "anxiety/comorbidity/overall",
+    "anxiety/comorbidity/burden",
+    "anxiety/separation/later",
+    "anxiety/separation/prevalence",
+    "anxiety/separation/risk",
+    "anxiety/youth/rates",
+    "anxiety/youth/common"
+  ],
+  "epidemiology/phobias": [
+    "anxiety/phobias/age",
+    "anxiety/phobias/course",
+    "anxiety/phobias/risk",
+    "anxiety/social/course",
+    "anxiety/social/epidemiology",
+    "anxiety/social/risk",
+    "anxiety/social/avoidant",
+    "anxiety/social/comorbidity",
+    "anxiety/social/course-peak"
+  ],
+  "epidemiology/panic": [
+    "anxiety/panic/epidemiology",
+    "anxiety/panic/onset",
+    "anxiety/panic/heritability",
+    "anxiety/panic/outcome",
+    "anxiety/panic/course",
+    "anxiety/panic/risk",
+    "anxiety/panic/sensitivity",
+    "anxiety/panic/comorbidity",
+    "anxiety/panic/medical-overlap",
+    "anxiety/generalized/prevalence",
+    "anxiety/generalized/epidemiology",
+    "anxiety/generalized/risk",
+    "anxiety/generalized/comorbidity",
+    "anxiety/generalized/sex",
+    "anxiety/panic/overlap",
+    "anxiety/panic/relation",
+    "anxiety/generalized/course"
+  ],
+  "epidemiology/obsessive": [
+    "ocd/course/prevalence",
+    "ocd/course/genetics",
+    "ocd/course/onset",
+    "ocd/course/blocs",
+    "ocd/course/youth",
+    "ocd/recognition/family",
+    "ocd/recognition/remission",
+    "ocd/recognition/tic",
+    "ocd/recognition/comorbid-rates",
+    "ocd/appearance/frequency",
+    "ocd/appearance/onset",
+    "ocd/appearance/comorbidity",
+    "ocd/hoarding/prevalence",
+    "ocd/hoarding/course",
+    "ocd/hoarding/family",
+    "ocd/hoarding/comorbid",
+    "ocd/course/sex"
+  ],
+  "epidemiology/stress": [
+    "trauma/adjustment/risk",
+    "trauma/acute/rates",
+    "trauma/acute/risk",
+    "trauma/acute/progression",
+    "trauma/ptsd/course",
+    "trauma/ptsd/comorbidity",
+    "trauma/course/prior",
+    "trauma/course/during",
+    "trauma/course/after",
+    "trauma/course/protective",
+    "trauma/course/sex",
+    "trauma/ptsd/tbi",
+    "trauma/course/recovery"
+  ],
+  "epidemiology/personality": [
+    "personality/longitudinal/prevalence",
+    "personality/longitudinal/bias",
+    "personality/cluster-a-course/survey",
+    "personality/cluster-a-course/family",
+    "personality/cluster-a-course/coexist",
+    "personality/cluster-a-course/survey-s",
+    "personality/cluster-a-course/relatives",
+    "personality/cluster-a-course/survey-t",
+    "personality/cluster-a-course/mood",
+    "personality/cluster-a-course/family-t"
+  ],
+  "epidemiology/cluster-b": [
+    "personality/antisocial-course/frequency",
+    "personality/antisocial-course/recognition",
+    "personality/antisocial-course/child",
+    "personality/antisocial-course/conduct",
+    "personality/antisocial-course/adoption",
+    "personality/antisocial-course/course",
+    "personality/antisocial-course/risk",
+    "personality/antisocial-course/other",
+    "personality/interpersonal/coexisting",
+    "personality/interpersonal/prevalence",
+    "personality/interpersonal/comorbidity"
+  ],
+  "epidemiology/borderline": [
+    "personality/borderline/prevalence",
+    "personality/borderline/suicide",
+    "personality/borderline-course/adversity",
+    "personality/borderline-course/familial",
+    "personality/borderline-course/clinical",
+    "personality/borderline-course/physical",
+    "personality/borderline-course/msad",
+    "personality/borderline-course/clps",
+    "personality/borderline-course/paris"
+  ],
+  "epidemiology/cluster-c": [
+    "personality/cluster-c-course/development",
+    "personality/cluster-c-course/coexist",
+    "personality/cluster-c-course/risk",
+    "personality/cluster-c-course/prevalence",
+    "personality/cluster-c-course/prevalence-o"
+  ],
+  "epidemiology/eating": [
+    "eating/youth-screen/burden",
+    "eating/youth-screen/risk",
+    "eating/youth-screen/association",
+    "eating/course/annual",
+    "eating/course/bed-annual",
+    "eating/course/bias",
+    "eating/course/onset",
+    "eating/course/diet",
+    "eating/course/genetic",
+    "eating/course/an-risk",
+    "eating/course/bn-risk",
+    "eating/course/an-outcome",
+    "eating/course/relapse",
+    "eating/course/mortality",
+    "eating/course/migration",
+    "eating/course/bn-course",
+    "eating/course/substance",
+    "eating/course/bipolar",
+    "eating/course/ocd",
+    "eating/course/personality"
+  ],
+  "epidemiology/sleep": [
+    "sleep/insomnia/epidemiology",
+    "sleep/insomnia/sex",
+    "sleep/insomnia/chronic",
+    "sleep/insomnia/predispose",
+    "sleep/insomnia/mental",
+    "sleep/insomnia/conditioning",
+    "sleep/insomnia/habits",
+    "sleep/youth/burden",
+    "sleep/narcolepsy/prevalence",
+    "sleep/narcolepsy/age",
+    "sleep/narcolepsy/course",
+    "sleep/narcolepsy/childweight",
+    "sleep/narcolepsy/psychiatry",
+    "sleep/narcolepsy/associated",
+    "sleep/narcolepsy/triggers",
+    "sleep/narcolepsy/family",
+    "sleep/narcolepsy/hla"
+  ],
+  "epidemiology/apnea": [
+    "sleep/osa/anatomy",
+    "sleep/osa/weight",
+    "sleep/osa/family",
+    "sleep/osa/age",
+    "sleep/osa/sex",
+    "sleep/osa/prevalence",
+    "sleep/osa/progression",
+    "sleep/osa/absence",
+    "sleep/osa-care/medical",
+    "sleep/osa-care/depression",
+    "sleep/osa-care/accidents",
+    "sleep/osa-care/risk",
+    "sleep/osa-care/physical",
+    "sleep/osa-children/peak",
+    "sleep/osa-children/risk",
+    "sleep/osa-children/evidence"
+  ],
+  "epidemiology/ageing": [
+    "geriatrics/cognition/age",
+    "geriatrics/cognition/aging",
+    "geriatrics/alzheimer/age",
+    "geriatrics/alzheimer/prevalence",
+    "geriatrics/early-change/conversion",
+    "geriatrics/vascular/frequency",
+    "geriatrics/vascular/stroke",
+    "late-life/depression-assessment/recognition",
+    "late-life/depression-assessment/estimates",
+    "late-life/depression-assessment/impact",
+    "late-life/depression-assessment/vulnerability",
+    "late-life/depression-assessment/events",
+    "late-life/depression-assessment/meds",
+    "late-life/depression-assessment/grief",
+    "late-life/depression-assessment/screen",
+    "late-life/long-term-care/depression"
+  ],
+  "epidemiology/delirium": [
+    "late-life/delirium-risk/identify",
+    "late-life/delirium-risk/strongest",
+    "late-life/delirium-risk/additional",
+    "late-life/delirium-risk/illness",
+    "late-life/delirium-risk/care",
+    "late-life/delirium-risk/population",
+    "late-life/delirium-risk/cohorts",
+    "late-life/delirium-risk/emergency",
+    "late-life/delirium-risk/hospital",
+    "late-life/delirium-risk/operation",
+    "late-life/delirium-risk/critical",
+    "late-life/delirium-risk/residential",
+    "late-life/delirium-risk/terminal",
+    "late-life/delirium-risk/recovery",
+    "late-life/delirium-risk/disability",
+    "late-life/delirium-risk/complications",
+    "late-life/delirium-workup/eeg",
+    "late-life/quiet-delirium/missed"
+  ],
+  "epidemiology/somatic": [
+    "somatic/symptom-course/frequency",
+    "somatic/symptom-course/disability",
+    "somatic/symptom-course/suicide",
+    "somatic/symptom-course/later",
+    "somatic/symptom-course/affect",
+    "somatic/symptom-course/environment",
+    "somatic/symptom-course/stress",
+    "somatic/illness-anxiety/frequency",
+    "somatic/illness-anxiety/age",
+    "somatic/illness-anxiety/transient",
+    "somatic/illness-anxiety/triggers",
+    "somatic/illness-anxiety/comorbidity",
+    "somatic/somatoform/later",
+    "somatic/paediatric-assessment/ontario",
+    "somatic/paediatric-assessment/cost"
+  ],
+  "epidemiology/functional": [
+    "somatic/functional-course/frequency",
+    "somatic/functional-course/incidence",
+    "somatic/functional-course/onset",
+    "somatic/functional-course/stress",
+    "somatic/functional-course/rates",
+    "somatic/functional-course/hospital",
+    "somatic/functional-course/short",
+    "somatic/functional-course/relapse",
+    "somatic/functional-course/favourable",
+    "somatic/functional-course/unfavourable"
+  ],
+  "epidemiology/substances": [
+    "substances/assessment/prevalence",
+    "substances/assessment/age",
+    "substances/assessment/heritability",
+    "substances/assessment/comorbidity",
+    "substances/assessment/consequences",
+    "substances/alcohol/rates",
+    "substances/alcohol/family",
+    "substances/alcohol/development",
+    "substances/alcohol/mental",
+    "substances/alcohol/late",
+    "substances/cannabis/prevalence",
+    "substances/cannabis/risk",
+    "substances/cannabis/proportion",
+    "substances/cannabis/psychiatric",
+    "substances/cannabis/adolescent",
+    "substances/cannabis/substances",
+    "substances/stimulants/epidemiology",
+    "substances/stimulants/course",
+    "substances/stimulants/risk"
+  ],
+  "epidemiology/recovery": [
+    "substances/opioids/course",
+    "substances/opioids/risk",
+    "substances/opioids/survey",
+    "substances/opioids/heritage",
+    "substances/opioids/deaths",
+    "substances/opioids/supply",
+    "substances/opioids/infection",
+    "substances/opioids/psychiatric",
+    "substances/oat/mortality",
+    "substances/oat/timing",
+    "substances/tobacco/frequency",
+    "substances/tobacco/comparison",
+    "substances/tobacco/onset",
+    "substances/tobacco/risk",
+    "substances/cessation/population",
+    "substances/cessation/offer",
+    "substances/cessation/recurrence"
+  ],
+  "professional/collaborative": [
+    "depression/screening/target",
+    "professional/teamwork/structure",
+    "professional/teamwork/mrp",
+    "professional/access/indirect",
+    "professional/access/parity",
+    "professional/choosing/virtual"
+  ],
+  "professional/teamwork": [
+    "research/safety/facts",
+    "research/safety/follow",
+    "professional/liability/joint",
+    "professional/liability/vicarious"
+  ],
+  "professional/access": [
+    "emergencies/restraint/forms",
+    "emergencies/restraint/threshold",
+    "emergencies/restraint/trauma",
+    "emergencies/restraint/complications",
+    "emergencies/de-escalation/review",
+    "psychosis/assessment/wait",
+    "perinatal/psychosis-care/disposition"
+  ],
+  "emergencies/restraint": [
+    "professional/access/seclusion",
+    "professional/access/safeguards",
+    "professional/access/prevent",
+    "forensics/reporting/restraint",
+    "forensics/ontario-admission/restraint",
+    "forensics/ontario-admission/restraint-record"
+  ],
+  "professional/drug-coverage": [
+    "childhood/adhd-treatment/generics",
+    "studies/star-d/switch",
+    "professional/teamwork/scope",
+    "professional/refugee-coverage/prescriptions"
+  ],
+  "professional/choosing": [
+    "sleep/hypnotics/antipsychotic",
+    "sleep/hypnotics/older",
+    "emergencies/triage/imaging",
+    "emergencies/triage/drug",
+    "substances/alcohol-concurrent/ssri",
+    "psychosis/resistance/indication",
+    "sleep/youth/melatonin",
+    "depression/youth/therapy",
+    "childhood/adhd-supports/preschool",
+    "ethics/privacy/phone",
+    "perinatal/virtual-substance-care/hybrid",
+    "childhood/adhd-age/preschool-weight"
+  ],
+  "childhood/adhd-age": [
+    "professional/choosing/preschool",
+    "studies/paediatric/long",
+    "studies/paediatric/function"
+  ],
+  "childhood/aggression": [
+    "professional/choosing/disruptive"
+  ],
+  "geriatrics/bpsd": [
+    "professional/choosing/dementia",
+    "geriatrics/frontotemporal/beach"
+  ],
+  "sexuality/gender": [
+    "sexuality/orientation/attraction",
+    "sexuality/orientation/intersex"
+  ],
+  "sexuality/orientation": [
+    "sexuality/gender/orientation",
+    "sexuality/gender/twospirit",
+    "sexuality/gender/labels",
+    "sexuality/interest/asexuality"
+  ],
+  "sexuality/equity": [
+    "sexuality/gender-assessment/minority",
+    "sexuality/gender-assessment/protection",
+    "trauma/ipv-risk/minority"
+  ],
+  "sexuality/inclusive-practice": [
+    "sexuality/access/scope",
+    "sexuality/access/exploration",
+    "sexuality/access/records"
+  ],
+  "sexuality/access": [
+    "ethics/minors/quebec",
+    "ethics/minors/elective",
+    "sexuality/inclusive-practice/pronouns"
+  ],
+  "sexuality/puberty": [
+    "sexuality/access/capacity",
+    "sexuality/access/approvals",
+    "sexuality/access/continuation",
+    "sexuality/access/class"
+  ],
+  "sexuality/gender-surgery": [
+    "sexuality/access/alberta",
+    "sexuality/equity/coverage"
+  ],
+  "sexuality/sexual-assessment": [
+    "trauma/ipv/sexual",
+    "trauma/ipv-assessment/private"
+  ],
+  "ethics/stigma": [
+    "sexuality/equity/dual",
+    "sexuality/equity/settings",
+    "sexuality/equity/policy",
+    "sexuality/orientation/structural"
+  ],
+  "trauma/ipv": [
+    "trauma/ipv-assessment/finding",
+    "trauma/ipv-urgent/home",
+    "trauma/ipv-care/ready"
+  ],
+  "trauma/ipv-risk": [
+    "perinatal/assessment/social",
+    "sexuality/equity/intersections",
+    "professional/refugee-coverage/permit"
+  ],
+  "trauma/ipv-assessment": [
+    "trauma/ipv-urgent/home",
+    "trauma/ipv-children/threshold",
+    "trauma/teen-dating/cues"
+  ],
+  "trauma/ipv-urgent": [
+    "forensics/protect/three",
+    "forensics/reporting/gunshot",
+    "trauma/ipv-children/report"
+  ],
+  "trauma/ipv-care": [
+    "trauma/psychotherapy/first",
+    "trauma/ipv-urgent/separation"
+  ],
+  "trauma/ipv-children": [
+    "studies/ace/categories",
+    "trauma/ipv-urgent/danger",
+    "trauma/childhood/first"
+  ],
+  "trauma/teen-dating": [
+    "trauma/ipv/bilateral",
+    "trauma/ipv-children/report",
+    "trauma/ipv-care/digital"
+  ],
+  "trauma/ipv-perpetration": [
+    "forensics/instruments/hcr",
+    "forensics/instruments/specific",
+    "trauma/ipv-care/couples"
+  ],
+  "trauma/ipv-law": [
+    "trauma/ipv/control",
+    "trauma/ipv-urgent/police",
+    "forensics/protect/restrict"
+  ],
+  "trauma/childhood": [
+    "trauma/ipv-children/exposure",
+    "trauma/ipv-children/treatment"
+  ],
+  "psychotherapy/family": [
+    "trauma/ipv-care/couples",
+    "psychosis/rehabilitation/family",
+    "bipolar/psychosocial/fft",
+    "eating/family/bn-autonomy",
+    "substances/alcohol-therapy/couples"
+  ],
+  "forensics/instruments": [
+    "trauma/ipv-perpetration/pattern"
+  ],
+  "studies/ace": [
+    "trauma/ipv-children/threshold",
+    "trauma/ipv-children/generation"
+  ],
+  "childhood/youth-suicide": [
+    "trauma/teen-dating/cues",
+    "sexuality/equity/family"
+  ],
+  "ethics/sexual-consent": [
+    "forensics/reporting/child",
+    "ethics/minors/maturity",
+    "ethics/minors/access"
+  ],
+  "ethics/confidentiality": [
+    "forensics/protect/duties",
+    "forensics/protect/three",
+    "forensics/protect/scope",
+    "forensics/protect/warn",
+    "forensics/protect/restrict",
+    "ethics/testamentary/deceased",
+    "ethics/privacy/border",
+    "psychotherapy/genetics/law",
+    "psychotherapy/genetics/exceptions",
+    "forensics/reporting/breach",
+    "forensics/reporting/ipc"
+  ],
+  "ethics/privacy": [
+    "forensics/protect/police",
+    "forensics/reporting/breach",
+    "ethics/records/security",
+    "ethics/records/owner",
+    "ethics/records/harm",
+    "ethics/ai-scribes/consent",
+    "ethics/ai-scribes/verify"
+  ],
+  "ethics/records": [
+    "ethics/minors/letters",
+    "ethics/minors/access",
+    "ethics/minors/redact",
+    "ethics/minors/phipa",
+    "forensics/assessment/report",
+    "forensics/assessment/limits",
+    "professional/continuity/records"
+  ],
+  "ethics/ai-scribes": [
+    "ethics/records/dictation",
+    "ethics/records/security"
+  ],
+  "ethics/safety": [
+    "research/safety/harmful",
+    "research/safety/miss",
+    "research/safety/quebec",
+    "research/safety/first",
+    "research/safety/timing",
+    "research/safety/facts",
+    "research/safety/apology",
+    "research/safety/noharm",
+    "research/safety/near",
+    "research/safety/report",
+    "research/safety/record",
+    "research/safety/follow"
+  ],
+  "ethics/urgent-duty": [
+    "emergencies/triage/intoxication",
+    "ethics/urgent-consent/threshold",
+    "ethics/urgent-consent/qc-urgent",
+    "forensics/driving/licence",
+    "professional/protection/urgency"
+  ],
+  "ethics/complementary": [
+    "depression/complementary/scope",
+    "depression/complementary/wort-safety"
+  ],
+  "professional/testimony": [
+    "forensics/legal-system/fact",
+    "forensics/legal-system/expert",
+    "forensics/legal-system/mohan",
+    "forensics/legal-system/gate",
+    "forensics/assessment/before",
+    "forensics/assessment/dual",
+    "forensics/assessment/intro",
+    "forensics/assessment/privacy",
+    "forensics/assessment/report",
+    "forensics/assessment/limits",
+    "ethics/records/report",
+    "ethics/records/permission",
+    "forensics/third-party/participant",
+    "forensics/third-party/retained",
+    "forensics/third-party/access"
+  ],
+  "forensics/legal-system": [
+    "professional/testimony/form",
+    "professional/testimony/examine",
+    "professional/testimony/permission",
+    "professional/testimony/province"
+  ],
+  "professional/liability": [
+    "forensics/legal-system/civil",
+    "forensics/negligence/four",
+    "forensics/negligence/duty",
+    "forensics/negligence/standard",
+    "forensics/negligence/cause",
+    "forensics/negligence/scope",
+    "forensics/negligence/loss",
+    "forensics/negligence/discipline",
+    "forensics/negligence/consent",
+    "forensics/negligence/examples",
+    "professional/teamwork/scope",
+    "professional/teamwork/duty",
+    "forensics/driving/licence",
+    "forensics/driving/other"
+  ],
+  "forensics/negligence": [
+    "professional/liability/cross",
+    "professional/liability/joint",
+    "professional/liability/vicarious",
+    "professional/liability/standard",
+    "professional/liability/departure"
+  ],
+  "professional/complaints": [
+    "ethics/records/late",
+    "forensics/negligence/discipline",
+    "professional/liability/goals"
+  ],
+  "professional/continuity": [
+    "ethics/code/continue",
+    "ethics/records/owner",
+    "ethics/records/retention",
+    "ethics/records/minors",
+    "ethics/records/security",
+    "professional/teamwork/discharge",
+    "professional/protection/entity"
+  ],
+  "professional/protection": [
+    "professional/liability/indemnity",
+    "professional/liability/vicarious",
+    "ethics/urgent-duty/help",
+    "ethics/urgent-duty/protection",
+    "professional/continuity/estate"
+  ],
+  "assessment/depression-scales": [
+    "depression/assessment/sequence",
+    "depression/monitoring/patient",
+    "depression/monitoring/clinician",
+    "depression/medical-assessment/clinician",
+    "depression/monitoring/response",
+    "depression/screening/target",
+    "depression/screening/exclude"
+  ],
+  "assessment/mood-scales": [
+    "bipolar/recognition/tools",
+    "perinatal/screening/scale",
+    "perinatal/screening/cutoff",
+    "perinatal/screening/older",
+    "perinatal/screening/epds",
+    "late-life/suicide-care/gsis",
+    "perinatal/screening/mdq"
+  ],
+  "assessment/cognition-scales": [
+    "late-life/delirium-screening/algorithm",
+    "late-life/delirium-screening/icu",
+    "geriatrics/cognitive-testing/clock",
+    "geriatrics/cognitive-testing/mini-score",
+    "geriatrics/cognitive-testing/mmse",
+    "geriatrics/cognitive-testing/moca"
+  ],
+  "assessment/older-scales": [
+    "late-life/depression-assessment/positive",
+    "geriatrics/cognitive-testing/npi",
+    "geriatrics/bpsd/tools"
+  ],
+  "assessment/anxiety-scales": [
+    "anxiety/assessment/scales",
+    "anxiety/assessment/macscreen",
+    "anxiety/assessment/response",
+    "trauma/acute/duration",
+    "perinatal/screening/gad",
+    "perinatal/screening/phq"
+  ],
+  "assessment/youth-scales": [
+    "depression/youth/interview",
+    "childhood/youth-suicide/screen",
+    "eating/assessment/brief",
+    "sleep/assessment/epworth",
+    "eating/assessment/ede",
+    "eating/assessment/edds",
+    "substances/youth-screening/history",
+    "substances/youth-screening/strengths",
+    "substances/youth-screening/triage"
+  ],
+  "assessment/behaviour-scales": [
+    "childhood/adhd-age/driving",
+    "childhood/adhd-assessment/tools",
+    "childhood/tic-care/report",
+    "childhood/tic-care/rating"
+  ],
+  "assessment/autism-scales": [
+    "childhood/autism-detection/mchat",
+    "childhood/autism-detection/itc",
+    "childhood/autism-evaluation/history",
+    "childhood/autism-evaluation/direct",
+    "development/adult-assessment/tools"
+  ],
+  "assessment/ocd-scales": [
+    "ocd/monitoring/full",
+    "ocd/monitoring/partial",
+    "ocd/youth-measures/cybocs",
+    "ocd/youth-measures/revision",
+    "ocd/youth-measures/screen",
+    "ocd/monitoring/self",
+    "ocd/youth-measures/other"
+  ],
+  "assessment/psychosis-scales": [
+    "psychosis/high-risk/instruments",
+    "psychosis/safety/negative",
+    "psychosis/movement/scales",
+    "psychosis/movement/aims",
+    "psychosis/movement/esrs",
+    "antipsychotics/akathisia/barnes"
+  ],
+  "assessment/interviews": [
+    "ethics/capacity/ace",
+    "depression/burden/cidi"
+  ],
+  "assessment/substance-scales": [
+    "substances/alcohol-screen/approach",
+    "substances/alcohol-screen/with",
+    "substances/alcohol-screen/audit",
+    "substances/alcohol-screen/cage",
+    "substances/assessment/dast",
+    "substances/cannabis-care/screen",
+    "substances/youth-screening/s2bi",
+    "substances/youth-screening/dep",
+    "substances/youth-screening/cast",
+    "substances/youth-screening/cudit",
+    "substances/gambling-risk/pgsi",
+    "substances/gambling-risk/ghs"
+  ],
+  "assessment/personality-scales": [
+    "personality/dimensional/pid",
+    "forensics/instruments/hcr",
+    "forensics/instruments/vrag",
+    "forensics/psychopathy/measure",
+    "forensics/psychopathy/method",
+    "forensics/psychopathy/range"
+  ],
+  "assessment/outcome-scales": [
+    "depression/monitoring/function",
+    "depression/monitoring/quality",
+    "depression/monitoring/adverse"
+  ],
+  "professional/canmeds": [
+    "research/safety/first",
+    "research/safety/follow",
+    "ethics/disclosure/language",
+    "assessment/approach/role",
+    "assessment/approach/handoff",
+    "assessment/management/outline"
+  ],
+  "professional/teams": [
+    "professional/teamwork/structure",
+    "professional/teamwork/mrp",
+    "research/improvement/systems"
+  ],
+  "professional/scholarship": [
+    "research/appraisal/integration",
+    "research/appraisal/pico",
+    "research/appraisal/appraise",
+    "professional/review/peer"
+  ],
+  "professional/residency": [
+    "research/improvement/plan",
+    "research/improvement/do",
+    "research/improvement/study",
+    "research/improvement/act",
+    "professional/certification/credits"
+  ],
+  "professional/clinical-training": [
+    "psychotherapy/foundations/definition",
+    "psychotherapy/foundations/role",
+    "psychotherapy/foundations/selection",
+    "psychotherapy/evidence/supervision",
+    "psychotherapy/evidence/standards"
+  ],
+  "professional/trainee-safety": [
+    "emergencies/de-escalation/environment",
+    "emergencies/de-escalation/prepare",
+    "emergencies/de-escalation/review",
+    "emergencies/crisis/wellness",
+    "assessment/approach/urgency"
+  ],
+  "professional/addiction-training": [
+    "psychotherapy/interviewing/purpose",
+    "psychotherapy/interviewing/oars"
+  ],
+  "professional/addiction-assessment": [
+    "substances/withdrawal/pawss",
+    "substances/withdrawal/limitations",
+    "substances/naloxone/response",
+    "substances/naloxone/breathing",
+    "substances/oat-continuity/verify"
+  ],
+  "professional/concurrent": [
+    "substances/assessment/pathway",
+    "substances/assessment/dopamine",
+    "trauma/ipv-assessment/private"
+  ],
+  "professional/addiction-screening": [
+    "substances/assessment/dast",
+    "substances/assessment/sbirt",
+    "substances/alcohol-screen/cage",
+    "substances/alcohol-screen/audit",
+    "psychotherapy/brief-interventions/model",
+    "psychosis/induced/threshold",
+    "psychosis/induced/insight",
+    "psychosis/induced/primary",
+    "substances/toxicology/screen",
+    "substances/toxicology/confirm",
+    "substances/youth-hospital/entry",
+    "substances/youth-screening/triage",
+    "substances/youth-screening/s2bi"
+  ],
+  "professional/integrated-care": [
+    "substances/recovery/aa",
+    "substances/recovery/smart",
+    "substances/continuity/family",
+    "substances/continuity/trauma",
+    "substances/alcohol-therapy/contingency",
+    "substances/opioid-support/core"
+  ],
+  "professional/addiction-medication": [
+    "substances/oat/first",
+    "substances/oat/second",
+    "substances/opioid-taper/alone",
+    "substances/opioid-naltrexone/role",
+    "substances/alcohol-medication/begin",
+    "substances/alcohol-medication/higher",
+    "substances/alcohol-alternatives/dose",
+    "substances/alcohol-alternatives/dose-gaba",
+    "substances/nicotine/bup-dose",
+    "substances/nicotine/titration",
+    "substances/alcohol-concurrent/remission",
+    "childhood/adhd-safety/amphetamine-label",
+    "psychosis/dual-treatment/clozapine",
+    "depression/rapid/psilocybin",
+    "substances/alcohol-medication/initiation",
+    "substances/nicotine/varenicline-course"
+  ],
+  "professional/culture": [
+    "ethics/equity/levels",
+    "ethics/equity/institution",
+    "ethics/equity/clinical",
+    "substances/continuity/safety"
+  ],
+  "professional/formulation": [
+    "ethics/equity/knowledge",
+    "assessment/formulation/culture"
+  ],
+  "professional/indigenous-care": [
+    "ethics/equity/trc",
+    "ethics/equity/safe",
+    "substances/continuity/seeing",
+    "substances/continuity/navigation"
+  ],
+  "professional/rural": [
+    "childhood/youth-suicide/disparity",
+    "emergencies/crisis/alternatives"
+  ],
+  "professional/international-graduates": [
+    "professional/certification/route"
+  ],
+  "professional/gender-training": [
+    "sexuality/gender/sex",
+    "sexuality/gender/expression",
+    "sexuality/gender/orientation",
+    "personality/longitudinal/bias",
+    "personality/antisocial-course/recognition"
+  ],
+  "professional/cultural-distress": [
+    "anxiety/panic/ataque",
+    "anxiety/panic/cultural",
+    "trauma/course/panic",
+    "somatic/framework/culture"
+  ],
+  "professional/cultural-explanations": [
+    "ocd/appearance/cultural",
+    "ocd/appearance/koro",
+    "somatic/health-fears/culture",
+    "anxiety/social/culture"
+  ],
+  "professional/interpreting": [
+    "ethics/disclosure/language",
+    "trauma/ipv-assessment/private",
+    "professional/refugee-care/mse",
+    "professional/refugee-care/consent",
+    "professional/refugee-care/debrief"
+  ],
+  "professional/cultural-systems": [
+    "ethics/equity/policy",
+    "research/appraisal/methods"
+  ],
+  "substances/stimulant-care": [
+    "professional/addiction-medication/adhd",
+    "substances/youth-treatment/reinforce",
+    "childhood/adhd-safety/amphetamine-label"
+  ],
+  "childhood/adhd-overlap": [
+    "professional/addiction-medication/adhd",
+    "studies/paediatric/use"
+  ],
+  "substances/alcohol-medication": [
+    "professional/addiction-medication/acamprosate"
+  ],
+  "substances/oat": [
+    "professional/addiction-medication/first"
+  ],
+  "anxiety/social": [
+    "professional/cultural-explanations/variants"
+  ],
+  "somatic/framework": [
+    "professional/cultural-explanations/review"
+  ],
+  "psychotherapy/foundations": [
+    "professional/clinical-training/delivery",
+    "professional/clinical-training/leadership",
+    "assessment/counselling/explain",
+    "psychotherapy/evidence/fidelity",
+    "psychotherapy/evidence/outcomes"
+  ],
+  "assessment/approach": [
+    "professional/canmeds/roles",
+    "professional/canmeds/audience",
+    "professional/canmeds/synthesis",
+    "professional/canmeds/decisions",
+    "assessment/interview/five",
+    "assessment/management/four-s",
+    "assessment/management/four-c",
+    "assessment/management/report",
+    "emergencies/triage/minimum",
+    "emergencies/triage/stability",
+    "forensics/ontario-assessment/issuer"
+  ],
+  "assessment/interview": [
+    "assessment/management/danger",
+    "ethics/confidentiality/listen",
+    "ethics/confidentiality/family",
+    "professional/interpreting/need",
+    "professional/interpreting/pace",
+    "psychotherapy/foundations/alliance"
+  ],
+  "assessment/examination": [
+    "psychosis/symptoms/goal",
+    "psychosis/symptoms/block",
+    "psychosis/symptoms/link",
+    "emergencies/ingestion/vestibule",
+    "emergencies/triage/minimum",
+    "emergencies/triage/imaging",
+    "ethics/capacity/two",
+    "professional/formulation/mental-status",
+    "psychosis/symptoms/delusion"
+  ],
+  "assessment/differential": [
+    "assessment/specification/other",
+    "assessment/specification/medical",
+    "somatic/malingering/factitious",
+    "somatic/malingering/fnd",
+    "late-life/delirium/core",
+    "medical/catatonia/nms",
+    "emergencies/triage/differential",
+    "emergencies/ingestion/vestibule"
+  ],
+  "assessment/specification": [
+    "assessment/differential/psychiatric",
+    "assessment/differential/substances",
+    "assessment/differential/context"
+  ],
+  "assessment/formulation": [
+    "psychotherapy/formulation/axes",
+    "psychotherapy/formulation/timing",
+    "psychotherapy/formulation/biological",
+    "psychotherapy/formulation/social",
+    "psychotherapy/formulation/precipitating",
+    "psychotherapy/formulation/ongoing",
+    "psychotherapy/formulation/protective",
+    "psychotherapy/formulation/precipitant",
+    "psychotherapy/formulation/stage",
+    "psychotherapy/formulation/conflict",
+    "psychotherapy/formulation/guilt",
+    "psychotherapy/formulation/loss",
+    "psychotherapy/formulation/comparison",
+    "professional/formulation/outline",
+    "professional/formulation/explanation",
+    "professional/formulation/relationship",
+    "assessment/differential/priority"
+  ],
+  "assessment/management": [
+    "ethics/capacity/two",
+    "ethics/consent/elements",
+    "emergencies/suicide/access",
+    "emergencies/suicide/contract",
+    "forensics/protect/three",
+    "forensics/civil-commitment/criteria",
+    "forensics/civil-commitment/treatment",
+    "professional/teamwork/mrp",
+    "professional/teamwork/discharge",
+    "psychosis/community/act",
+    "professional/canmeds/treatment"
+  ],
+  "assessment/nonresponse": [
+    "depression/inadequate-response/trd",
+    "depression/inadequate-response/dtd",
+    "depression/inadequate-response/recheck",
+    "depression/inadequate-response/exposure",
+    "depression/inadequate-response/week-four",
+    "depression/inadequate-response/switch-or-add",
+    "ect/selection/resistance",
+    "psychotherapy/cbt/barriers",
+    "assessment/management/long"
+  ],
+  "assessment/counselling": [
+    "professional/canmeds/trust",
+    "professional/canmeds/decisions",
+    "psychotherapy/foundations/feedback",
+    "psychotherapy/foundations/frame",
+    "psychotherapy/cbt/practice",
+    "psychotherapy/relaxation/jacobson",
+    "perinatal/historical/status",
+    "perinatal/historical/scale",
+    "perinatal/planning/discussion",
+    "perinatal/planning/continue",
+    "pharmacology/cyp/inhibition",
+    "pharmacology/cyp/induction",
+    "pharmacology/combinations/tramadol",
+    "pharmacology/combinations/lithium"
+  ],
+  "assessment/lifespan-history": [
+    "childhood/adhd-assessment/sources",
+    "childhood/adhd-assessment/development",
+    "childhood/youth-suicide/privacy",
+    "childhood/youth-suicide/thinking",
+    "forensics/reporting/child",
+    "ethics/minors/maturity",
+    "geriatrics/case-finding/timeline",
+    "geriatrics/case-finding/safety",
+    "late-life/delirium-screening/algorithm",
+    "ethics/substitute/forms",
+    "trauma/attachment/pattern",
+    "trauma/attachment/features",
+    "geriatrics/cognitive-testing/moca"
+  ],
+  "assessment/acute-interview": [
+    "emergencies/ingestion/priorities",
+    "emergencies/ingestion/dont",
+    "emergencies/ingestion/blood",
+    "emergencies/opioid/endpoint",
+    "emergencies/triage/intoxication",
+    "substances/naloxone/titration",
+    "substances/withdrawal-care/treat",
+    "substances/assessment/sbirt",
+    "substances/alcohol-screen/approach",
+    "substances/alcohol-screen/cage",
+    "substances/alcohol-screen/audit",
+    "psychotherapy/brief-interventions/model",
+    "psychotherapy/interviewing/stages",
+    "psychotherapy/interviewing/oars",
+    "professional/trainee-safety/substance"
+  ],
+  "psychotherapy/formulation": [
+    "assessment/formulation/lead",
+    "assessment/formulation/conclusion",
+    "personality/psychodynamics/function"
+  ],
+  "forensics/statutory-principles": [
+    "forensics/civil-commitment/scope",
+    "forensics/civil-commitment/balance",
+    "forensics/civil-commitment/reciprocity",
+    "forensics/civil-commitment/procedures"
+  ],
+  "forensics/disability-rights": [
+    "forensics/civil-commitment/treatment",
+    "forensics/civil-commitment/models"
+  ],
+  "forensics/community-evidence": [
+    "forensics/community/effect",
+    "forensics/community/evidence"
+  ],
+  "forensics/community-care": [
+    "forensics/community/diversion",
+    "forensics/community/preventive",
+    "forensics/community/supports",
+    "forensics/community/choice",
+    "forensics/ontario-cto/examine",
+    "forensics/ontario-cto/application"
+  ],
+  "forensics/third-party": [
+    "forensics/assessment/intro",
+    "forensics/assessment/consent",
+    "forensics/civil/contract"
+  ],
+  "forensics/civil": [
+    "forensics/third-party/limitation",
+    "forensics/third-party/restriction",
+    "forensics/third-party/adjust",
+    "forensics/third-party/privacy"
+  ],
+  "professional/refugees": [
+    "professional/migration/history",
+    "professional/migration/health",
+    "forensics/reporting/child"
+  ],
+  "professional/refugee-care": [
+    "professional/migration/refugee",
+    "professional/interpreting/broker",
+    "professional/interpreting/seating",
+    "professional/interpreting/pace",
+    "professional/formulation/domains"
+  ],
+  "professional/migration": [
+    "professional/refugees/claimant",
+    "professional/refugees/burden",
+    "professional/refugees/status",
+    "professional/refugees/hearing"
+  ],
+  "professional/refugee-coverage": [
+    "professional/refugees/claimant",
+    "professional/refugees/undocumented"
+  ],
+  "professional/climate": [
+    "ethics/code/society",
+    "ethics/equity/safe",
+    "professional/choosing/virtual"
+  ],
+  "professional/heat": [
+    "stabilizers/topiramate/heat",
+    "emergencies/nms/host"
+  ],
+  "professional/opioid-crisis": [
+    "substances/opioids/supply",
+    "substances/opioid-support/core",
+    "substances/opioid-support/interactions",
+    "professional/integrated-care/models",
+    "substances/toxicology/classes"
+  ],
+  "substances/opioids": [
+    "substances/toxicology/classes",
+    "professional/opioid-crisis/comorbidity",
+    "substances/federal-custody/policy"
+  ],
+  "substances/opioid-pain": [
+    "professional/opioid-crisis/pain"
+  ],
+  "psychotherapy/evidence": [
+    "psychotherapy/foundations/selection",
+    "psychotherapy/foundations/record",
+    "professional/clinical-training/delivery"
+  ],
+  "psychotherapy/indications": [
+    "psychotherapy/evidence/timing",
+    "psychotherapy/evidence/youth",
+    "psychotherapy/evidence/medium",
+    "trauma/psychotherapy/compare",
+    "ocd/psychological/setting",
+    "ocd/psychological/second",
+    "depression/comorbidity/cbt",
+    "perinatal/psychotherapy/depression",
+    "late-life/depression-care/evidence"
+  ],
+  "ethics/maid-capacity": [
+    "ethics/maid/mental",
+    "ethics/maid/function",
+    "ethics/maid/capacity",
+    "ethics/maid-safeguards/withdraw"
+  ],
+  "ethics/maid-voluntariness": [
+    "ethics/maid/mental",
+    "ethics/maid/bill",
+    "ethics/maid/crisis",
+    "ethics/maid-practice/respond",
+    "ethics/maid-practice/initiate"
+  ],
+  "neuroscience/dopamine": [
+    "substances/stimulants/amphetamine",
+    "neuroscience/norepinephrine/vmat"
+  ],
+  "neuroscience/basal": [
+    "geriatrics/huntington/gene",
+    "geriatrics/huntington/ranges"
+  ],
+  "neuroscience/glutamate": [
+    "neuroscience/signalling/timing"
+  ],
+  "geriatrics/aphasia-memory": [
+    "neuroscience/sensation/wernicke"
+  ],
+  "ocd/perinatal": [
+    "perinatal/antidepressant-safety/pphn",
+    "perinatal/psychotherapy/ocd"
+  ],
+  "psychotherapy/schools": [
+    "lifespan/erikson/principle"
+  ],
+  "substances/caffeine": [
+    "substances/cannabis-products/oral-cbd"
+  ],
+  "geriatrics/geriatric-giants": [
+    "late-life/social-connection/definitions"
+  ],
+  "late-life/deliriants": [
+    "pharmacology/kinetics/phase"
+  ],
+  "psychosis/prevention-services": [
+    "psychosis/high-risk/refer",
+    "psychosis/high-risk/first",
+    "psychosis/high-risk/stage",
+    "psychosis/high-risk/function",
+    "psychosis/high-risk/monitor",
+    "psychosis/high-risk/discharge"
+  ],
+  "psychosis/prevention-tools": [
+    "psychosis/high-risk/instruments",
+    "psychosis/high-risk/apss",
+    "psychosis/high-risk/genetic",
+    "psychosis/prevention-risk/performance"
+  ],
+  "psychosis/prevention-risk": [
+    "psychosis/high-risk/probability",
+    "psychosis/high-risk/persistence",
+    "psychosis/prevention-services/base",
+    "psychosis/prevention-services/choice"
+  ],
+  "substances/alcohol-screen": [
+    "perinatal/pregnancy-alcohol/scope",
+    "perinatal/pregnancy-alcohol/timing",
+    "perinatal/pregnancy-alcohol/approach",
+    "substances/youth-hospital/ages",
+    "substances/youth-screening/alcohol",
+    "substances/youth-screening/crafft"
+  ],
+  "substances/alcohol-therapy": [
+    "perinatal/pregnancy-alcohol/referral",
+    "perinatal/pregnancy-alcohol/intervention"
+  ],
+  "perinatal/pregnancy-alcohol": [
+    "substances/alcohol-screen/special",
+    "substances/withdrawal-care/pregnancy",
+    "substances/alcohol-therapy/pregnancy",
+    "substances/alcohol-evidence/lactation",
+    "childhood/developmental-syndromes/exposure",
+    "perinatal/other-exposures/aud",
+    "perinatal/other-exposures/naltrexone"
+  ],
+  "perinatal/virtual-substance-care": [
+    "ethics/privacy/phone",
+    "professional/choosing/virtual",
+    "emergencies/crisis/virtual",
+    "substances/withdrawal-care/pregnancy"
+  ],
+  "perinatal/postpartum-activity": [
+    "perinatal/lifestyle/intensity",
+    "perinatal/lifestyle/exercise",
+    "perinatal/lifestyle/sleep"
+  ],
+  "eating/bulimia-medication": [
+    "stabilizers/topiramate/indications",
+    "stabilizers/topiramate/cognition",
+    "stabilizers/topiramate/acidosis",
+    "stabilizers/topiramate/contraception",
+    "stabilizers/topiramate/fetal"
+  ],
+  "eating/contexts": [
+    "development/tic-differential/pans",
+    "ocd/appearance/eating",
+    "perinatal/care/collaboration"
+  ],
+  "eating/family": [
+    "eating/youth-care/family"
+  ],
+  "eating/medical": [
+    "eating/youth-medical/panel"
+  ],
+  "eating/setting": [
+    "eating/youth-medical/weight",
+    "eating/youth-medical/acute"
+  ],
+  "eating/refeeding": [
+    "eating/inpatient-refeeding/design",
+    "eating/inpatient-refeeding/outcomes",
+    "eating/inpatient-refeeding/phosphate-risk"
+  ],
+  "eating/an-medication": [
+    "eating/youth-care/agents",
+    "eating/youth-care/dose"
+  ],
+  "personality/therapies": [
+    "psychotherapy/dbt-practice/interference",
+    "psychotherapy/dbt-practice/diary",
+    "psychotherapy/dbt-practice/chain"
+  ],
+  "childhood/tic-care": [
+    "studies/youth/retained",
+    "childhood/adhd-safety/tic-labels"
+  ],
+  "studies/cognition": [
+    "geriatrics/agitation-drugs/citad"
+  ],
+  "childhood/adhd-monitoring": [
+    "studies/paediatric/growth",
+    "childhood/adhd-age/preschool-weight",
+    "childhood/adhd-safety/tic-labels"
+  ],
+  "childhood/adhd-treatment": [
+    "studies/paediatric/arms-mta",
+    "studies/paediatric/result",
+    "childhood/stimulants/adderall-max",
+    "childhood/stimulants/vyvanse",
+    "childhood/stimulants/dyanavel-dose",
+    "childhood/stimulants/dex-max",
+    "childhood/methylphenidate/biphentin-max",
+    "childhood/methylphenidate/concerta-max",
+    "childhood/methylphenidate/foquest-max",
+    "childhood/methylphenidate/jornay-dose",
+    "childhood/methylphenidate/quillivant-dose",
+    "childhood/methylphenidate/ritalin-max",
+    "childhood/nonstimulants/maximum",
+    "childhood/nonstimulants/mono",
+    "childhood/nonstimulants/adjunct"
+  ],
+  "childhood/adhd-supports": [
+    "studies/paediatric/domains"
+  ],
+  "substances/youth-vaping": [
+    "substances/youth-vaping-care/steps",
+    "substances/youth-vaping-care/therapy",
+    "childhood/youth-cannabis/acute",
+    "substances/cannabis-acute/body",
+    "substances/youth-hospital/ages",
+    "substances/youth-screening/s2bi",
+    "substances/youth-screening/crafft"
+  ],
+  "substances/youth-vaping-care": [
+    "substances/youth-vaping/pattern",
+    "substances/youth-vaping/withdrawal",
+    "substances/nicotine/gum",
+    "substances/nicotine/excess",
+    "substances/nicotine/bup-risk",
+    "substances/nicotine/zyban-patch",
+    "substances/youth-formulary/nrt",
+    "substances/youth-formulary/bupropion"
+  ],
+  "antipsychotics/risperidone-lai": [
+    "antipsychotics/depot/consta",
+    "antipsychotics/depot/overlap",
+    "antipsychotics/risperidone/relationship"
+  ],
+  "substances/youth-hospital": [
+    "substances/youth-screening/triage",
+    "substances/youth-screening/s2bi",
+    "substances/youth-treatment/first",
+    "substances/youth-formulary/principle",
+    "ethics/minors/maturity",
+    "substances/opioid-youth/privacy"
+  ],
+  "substances/youth-screening": [
+    "substances/opioid-youth/gain",
+    "substances/opioid-youth/crafft",
+    "substances/youth-hospital/entry",
+    "substances/youth-hospital/ages",
+    "assessment/substance-scales/versions",
+    "substances/youth-vaping/tools"
+  ],
+  "substances/youth-treatment": [
+    "psychotherapy/interviewing/purpose",
+    "psychotherapy/interviewing/oars",
+    "substances/stimulant-care/contingency",
+    "substances/alcohol-therapy/young"
+  ],
+  "substances/youth-formulary": [
+    "substances/opioid-youth/first",
+    "substances/opioid-youth/srom",
+    "substances/methadone/age",
+    "substances/youth-vaping-care/varenicline",
+    "substances/alcohol-evidence/youth",
+    "substances/withdrawal-care/youth"
+  ],
+  "substances/opioid-youth": [
+    "substances/youth-hospital/entry",
+    "substances/youth-hospital/withdrawal",
+    "substances/youth-formulary/oat",
+    "substances/youth-formulary/naloxone"
+  ],
+  "substances/opioid-naltrexone": [
+    "substances/youth-formulary/naltrexone"
+  ],
+  "substances/gambling": [
+    "substances/gambling-risk/limits",
+    "substances/gambling-risk/vulnerability",
+    "substances/gambling-risk/pgsi"
+  ],
+  "substances/gambling-risk": [
+    "substances/gambling/threshold",
+    "substances/gambling/severity",
+    "substances/gambling/safety"
+  ],
+  "substances/federal-custody": [
+    "substances/opioids/custody",
+    "substances/oat/first",
+    "substances/oat/priorities",
+    "substances/buprenorphine-xr/use",
+    "forensics/corrections/screen",
+    "forensics/corrections/release",
+    "ethics/loyalty/dual"
+  ],
+  "substances/oat-continuity": [
+    "substances/opioids/custody",
+    "substances/federal-custody/limits"
+  ],
+  "substances/buprenorphine-xr": [
+    "substances/federal-custody/policy",
+    "substances/buprenorphine/cardiac",
+    "substances/buprenorphine/exclusions",
+    "substances/opioid-pregnancy/depot",
+    "substances/oat-continuity/surgery"
+  ],
+  "personality/adjuncts": [
+    "depression/comorbidity/cbt"
+  ],
+  "psychotherapy/relations": [
+    "personality/narcissism-theories/stance",
+    "personality/narcissism-theories/method",
+    "lifespan/attachment/object"
+  ],
+  "personality/narcissism-theories": [
+    "personality/therapy-methods/sequence"
+  ],
+  "psychotherapy/exposure": [
+    "anxiety/treatment/reinforcement",
+    "anxiety/phobias/delivery",
+    "childhood/tic-care/erp"
+  ],
+  "psychotherapy/ipt": [
+    "bipolar/psychosocial/rhythms",
+    "studies/step-bd/recovery"
+  ],
+  "psychotherapy/behaviour": [
+    "childhood/tic-care/hrt",
+    "substances/stimulant-care/contingency"
+  ],
+  "psychotherapy/classical": [
+    "sleep/insomnia/conditioning"
+  ],
+  "psychotherapy/humanistic": [
+    "medical/oncology/therapy"
+  ],
+  "anxiety/phobias": [
+    "psychotherapy/exposure/tension",
+    "psychotherapy/classical/dcs"
+  ],
+  "anxiety/panic-treatment": [
+    "psychotherapy/exposure/interoceptive"
+  ],
+  "medical/hepatic": [
+    "stabilizers/valproate-ammonia/check"
+  ],
+  "medical/porphyria": [
+    "stabilizers/valproate-safety/metabolic",
+    "stabilizers/carbamazepine-monitoring/contra"
+  ],
+  "medical/b12": [
+    "medical/thiamine/caine"
+  ],
+  "geriatrics/other-causes": [
+    "medical/multiple-sclerosis/sp",
+    "medical/b12/neuro",
+    "medical/neurosyphilis/paresis"
+  ],
+  "geriatrics/rapid-decline": [
+    "medical/encephalitis/possible",
+    "medical/encephalitis/support",
+    "medical/nmda/presentation",
+    "medical/neurosyphilis/mental"
+  ],
+  "geriatrics/niemann-pick": [
+    "childhood/developmental-syndromes/wilson",
+    "medical/wilson/tests"
+  ],
+  "childhood/tic-medication": [
+    "medical/huntington/indications",
+    "medical/huntington/contra",
+    "medical/huntington/age"
+  ],
+  "childhood/imprinted": [
+    "geriatrics/other-causes/comparison",
+    "development/delay-investigations/fragile",
+    "development/delay-investigations/repeats",
+    "development/delay-investigations/fragile-yield"
+  ],
+  "development/adhd-mood": [
+    "bipolar/youth/baseline"
+  ],
+  "development/autism-course": [
+    "childhood/autism-evidence/gestation"
+  ],
+  "ocd/appearance": [
+    "sexuality/gender-assessment/body"
+  ],
+  "somatic/symptoms": [
+    "somatic/health-fears/psychosis"
+  ],
+  "neuroscience/signalling": [
+    "antipsychotics/dopamine/adaptation"
+  ],
+  "somatic/paediatric-assessment": [
+    "epidemiology/somatic/denominators"
+  ],
+  "eating/bc-pathway": [
+    "eating/setting/children"
+  ],
+  "development/tic-patterns": [
+    "assessment/specification/other"
+  ],
+  "development/oppositional": [
+    "assessment/specification/other"
+  ],
+  "ocd/repetitive": [
+    "assessment/specification/other"
+  ],
+  "trauma/detachment": [
+    "assessment/specification/other"
+  ],
+  "anxiety/comorbidity": [
+    "epidemiology/anxiety/medical"
+  ],
+  "ocd/monitoring": [
+    "assessment/ocd-scales/florida",
+    "assessment/ocd-scales/oci"
+  ],
+  "childhood/adhd-conditions": [
+    "childhood/adhd-safety/tic-labels",
+    "epidemiology/irritability/overlap"
+  ],
+  "childhood/autism-comorbidity": [
+    "childhood/adhd-conditions/methylphenidate",
+    "ocd/autism/cbt",
+    "ocd/autism/activation",
+    "ocd/autism/function"
+  ],
+  "childhood/autism-supports": [
+    "development/behaviour-support/abc"
+  ],
+  "ocd/drugs": [
+    "ocd/medication/clomipramine"
+  ],
+  "anxiety/gad-drugs": [
+    "pharmacology/benzodiazepines/lorazepam-dose",
+    "pharmacology/benzodiazepines/lorazepam-duration",
+    "anxiety/treatment/buspirone-cautions",
+    "anxiety/generalized/first",
+    "anxiety/generalized/combination"
+  ],
+  "studies/catie": [
+    "psychosis/adult-drugs/choice"
+  ],
+  "studies/cutlass": [
+    "psychosis/resistance/indication"
+  ],
+  "studies/cipriani": [
+    "depression/tolerability/joint",
+    "research/synthesis/forest"
+  ],
+  "studies/step-bd": [
+    "bipolar/bipolar-depression/quetiapine",
+    "bipolar/depressive-options/adjunct"
+  ],
+  "ect/procedure": [
+    "emergencies/hyperthermia/malignant"
+  ],
+  "medical/catatonia-care": [
+    "psychosis/catatonia/threshold",
+    "medical/catatonia/scale",
+    "medical/nmda/presentation",
+    "medical/catatonia/transition",
+    "emergencies/agitation-drugs/lorazepam-safety",
+    "stabilizers/valproate-interactions/lorazepam",
+    "antipsychotics/sedating/benzodiazepine",
+    "depression/selection/catatonia",
+    "medical/catatonia/definitive",
+    "ect/assessment/capacity",
+    "antipsychotics/clozapine-dose/restart"
+  ],
+  "geriatrics/cognition": [
+    "geriatrics/alzheimer/early",
+    "geriatrics/frontotemporal/beach",
+    "geriatrics/lewy-bodies/revised",
+    "geriatrics/parkinson/profile",
+    "geriatrics/vascular/phenotype",
+    "geriatrics/alzheimer/imaging",
+    "geriatrics/frontotemporal/atrophy",
+    "geriatrics/lewy-bodies/indicative",
+    "geriatrics/parkinson/structure",
+    "geriatrics/vascular-assessment/burden",
+    "late-life/quiet-delirium/dementia"
+  ],
+  "forensics/ontario-assessment": [
+    "forensics/ontario-admission/admit",
+    "forensics/ontario-admission/renew",
+    "forensics/ontario-admission/rights",
+    "forensics/ontario-admission/change",
+    "forensics/ontario-admission/deemed",
+    "forensics/ontario-cto/intention",
+    "forensics/ontario-cto/issued",
+    "forensics/ontario-cto/examine",
+    "forensics/ontario-cto/application",
+    "forensics/ontario-admission/independent",
+    "forensics/ontario-cto/renewal"
+  ],
+  "late-life/delirium": [
+    "late-life/quiet-delirium/dementia",
+    "late-life/quiet-delirium/depression"
+  ],
+  "eating/anorexia": [
+    "eating/binge/an",
+    "eating/feeding/motivation"
+  ],
+  "childhood/nonstimulants": [
+    "childhood/adhd-safety/liver",
+    "childhood/adhd-safety/suicide-atom",
+    "childhood/adhd-safety/atom-drugs"
+  ],
+  "childhood/adhd-safety": [
+    "childhood/nonstimulants/cyp",
+    "childhood/nonstimulants/hepatic"
+  ],
+  "geriatrics/vascular-treatment": [
+    "geriatrics/risk-reduction/continuation",
+    "geriatrics/aria/anticoagulation"
+  ],
+  "geriatrics/atypical-parkinsonism": [
+    "geriatrics/parkinson-psychosis/standing"
+  ],
+  "substances/continuity": [
+    "substances/alcohol-screen/seniors"
+  ],
+  "substances/stimulant-acute": [
+    "emergencies/agitation-drugs/lorazepam-safety"
+  ],
+  "late-life/suicide-care": [
+    "depression/safety/crisis"
+  ],
+  "psychotherapy/genetics": [
+    "geriatrics/dementia-genetics/privacy"
+  ],
+  "geriatrics/dementia-genetics": [
+    "psychotherapy/genetics/law",
+    "psychotherapy/genetics/exceptions"
+  ],
+  "anxiety/comparisons": [
+    "anxiety/panic-treatment/ssris",
+    "anxiety/panic-treatment/tcas",
+    "anxiety/panic-treatment/bridge",
+    "anxiety/gad-drugs/first",
+    "anxiety/gad-drugs/benzos",
+    "anxiety/gad-drugs/adjunct",
+    "anxiety/social-drugs/first",
+    "anxiety/social-drugs/second",
+    "anxiety/social-drugs/augmentation",
+    "trauma/drugs/first",
+    "trauma/drugs/second",
+    "trauma/drugs/adjuncts",
+    "ocd/medication/first",
+    "ocd/medication/clomipramine",
+    "ocd/resistance/first",
+    "ocd/drugs/first",
+    "ocd/drugs/second",
+    "ocd/refractory/first"
+  ],
+  "ocd/medication": [
+    "pharmacology/tricyclics/clomipramine-maoi",
+    "pharmacology/tricyclics/cardiac"
+  ],
+  "late-life/antidepressant-safety": [
+    "depression/interactions/bupropion-strength"
+  ],
+  "development/adaptive": [
+    "development/delay-care/cause"
+  ],
+  "development/delay-investigations": [
+    "development/delay-care/clinical-yield",
+    "childhood/autism-evaluation/selection"
+  ],
+  "development/delay-care": [
+    "development/delay-investigations/approach"
+  ],
+  "childhood/autism-evaluation": [
+    "development/delay-investigations/repeats"
+  ],
+  "sleep/circadian": [
+    "depression/lifestyle/phase",
+    "depression/lifestyle/triple"
+  ],
+  "lifespan/attachment": [
+    "psychotherapy/attachment/interview",
+    "psychotherapy/attachment/therapy"
+  ],
+  "substances/induced": [
+    "substances/diagnosis/withdrawal",
+    "substances/diagnosis/medical"
+  ]
+}

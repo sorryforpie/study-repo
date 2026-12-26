@@ -1,0 +1,475 @@
+function pub(short: string, title: string, pmid: number, pmc?: number) {
+  return {
+    short,
+    title,
+    group: 'Landmark studies',
+    url: pmc
+      ? 'https://pmc.ncbi.nlm.nih.gov/articles/PMC' + pmc + '/'
+      : 'https://pubmed.ncbi.nlm.nih.gov/' + pmid + '/',
+  };
+}
+export const trials = {
+  pots11: pub(
+    'POTS II',
+    'Franklin et al. · Cognitive behaviour therapy augmentation in paediatric OCD',
+    21934055,
+    3495326,
+  ),
+  star23: pub(
+    'STAR*D · reanalysis 2023',
+    'Pigott et al. · Protocol eligibility and Hamilton scale reanalysis of STAR*D',
+    37491091,
+    10373710,
+  ),
+  star24: pub(
+    'STAR*D · reanalysis 2024',
+    'Sakurai et al. · Cumulative remission with dropout weighting in STAR*D',
+    38214644,
+    10785965,
+  ),
+  catie1b: pub(
+    'CATIE 1B',
+    'Stroup et al. · Switching after discontinuation of perphenazine',
+    17329466,
+  ),
+  cutlasshta: {
+    ...pub(
+      'CUtLASS · HTA',
+      'Lewis et al. · Full programme report on both randomized comparisons',
+      16707074,
+    ),
+    url: 'https://njl-admin.nihr.ac.uk/document/download/2001315',
+  },
+  leucht13: pub(
+    'Leucht 2013',
+    'Leucht et al. · Efficacy and tolerability of 15 antipsychotics in schizophrenia',
+    23810019,
+  ),
+  starbase: pub(
+    'STAR*D · analysis sample',
+    'Gaynes et al. · Level 1 outcomes in primary and specialty care',
+    18247097,
+    2324144,
+  ),
+  star2c: pub(
+    'STAR*D 2 · psychotherapy',
+    'Thase et al. · Cognitive therapy and pharmacotherapy after citalopram',
+    17475733,
+  ),
+  starsw: pub(
+    'STAR*D · matched cohorts',
+    'Gaynes et al. · Switching versus augmentation after initial treatment failure',
+    22198447,
+    12766906,
+  ),
+  star3s: pub(
+    'STAR*D 3 · switch',
+    'Fava et al. · Mirtazapine versus nortriptyline',
+    16816220,
+  ),
+  steprec: pub(
+    'STEP-BD · recurrence',
+    'Perlis et al. · Predictors of recurrent episodes during follow-up',
+    16449474,
+  ),
+  stepprogram: pub(
+    'STEP-BD · study design',
+    'Parikh et al. · Key lessons from the Systematic Treatment Enhancement Program for Bipolar Disorder',
+    20370963,
+  ),
+  stepsmoke: pub(
+    'STEP-BD · tobacco',
+    'Waxmonsky et al. · Prevalence and correlates of tobacco use in bipolar disorder',
+    16168792,
+  ),
+  steponset: pub(
+    'STEP-BD · onset',
+    'Perlis et al. · Age at onset and two-year course',
+    19500092,
+    3992980,
+  ),
+  steppme: pub(
+    'STEP-BD · premenstrual symptoms',
+    'Dias et al. · Prognosis with premenstrual exacerbation',
+    21324951,
+  ),
+  stepanx: pub(
+    'STEP-BD · lifetime anxiety',
+    'Simon et al. · Anxiety disorders and impairment',
+    15569893,
+  ),
+  stepanxf: pub(
+    'STEP-BD · current anxiety',
+    'Otto et al. · One-year prospective course with comorbid anxiety',
+    16816301,
+  ),
+  stepadhd: pub(
+    'STEP-BD · ADHD',
+    'Nierenberg et al. · Lifetime attention-deficit/hyperactivity disorder',
+    15950022,
+  ),
+  stepsud: pub(
+    'STEP-BD · substance use',
+    'Ostacher et al. · Substance use disorders, depressive recovery and switching',
+    20008948,
+    2918249,
+  ),
+  stepcycle: pub(
+    'STEP-BD · rapid cycling',
+    'Schneck et al. · Prospective recurrence over one year',
+    18198271,
+  ),
+  stepsu: pub(
+    'STEP-BD · suicide events',
+    'Marangell et al. · Matched analysis of prescriptions and suicide events',
+    18399724,
+  ),
+  steprefr: pub(
+    'STEP-BD · refractory depression',
+    'Nierenberg et al. · Open-label randomized augmentation strategies',
+    16449473,
+  ),
+  balance10: pub(
+    'BALANCE',
+    'BALANCE investigators · Lithium and valproate for bipolar I relapse prevention',
+    20092882,
+  ),
+  bolder1: pub(
+    'BOLDER I',
+    'Calabrese et al. · Quetiapine monotherapy in acute bipolar depression',
+    15994719,
+  ),
+  bolder2: pub(
+    'BOLDER II',
+    'Thase et al. · Quetiapine in bipolar I and II depression',
+    17110817,
+  ),
+  bolderanx: pub(
+    'BOLDER · anxiety',
+    'Lydiard et al. · Pooled anxiety outcomes in bipolar depression',
+    19956459,
+    2781033,
+  ),
+  bolderrc: pub(
+    'BOLDER · rapid cycling',
+    'Vieta et al. · Rapid-cycling subgroup analysis',
+    17547587,
+  ),
+  embolden1: pub(
+    'EMBOLDEN I',
+    'Young et al. · Quetiapine, lithium and placebo in bipolar depression',
+    20122369,
+  ),
+  embolden2: pub(
+    'EMBOLDEN II',
+    'McElroy et al. · Quetiapine, paroxetine and placebo in bipolar depression',
+    20122366,
+  ),
+  mania11: pub(
+    'Cipriani 2011',
+    'Cipriani et al. · Acute mania network meta-analysis',
+    21851976,
+  ),
+  stopem: pub(
+    'STOP-EM · course',
+    'Gignac et al. · Four-year outcomes after a first manic episode',
+    25678174,
+  ),
+  stopemfunc: pub(
+    'STOP-EM · function',
+    "Kauer-Sant'Anna et al. · Functional recovery after a first manic episode",
+    19059506,
+  ),
+  tadssafe: pub(
+    'TADS · safety',
+    'Emslie et al. · Acute adverse events and suicide-related event reclassification',
+    17135989,
+    3285253,
+  ),
+  tadsevents: pub(
+    'TADS · suicidal events',
+    'Vitiello et al. · Longer-term suicidal events across treatment groups',
+    19552869,
+    2702701,
+  ),
+  tordia: pub(
+    'TORDIA',
+    'Brent et al. · A switch with or without CBT for SSRI-resistant adolescent depression',
+    18314433,
+    2277341,
+  ),
+  tordia24: pub(
+    'TORDIA · 24 weeks',
+    'Emslie et al. · Predictors of remission and relapse after an initial switch',
+    20478877,
+    3257891,
+  ),
+  tordia72: pub(
+    'TORDIA · 72 weeks',
+    'Vitiello et al. · Remission, residual symptoms and relapse during naturalistic follow-up',
+    21208583,
+    3070064,
+  ),
+  acesu: pub(
+    'ACE · suicide attempts',
+    'Dube et al. · Cumulative exposure and odds of a lifetime suicide attempt',
+    11754674,
+  ),
+  acecopd: pub(
+    'ACE · COPD',
+    'Anda et al. · Childhood adversity and chronic obstructive pulmonary disease',
+    18407006,
+    8214869,
+  ),
+  impact09: pub(
+    'IMPACT',
+    'Smith et al. · Cognitive training in older adults',
+    19220558,
+    4169294,
+  ),
+  caide06: pub(
+    'CAIDE',
+    'Kivipelto et al. · Midlife dementia risk prediction over 20 years',
+    16914401,
+  ),
+  finger15: pub(
+    'FINGER',
+    'Ngandu et al. · Multidomain intervention in older adults at risk of cognitive decline',
+    25771249,
+  ),
+  reveal09: pub(
+    'REVEAL',
+    'Green et al. · Psychological outcomes of APOE genotype disclosure',
+    19605829,
+    2778270,
+  ),
+  tap08: pub(
+    'TAP',
+    'Gitlin et al. · Tailored activities for people with dementia and caregivers',
+    18310553,
+    2803044,
+  ),
+  reach06: pub(
+    'REACH II · quality of life',
+    'Belle et al. · Multicomponent support for dementia caregivers',
+    17116917,
+    2585490,
+  ),
+  reach10: pub(
+    'REACH II · health',
+    'Elliott et al. · Caregivers’ self-rated health and burden',
+    20122038,
+    2819276,
+  ),
+  cope10: pub(
+    'COPE',
+    'Gitlin et al. · Individualized environmental support in home dementia care',
+    20810376,
+    4091681,
+  ),
+  citad14: pub(
+    'CitAD',
+    'Porsteinsson et al. · Citalopram for agitation in Alzheimer disease',
+    24549548,
+    4086818,
+  ),
+  rupp01: pub('RUPP', 'Fluvoxamine in childhood anxiety disorders', 11323729),
+  cams08: pub(
+    'CAMS',
+    'Walkup et al. · Sertraline, CBT and combined treatment for youth anxiety',
+    18974308,
+    2702984,
+  ),
+  camsrem: pub(
+    'CAMS · remission',
+    'Ginsburg et al. · Definitions and predictors of remission',
+    22122292,
+    3371083,
+  ),
+  camspred: pub(
+    'CAMS · predictors',
+    'Compton et al. · Predictors and moderators of acute treatment response',
+    24417601,
+    4056442,
+  ),
+  cams36: pub(
+    'CAMS · extension',
+    'Piacentini et al. · Maintenance outcomes at weeks 24 and 36',
+    24565357,
+    3982864,
+  ),
+  camels18: pub(
+    'CAMELS',
+    'Ginsburg et al. · Patterns of long-term anxiety remission',
+    29960692,
+  ),
+  pots04: pub(
+    'POTS I',
+    'CBT, sertraline and combined treatment for paediatric OCD',
+    15507582,
+  ),
+  cbit10: pub(
+    'CBIT',
+    'Piacentini et al. · Behaviour therapy and six-month follow-up in paediatric tic disorders',
+    20483969,
+    2993317,
+  ),
+  teoss08: pub(
+    'TEOSS',
+    'Sikich et al. · Acute antipsychotic comparison in early-onset psychosis',
+    18794207,
+    12860492,
+  ),
+  teoss10: pub(
+    'TEOSS · follow-up',
+    'Findling et al. · Maintenance treatment and discontinuation',
+    20494268,
+    2882800,
+  ),
+  team12: pub(
+    'TEAM',
+    'Geller et al. · Initial antimanic treatment in children and adolescents',
+    22213771,
+    3581342,
+  ),
+  team15: pub(
+    'TEAM · next step',
+    'Walkup et al. · Switching and augmentation after insufficient response',
+    26598476,
+  ),
+  mta99: pub(
+    'MTA',
+    'Randomized 14-month treatment comparison in childhood ADHD',
+    10591283,
+  ),
+  mta8y: pub(
+    'MTA · eight years',
+    'Molina et al. · Long-term outcomes after randomized treatment',
+    19318991,
+    3063150,
+  ),
+  mtagrowth: pub(
+    'MTA · adult height',
+    'Swanson et al. · Height and naturalistic patterns of stimulant exposure',
+    28295312,
+    6168061,
+  ),
+  mtatraj: pub(
+    'MTA · growth trajectories',
+    'Greenhill et al. · Long-term stature in different follow-up groups',
+    31421233,
+    7021562,
+  ),
+  acewaves: {
+    short: 'ACE · both waves',
+    title: 'CDC–Kaiser ACE Study · original 1995–97 survey tables',
+    group: 'Landmark studies',
+    url: 'https://www.cdc.gov/violenceprevention/aces/about.html',
+  },
+  mtaarms: pub(
+    'MTA · group allocation',
+    'Fernández de la Cruz et al. · Irritability and treatment assignment in the MTA trial',
+    25524791,
+    4284308,
+  ),
+  mtasud: pub(
+    'MTA · substance use',
+    'Molina et al. · Substance use in adolescence after childhood treatment',
+    23452682,
+    3589108,
+  ),
+
+  catie: pub(
+    'CATIE 2005',
+    'Lieberman et al. · Antipsychotic effectiveness in chronic schizophrenia',
+    16172203,
+  ),
+  catie2t: pub(
+    'CATIE 2T',
+    'Stroup et al. · Switching after discontinuation of an atypical antipsychotic',
+    16585435,
+  ),
+  catie2e: pub(
+    'CATIE 2E',
+    'McEvoy et al. · Clozapine after inadequate response',
+    16585434,
+  ),
+  catiead: pub(
+    'CATIE-AD',
+    'Schneider et al. · Atypical antipsychotics in Alzheimer disease',
+    17035647,
+  ),
+  cutlass: pub(
+    'CUtLASS 1',
+    'Jones et al. · Antipsychotic class and quality of life',
+    17015810,
+  ),
+  cutlass2: pub(
+    'CUtLASS 2',
+    'Lewis et al. · Clozapine versus other newer antipsychotics',
+    16540702,
+    2632262,
+  ),
+  cip: pub(
+    'Cipriani 2018',
+    'Acute major depression · network meta-analysis of 21 antidepressants',
+    29477251,
+    5889788,
+  ),
+  star: pub(
+    'STAR*D',
+    'Rush et al. · Outcomes over four successive treatment steps',
+    17074942,
+  ),
+  star1: pub(
+    'STAR*D 1',
+    'Trivedi et al. · Measurement-based treatment with citalopram',
+    16390886,
+  ),
+  star2: pub(
+    'STAR*D 2 · switch',
+    'Rush et al. · Bupropion, sertraline or venlafaxine',
+    16554525,
+  ),
+  star2a: pub(
+    'STAR*D 2 · adjunct',
+    'Trivedi et al. · Bupropion or buspirone augmentation',
+    16554526,
+  ),
+  star3: pub(
+    'STAR*D 3',
+    'Nierenberg et al. · Lithium versus triiodothyronine',
+    16946176,
+  ),
+  star4: pub(
+    'STAR*D 4',
+    'McGrath et al. · Tranylcypromine versus venlafaxine with mirtazapine',
+    16946177,
+  ),
+  step: pub(
+    'STEP-BD 2007',
+    'Sachs et al. · Adjunctive antidepressants in bipolar depression',
+    17392295,
+  ),
+  stepp: pub(
+    'STEP-BD · therapy',
+    'Miklowitz et al. · Intensive psychotherapy for bipolar depression',
+    17404119,
+    3579612,
+  ),
+  tads: pub(
+    'TADS 2004',
+    'March et al. · Fluoxetine and CBT for adolescent depression',
+    15315995,
+  ),
+  tads36: pub(
+    'TADS 2007',
+    'March et al. · Longer-term outcomes and safety',
+    17909125,
+  ),
+  ace: pub(
+    'ACE 1998',
+    'Felitti et al. · Childhood adversity and adult health',
+    9635069,
+  ),
+};

@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798258324825,
+      "tag": "0000_fixed_ikaris",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798265273612,
+      "tag": "0001_hidden_cards",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798274080746,
+      "tag": "0002_write_receipt",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1798325068245,
+      "tag": "0003_profile_updates",
+      "breakpoints": true
+    }
+  ]
+}

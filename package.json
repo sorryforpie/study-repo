@@ -1,0 +1,71 @@
+{
+  "name": "canprep-psychiatry",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "start": "wrangler dev --config dist/server/wrangler.json",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "db:generate": "drizzle-kit generate",
+    "content": "node scripts/compile.ts",
+    "predev": "npm run content && npm run db:local",
+    "prebuild": "npm run content",
+    "db:local": "wrangler d1 migrations apply DB --local --config wrangler.local.json",
+    "typecheck": "npm run content && tsc --noEmit",
+    "test": "npm run content && node --test tests/*.test.ts",
+    "audit:coverage": "npm run content && node scripts/audit.ts",
+    "lock:ids": "npm run content && node scripts/ids.ts --write",
+    "report": "npm run content && node scripts/audit.ts --strict --report",
+    "check": "npm run typecheck && npm run lint && npm test && npm run audit:coverage -- --strict",
+    "start:test": "npm run db:local -- --persist-to .wrangler/qa && npm run start -- --local --persist-to .wrangler/qa --ip 127.0.0.1 --port 8787",
+    "test:profile": "node --test tests/profile.integration.ts",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@fontsource-variable/source-serif-4": "^6.0.0",
+    "drizzle-orm": "0.45.4",
+    "lucide-react": "^1.96.0",
+    "minisearch": "^7.3.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-server-dom-webpack": "19.3.1",
+    "ts-fsrs": "^6.0.1",
+    "vinext": "1.4.9"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@cloudflare/vite-plugin": "1.72.4",
+    "@cloudflare/workers-types": "4.20260702.1",
+    "@openai/sites-vite-plugin": "0.2.0",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "@vitejs/plugin-rsc": "0.5.41",
+    "drizzle-kit": "0.31.11",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.76.0",
+    "oxlint-tsgolint": "7.0.2001",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
+  },
+  "type": "module",
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.25.12"
+    },
+    "satori": {
+      "fflate": "0.8.4"
+    }
+  }
+}
