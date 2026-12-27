@@ -1,3 +1,139 @@
+// In the Wiki, keep the illustration next to the text it explains, even
+// when the rest of the article covers a different trial or condition.
+export const illustrateAfter: Record<string, string> = {
+  'ect/placement': 'switch',
+  'geriatrics/cognitive-testing': 'mini',
+  'neuroscience/basal': 'da',
+  'neuroscience/memory': 'papez',
+  'psychosis/schizoaffective': 'review',
+  'psychotherapy/brief': 'conflict',
+  'psychotherapy/restructuring': 'outcome',
+  'research/diagnosis': 'npv',
+  'sleep/architecture': 'halves',
+  'studies/ace': 'attempt',
+  'studies/catie': 'hospitalization',
+  'studies/cipriani': 'withdrawal',
+  'studies/cutlass': 'retention',
+  'studies/star-d': 'followup',
+  'studies/step-bd': 'recovery',
+  'studies/tads': 'events',
+  'studies/youth': 'camels',
+  'substances/withdrawal': 'context',
+};
+
+// An illustrative night, anchored to the teaching proportions in
+// sleep/architecture. The individual transitions are not patient data.
+export const sleepStages = [
+  {
+    key: 'awake',
+    label: 'Wake',
+    title: 'Wakefulness',
+    detail:
+      'Sleep latency starts at lights out. Sleep begins about 10 minutes later here. The two brief awakenings are excluded from total sleep time.',
+  },
+  {
+    key: 'rem',
+    label: 'REM',
+    title: 'REM sleep',
+    detail:
+      'The first REM period starts about 90 minutes after sleep onset. Later periods lengthen. Rapid eye movements accompany mixed-frequency brain activity and skeletal muscle atonia.',
+  },
+  {
+    key: 'n1',
+    label: 'N1',
+    title: 'Drowsiness',
+    detail:
+      'Slow rolling eye movements and theta activity mark the transition from wakefulness. A hypnic jerk can occur as sleep begins.',
+  },
+  {
+    key: 'n2',
+    label: 'N2',
+    title: 'Light sleep',
+    detail:
+      'Spindles and K-complexes distinguish the most common stage. In an early cycle, N2 occurs both on the way into deep sleep and again before REM.',
+  },
+  {
+    key: 'n3',
+    label: 'N3',
+    title: 'Slow-wave sleep',
+    detail:
+      'High-amplitude delta waves predominate and waking takes a stronger stimulus. Most deep sleep occurs early in the night, when disorders of arousal are more likely.',
+  },
+] as const;
+type SleepStage = (typeof sleepStages)[number]['key'];
+const periods: [SleepStage, number][] = [
+  ['awake', 10],
+  ['n1', 8],
+  ['n2', 24],
+  ['n3', 45],
+  ['n2', 13],
+  ['rem', 10],
+  ['n2', 22],
+  ['n3', 32],
+  ['n2', 20],
+  ['rem', 16],
+  ['awake', 5],
+  ['n1', 7],
+  ['n2', 29],
+  ['n3', 15],
+  ['n2', 18],
+  ['rem', 21],
+  ['n2', 60],
+  ['rem', 30],
+  ['awake', 5],
+  ['n1', 8],
+  ['n2', 44],
+  ['rem', 38],
+];
+export function sleepMinutes(key?: SleepStage) {
+  return periods.reduce(
+    (n, [k, duration]) =>
+      n + ((key ? k === key : k !== 'awake') ? duration : 0),
+    0,
+  );
+}
+export function hypnogram() {
+  let minute = 0;
+  return periods.map(([key, length]) => {
+    const start = minute;
+    minute += length;
+    const row = sleepStages.findIndex((stage) => stage.key === key);
+    return { key, start, end: minute, y: 22 + 44 * row };
+  });
+}
+
+// These relative positions are schematic. Only the clinical timing rules
+// described in the text are diagnostic thresholds.
+export const psychosisTiming = [
+  {
+    label: 'Schizoaffective',
+    mood: [0, 64],
+    psychosis: [8, 96],
+    heading: 'Schizoaffective disorder',
+    detail:
+      'A major mood episode overlaps schizophrenia Criterion A. Major episodes occupy most of the active and residual illness. Delusions or hallucinations also persist for at least two weeks outside a major mood episode.',
+    key: 'independent',
+  },
+  {
+    label: 'Mood disorder',
+    mood: [0, 94],
+    psychosis: [12, 74],
+    heading: 'Mood disorder with psychotic features',
+    detail:
+      'Psychosis occurs only during a major mood episode. It can begin after the mood episode starts or end before it resolves.',
+    key: 'independent',
+  },
+  {
+    label: 'Schizophrenia',
+    mood: [22, 48],
+    psychosis: [0, 90],
+    heading: 'Schizophrenia',
+    detail:
+      'If major mood episodes overlap active psychosis, they occupy a minority of the active and residual illness. The other schizophrenia criteria must also be met.',
+    key: 'majority',
+  },
+] as const;
+
 // Every data series points back to a reviewed concept. The tests check
 // each percentage against that card and verify all the topic links.
 type Chart = {

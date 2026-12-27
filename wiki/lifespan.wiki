@@ -1,0 +1,256 @@
+# Temperament and caregiving | Chess and Thomas, Goodness of fit, Parenting styles, Winnicott
+[origin fit] Temperament describes early differences in how children respond and regulate their behaviour. Two children with similar needs can elicit very different responses from a caregiver, and the caregiver's expectations in turn influence how readily each child adapts.
+## temperament | Nine dimensions of temperament
+[origin] Chess and Thomas followed children over 25 years. Several characteristics changed, yet substantial continuity remained. Their framework distinguishes the strength of a reaction from its threshold and separates a first response to change from adjustment over time.
+| Dimension | Behaviour described |
+[activity] | Activity level | Proportion of time spent active. |
+[activity] | Intensity | Energy or force of the response. |
+[attention] | Attention span | Duration of engagement. |
+[attention] | Distractibility | Extent to which a competing stimulus interrupts an activity. |
+[reaction] | Threshold | Minimum stimulus strength needed to elicit a response. A low threshold can accompany a quiet or an intense response. |
+[change] | Approach or withdrawal | First reaction to a novel person, setting or activity. |
+[change] | Adaptability | Ease of accommodating to the change over time. |
+[routine] | Quality of mood | Balance of positive and negative emotional responses. |
+[routine] | Rhythmicity | Predictability of appetite, sleep and other biological routines. |
+[patterns] About 40% of the children in the classic account had regular routines, adjusted readily and settled easily. About 10% reacted intensely, had less regular routines and were harder to soothe. The remaining half showed mixed or other patterns. The historical terms “easy” and “difficult” describe groups in this study and carry no diagnostic implication.
+### Goodness of fit
+[fit holding] The fit between a child's temperament and a caregiver's expectations, capacities and style can affect stress for both. In Winnicott's **holding environment**, reliable and empathic care helps an infant tolerate experience, recognize physical needs and develop a sense of self. A “good enough” caregiver can meet these needs despite ordinary lapses.
+| Caregiving pattern | Characteristics and reported associations |
+[authoritative] | Authoritative-reciprocal | Firm limits with warmth and shared decisions. Associated with self-reliance, social responsibility and self-esteem. |
+[authoritarian] | Authoritarian | Rigid control and few shared decisions. Withdrawal, unhappiness and low self-esteem can accompany this style. |
+[permissive] | Indulgent-permissive | Few consistent limits, sometimes interrupted by harsh responses. Impulse control and self-reliance can be difficult. |
+[neglectful] | Neglectful | Little engagement with the child's life and needs. Associations include aggression, low self-esteem and poor self-regulation. |
+[neglectful adversity] Individual outcomes vary. [Severe early adversity](studies/ace) is associated with multiple later health and social difficulties. Research on resilience includes glucocorticoids, cytokines and neurotrophins. Serotonin transporter hypotheses cannot determine a child's prognosis. Family patterns and [parenting support](childhood/preschool-behaviour) can be assessed as the child develops.
+
+# Attachment, exploration and separation | Bowlby, Ainsworth, Harlow, Spitz, Strange Situation
+[model ainsworth] Attachment offers a **secure base** for exploration. When a distressed child can return to a caregiver for reassurance, settling makes renewed exploration possible. A sequence of such experiences helps shape expectations about closeness and the availability of help.
+## attachment | Development of the attachment relationship
+[harlow spitz] Harlow's rhesus monkeys preferred the soft surrogate even when the wire surrogate supplied food. Later social and caregiving difficulties highlighted the limits of both arrangements. Human evidence came from observations such as Spitz's account of delayed development in institutions with frequent staff changes and little individual response despite physical care. Development appeared to accelerate in more responsive family settings.
+[bowlby model ainsworth] Bowlby studied prolonged separation during childhood hospitalization when parents had little access. A child's ability to represent an absent caregiver can influence the experience of loss. Repeated interactions contribute to an **internal working model** of relationships that can change with subsequent experience. Ainsworth emphasized sensitive, timely responses as a foundation for increasing independence.
+### Attachment and stranger distress
+| Approximate age | Pattern |
+[pre] | First 8–12 weeks | During preattachment, the infant may orient to a familiar face or voice and follow the person visually before showing clear separation protest. |
+[making] | 8–12 weeks to six months | In attachment in the making, familiar caregivers are preferred. The infant anticipates being lifted and begins to cling. |
+[clear] | 6–24 months | Clear-cut attachment. Distress with strangers and later protest at separation accompany a growing distinction between familiar and unfamiliar people. Reunion can restore security. |
+[later] | After two years | In a developing partnership the caregiver is recognized as an independent person. A familiar setting and reassurance of return can make separation easier. Stranger distress usually fades. |
+[stranger caregivers] Unease with strangers can appear by five months. Accounts describe onset near 26 weeks, clearer distress at 32 weeks and a peak at 8–10 months. Responses vary with prior experience of different caregivers, distress at the time and the presence of a familiar person. Play and caregiving roles do not define a fixed hierarchy of attachment figures.
+[separation object] Ordinary protest at a familiar caregiver's **departure** often stands out at 10–18 months and begins to ease near age two. A familiar toy or blanket at 18–24 months can serve the comforting function Winnicott described as a transitional object. Persistent, impairing anxiety requires assessment in light of [developmental expectations](anxiety/separation).
+### The Strange Situation
+[design] A caregiver and child enter an unfamiliar setting. A stranger joins them. Two separations and reunions include an interval alone and the stranger's return. Observers attend to exploration, response to the stranger and, especially, how the child uses the returning caregiver.
+| Pattern | Reunion and exploration |
+[secure] | Secure | The child welcomes or approaches the caregiver, settles and resumes exploration even after marked distress. About 65% in classic samples. |
+[resistant] | Ambivalent or resistant | Little exploration and intense distress. The child both seeks and resists contact and remains difficult to soothe. |
+[avoidant] | Avoidant | Limited overt protest or proximity seeking, with avoidance of contact. Apparent independence gives an incomplete picture of distress. |
+[disorganized] | Disorganized | Contradictory responses, disorientation, staring or freezing as an organized strategy for seeking security breaks down. |
+[disorganized diagnosis] Disorganization has associations with later vulnerability, but an isolated observation cannot establish maltreatment or predict a disorder. Insecurity describes a relationship. [Reactive attachment disorder](trauma/attachment) requires its own behavioural features and a history of markedly insufficient care.
+## separation | Mahler's model of separation and individuation
+[phases first] Mahler proposed a historical sequence of psychological separation from the caregiver, sometimes remembered as ASD-PRO. Her term “normal autism” has no diagnostic relationship to [autism spectrum disorder](development/autism). Newborns can orient to others from birth.
+| Phase | Approximate age | Proposed developmental change |
+[first phases] | Historical autistic phase | Birth to two months | Sleep and inwardly organized bodily experience predominate in the model. |
+[symbiosis] | Symbiosis | 2–5 months | The infant begins to distinguish inner and outer experience while experiencing infant and caregiver as a unit. |
+[differentiation] | Differentiation | 5–10 months | Growing alertness and outward attention accompany a sense of separateness. |
+[practising] | Practising | 10–18 months | Independent movement allows wider exploration. |
+[rapprochement] | Rapprochement | 18–24 months | The wish to act independently alternates with a renewed need for reassurance and closeness. |
+[constancy] | Object constancy | 2–5 years | A stable and reassuring internal representation of the caregiver persists during absence or frustration. |
+[distinction] **Object constancy** concerns the emotional continuity of a relationship. Piaget's [object permanence](lifespan/piaget) appears earlier in the sensorimotor period and concerns the continued existence of something hidden from view.
+[second third change] A second individuation spans adolescence and emerging adulthood, when earlier self-representations become part of a more independent identity. Third individuation describes further changes in self and relationships as adult responsibilities evolve. Colarusso and Nemiroff emphasize the ongoing interaction of body, mind and environment across a gradual transition into middle adulthood.
+
+# Developmental milestones from birth to school age | Gross motor, Fine motor, Social development, Play, Joint attention
+[smile sit mobility] Early development is a sequence of emerging, then increasingly reliable abilities. A first attempt at sitting or standing can precede coordinated performance by several weeks. This distinction explains why a milestone may appear at different ages in descriptive accounts and at scheduled developmental checks.
+## infancy | Newborn responses and the first year
+[sensory oral reflexes] At close range, newborns attend to faces and briefly track movement. They distinguish tastes and sounds and can respond to familiar voices heard before birth. Stimulation near the mouth evokes rooting. Sucking, hand-to-mouth movements and early anticipation of feeding accompany grasp, Moro startle and an extensor plantar response with fanning of the toes (Babinski). Prone infants turn the head and move the limbs alternately.
+### Head control and social response
+| Age | Posture and hand use | Attention and social behaviour |
+[month] | Four weeks | Brief head lift, fisted hands and a prominent tonic neck posture. | Tracks towards the midline. A voice or face may briefly quiet activity. |
+[head hands smile] | One to two months | Head lifting to about 45° by two months. May pull at clothing. | A social smile begins to emerge. Earlier spontaneous smiles can occur without social stimulation. |
+[head hands recognition smile] | Three to four months | By 16 weeks, balanced head and a lift to about 90° on the forearms. Hands meet in the midline, reach and grasp. Objects go to the mouth and arms respond to a dangling toy. | Recognizes parents, laughs and increasingly regulates smiling. A spontaneous social smile is well established by the 16-week check. |
+[roll] Rolling from front to back often appears near four months. Rolling from back to front commonly follows around five months.
+### From supported sitting to first steps
+[sit grip mirror] At about six months infants can sit in a tripod position. Some still prop on their hands at 28 weeks. Around this time an ulnar grasp and transfer between hands accompany one-handed reaching. Infants shake or bang toys, pat a mirror image and begin to imitate familiar sounds or actions.
+[sit mobility grip] Sitting becomes more independent near seven months. By about nine months, infants may get into and out of sitting and use a scissor grasp. Near 40 weeks, sitting is usually well coordinated and creeping or pulling up to stand can appear. A pincer grasp, pulling to stand and cruising are often assessed at twelve months.
+[peek year] At 9–10 months, games such as peekaboo and pat-a-cake accompany holding a bottle, eating a small piece of food and bringing objects together. Around the first birthday a child may briefly stand alone, walk with one hand held, seek out new objects and help a caregiver with dressing.
+[joint] **Joint attention** involves using a gesture to share a focus with someone else. Extending the index finger can precede this social skill. Children may follow another person's point for enjoyment at one year and point to request or share interest around fifteen months. Consider gestures alongside [communication and reciprocity](childhood/autism-detection).
+## childhood-milestones | Mobility, dexterity and independence
+[walk stairs ball jump wheels skip] The sequence progresses from independent walking to coordinated running, balancing and alternating movements. Experience matters, particularly when interpreting riding skills or [coordination](development/coordination) on unfamiliar tasks.
+| Approximate age | Movement and balance | Hand coordination and construction |
+[walk stairs marks] | 15 months | Early toddling and creeping up stairs. | Marks a line. Attempts to imitate scribbling can begin around 40 weeks. |
+[walk stairs ball marks tower] | 18 months | Walks more steadily with few falls, climbs stairs holding one hand and throws a ball. | Scribbles and stacks three or four cubes. |
+[stairs ball jump marks tower blocks] | Two years | Manages stairs independently, runs more smoothly, kicks a large ball, jumps on both feet and may briefly balance on one. | Imitates vertical or circular strokes, builds a tower of six or seven blocks and arranges cubes as a train. |
+[stairs jump wheels tower blocks copy] | Three years | Alternates feet ascending stairs, jumps from a low step and pedals a tricycle. | Builds a tower of nine or ten blocks and a three-cube bridge. Copies a circle and begins a cross. |
+[stairs jump copy numbers] | Four years | Descends stairs one tread at a time, hops and holds a one-foot stance for 5–8 seconds. | Copies a cross more consistently, repeats four digits and counts three objects by pointing. |
+[wheels skip letters numbers person] | Five years | Skips with alternating feet and may begin bicycle riding. | Prints a few letters, counts ten objects and draws a figure with head, trunk and limbs. |
+[wheels letters] | Six years | Two-wheel cycling with practice. | Prints own name and ties shoelaces. |
+[copy marks person] Copying a completed shape is more demanding than imitating the movement of a pencil. Age estimates range from four to five for a square and five to six for a triangle. Drawings of people often begin with a head before limbs and a defined trunk appear. A drawing cannot establish a particular psychological conflict or diagnosis.
+### Everyday skills
+[food clothes] Finger feeding near 40 weeks progresses through frequent spills around 18 months to greater independence by three. At two, a child can help undress or pull on a simple garment. Around three, putting on shoes and unbuttoning can accompany much of dressing. Washing, brushing teeth and independent dressing may appear at four, with both dressing and undressing by five.
+[bladder growth] Daytime urinary control often emerges around two and a half and night-time control near four. Full sphincter control may take until five. These ages describe acquisition of skills. [Elimination disorders](development/enuresis) have their own minimum developmental ages. Children reach roughly half their adult height at two to three years and have all 20 primary teeth by preschool. Shedding generally spans ages six or seven through twelve.
+### Play and social understanding
+[reference role] Toddlers use a familiar adult's reaction to make sense of novelty, a process called **social referencing**. Symbolic play, attention and self-regulation grow alongside this ability. Early gender expression can be apparent at 18–30 months. Play, roles and clothing preferences cannot predict an individual's identity or establish a disorder.
+[parallel associative pretend] In parallel play, children play alongside one another with little interaction. This can begin near two and is common at two and a half to three. Three-year-olds may share toys and understand turns. More sustained cooperation often appears by four. Imitation of household routines and play with dolls evolve into shared scenarios that can continue without a physical prop.
+[imaginary friend attention] Historical estimates suggest up to half of children have an imaginary companion. Often friendly, these companions can ease loneliness or anxiety and generally fade by about twelve. The phenomenon alone indicates neither psychosis nor intellectual ability.
+[friend attention] Enduring friendships and investment in peer groups grow during the school years alongside rule use, complex language and self-regulation. Concentration becomes more sustained near nine or ten, with abstract thought emerging towards adolescence. Sullivan emphasized close friendship around ten. Its absence has no diagnostic value for schizophrenia.
+## language | Comprehension, speech and intelligibility
+[infant vocal attend intonation] Communication begins with orienting to voices, startling at noise and responding to tone. Cries vary and sounds of pleasure broaden into cooing around two months and laughter near four. A response to the infant's name may begin in the first six months and is clearer by nine, when repetitive two-syllable babble is common.
+[attend intonation first] Between seven and eleven months, listening becomes more selective. Infants attend to songs and named pictures, recognize signals such as “no”, imitate speech melody and use exclamations, gestures and reciprocal games. The average first word is reported near eleven months. Two single words and understanding a simple command are useful one-year observations.
+| Age | Understanding | Expression |
+[gap single] | 12–18 months | By 18 months the child may recognize one to four body parts and understand up to about 150 words. | About 15–20 spoken words by 18 months, interspersed with jargon. Vowels are clearer than consonants, which may be omitted. |
+[two pronoun vocabulary] | Around two years | Follows a two-step command. | Two-word combinations emerging across 12–24 months, sometimes short telegraphic phrases of three words. Uses own name, begins pronouns, imitates sounds and echoes parts of sentences. Older estimates reach 270 words. |
+[grammar comprehension vocabulary receptive] | Two to three years | Knows family categories, body parts, size, adjectives and the uses of familiar activities. Older estimates reach about 3,500 words understood at three. | Function words and grammar emerge as jargon and echoing diminish. Three- to five-word utterances, plurals, naming objects and describing intentions by three, with older estimates up to 895 spoken words. |
+[four receptive] | Four years | Increasing command of prepositions, analogies, cause and effect. About 5,500 words understood in older estimates. | Tells stories, recounts events in past tense, names four colours, asks questions, uses negatives and rhymes and gives definitions. |
+[five] | Five years | More understanding of numbers, speed, time, space, left and right and semantic categories. | Fluent stories, discussion of alternatives, sharing ideas, future tense and self-correction of grammar. |
+[clarity phonemes pronoun] Estimated intelligibility rises from roughly 25% in single words to 26–50% in early combinations, 50–80% at 24–36 months and 90% at 36–54 months. Near-full clarity is described from about 55 months. Early p, b and m sounds precede a wider range of nasals, stops and glides. Fricatives, liquids and clusters can take longer, including f, v, s, z, l, r and th.
+[vocabulary phonemes pronoun] Both sound acquisition and the meaning of repeated phrases depend on language exposure, progress and reciprocal use. A [speech and language assessment](development/speech) can characterize these domains separately when a single vocabulary count is misleading.
+
+# Emotional development, dreams and early loss | Self-conscious emotions, Childhood grief, Magical thinking
+[regulation self infant] Children respond to emotional signals and to the absence of a familiar person well before they can explain either experience. Social regulation develops alongside the ability to identify feelings, understand another person's perspective and distinguish a private thought from an external event.
+## emotion | Regulation and awareness of others
+[early regulation self] Touch can comfort a young infant, sudden noise provoke fear and physical restriction elicit distress. A social smile and responsiveness to emotional cues develop in the first months. At three to four months laughter and control over smiling increase. By 7–12 months infants increasingly regulate their own responses and elicit responses from others. Interest in approval, early concern for others, pride, embarrassment, envy and shame can appear at one to two years.
+[preschool empathy conscience] Preschoolers increasingly understand the causes of feelings, identify with adults and use words for anger. Hunger and fatigue still shape behaviour. Loss of approval or of a loved one can be particularly distressing. By five, sensitivity to criticism can be evident. External expectations gradually become internal guidance, though rules may seem absolute and competing moral views hard to integrate.
+[empathy] Concern for others can precede consistent perspective taking by years. More sustained altruistic actions emerge around 7–11, with greater facility in taking another's perspective near nine.
+### Sleep and private experience
+[rem toddler] REM occupies most sleep in premature infants, about half in newborns and roughly one fifth in adults. A newborn's sleep–wake cycle lasts about three hours. At two years an illustrative pattern is twelve hours at night, a two-hour nap and thirty minutes to fall asleep. Individual needs vary. Reassurance and a nightlight may ease fear of the dark.
+[dreams fright] Around three, children may think dreams are shared. By four they may understand that others cannot see them and by five distinguish dreams from reality. Around seven they increasingly appreciate that dreams originate in their own minds. Peaks in disturbing dreams have been described near three, six and ten. Fear of recurrence can lead to protective bedtime rituals.
+[parasomnias] Sleepwalking and [sleep terrors](sleep/terrors) involve incomplete arousal from deep non-REM sleep, previously called stage 4, generally early in the night. Many diminish by adolescence. [Enuresis](development/enuresis) has its own elimination criteria.
+### Understanding death
+[infant components] A toddler can respond to a missing caregiver before understanding death. Three concepts emerge over time. **Irreversibility** means the person cannot return, **universality** that all living things eventually die and **nonfunctionality** that bodily functions have ceased.
+[preschool-loss school] In preschool, [magical or self-centred reasoning](lifespan/piaget) can make a child fear that a thought or act caused the death. Address responsibility directly and expect questions to recur. School-aged children increasingly grasp all three concepts, with a fuller sense of permanence near nine to eleven. Separation distress can continue alongside that understanding. Books suited to developmental level can help the conversation.
+
+# Piaget and the development of reasoning | Cognitive development, Object permanence, Conservation, Formal operations
+[theory stages] In Piaget's account children organize experience through changing mental structures, or schemas. The emphasis is on what the child can represent and manipulate mentally. [Classical](psychotherapy/classical) and [operant](psychotherapy/operant) learning accounts focus on associations and consequences.
+## piaget | From action to mental representation
+[theory stages reflex circular] In the **sensorimotor period** from birth to two, repetition supplies sensory feedback that changes an initial reflex into a more elaborate action. Primary circular reactions repeat an interesting action of the body. Secondary reactions reproduce a change in an external object. Tertiary reactions vary an action to discover a new effect.
+| Age | Behaviour and interpretation |
+[circular permanence] | 4–8 months | The infant repeats an effect on an object and may search for a partly hidden object. |
+[means permanence] | 8–12 months | In the fourth substage, familiar actions are coordinated as means to an end. The infant may retrieve an object completely hidden from view. |
+[circular] | 12–18 months | Tertiary circular reactions support active experimentation. |
+[permanence sixth symbol] | 18–24 months | The sixth substage brings fuller mental representation and insight. An absent object can be held in mind and symbolic play begins. |
+[permanence symbol] **Object permanence** is the understanding that something continues to exist when unseen. Early search behaviour can precede full mastery. The semiotic function uses a sign to stand for an absent object, event or concept, as in language and pretend play.
+### Preoperational thought
+[stages egocentric] Between about two and seven, symbols proliferate. Egocentrism in the model refers to difficulty taking a different perspective and can coexist with strong concern for others.
+| Pattern | Characteristic inference |
+[animism] | Animism | An inanimate object has feelings or intentions. |
+[causality] | Phenomenalistic causality | Events occurring together are assumed to cause each other. |
+[transduction] | Transductive reasoning | One particular event is used to infer another without a general rule. |
+[centration] | Centration | Attention to height or length obscures other relevant features. |
+[morality] | Heteronomy and immanent justice | An externally imposed rule is treated as fixed. A breach is expected to bring inevitable punishment. |
+### Concrete and formal operations
+[concrete stages conservation reversibility] **Concrete operations** usually span seven to eleven, with some accounts placing the transition near six. The child reasons logically about tangible events. Decentration permits consideration of several dimensions at once, supporting conservation of quantity despite a change in shape. Reversibility means mentally retracing a transformation to recover the starting relation.
+[classification transitive decalage] Classification organizes nested categories. Seriation orders objects along a dimension such as size. Transitivity allows an inference from paired relations. If A exceeds B and B exceeds C, A exceeds C. Syllogistic reasoning likewise connects premises to reach a conclusion. Uneven mastery of the same operation across types of material is **horizontal décalage**.
+[formal inference stages] From about eleven, formal operations support systematic reasoning about propositions, probabilities and possible combinations. Hypothetico-deductive reasoning generates a hypothesis and examines its implications. Deduction moves from a general premise to an instance. Induction builds a generalization from observations.
+[audience] Abstract thinking can coexist with [adolescent](lifespan/adolescence) egocentrism. The **imaginary audience** describes feeling closely observed. A **personal fable** conveys a sense of exceptional uniqueness that can extend to invulnerability.
+
+# Psychosocial and psychosexual theories of development | Erikson, Epigenetic principle, Freud, Oral triad
+[principle freud/focus] Erikson organized development around successive psychosocial tensions and the capacities associated with resolving them. Freud's earlier model focused on changes in drive satisfaction and conflict. Both are historical frameworks for interpretation.
+## erikson | Psychosocial tasks across life
+[principle] Erikson's **epigenetic principle** places tasks in a broad sequence. Earlier resolutions influence how later challenges are approached. Identity and the historical and community context of caregiving remain important throughout. The age ranges overlap and vary between accounts.
+| Approximate period | Psychosocial tension | Strength and developmental task |
+[trust] | Birth to 18 months | Trust versus mistrust | **Hope** grows as responsive care creates an expectation that needs can be met. |
+[autonomy] | From 18 months, especially two to three years | Autonomy versus shame and doubt | **Will** develops with independence, self-control and balanced limits. |
+[initiative] | Three to five or six | Initiative versus guilt | **Purpose** through planning, trying actions and developing a conscience. |
+[industry] | Six to eleven, broader range five to thirteen | Industry versus inferiority | **Competence** through instruction, productive effort and mastery of skills. |
+[identity] | Adolescence, often 11–18 or 13–20 | Identity versus role confusion | **Fidelity** to chosen loyalties amid competing values. Earlier experiences, new abilities and possible roles are integrated. |
+[intimacy] | About 19–20 into the forties | Intimacy versus isolation | **Love** in reciprocal and committed relationships. |
+[generativity] | Middle adulthood | Generativity versus stagnation | **Care** through mentoring, creative and community work, parenting or other ways of guiding the next generation. |
+[integrity] | From the sixties, often around 65 | Integrity versus despair | **Wisdom** through reviewing one's life, accepting responsibilities and acknowledging mortality. |
+[defences distantiation pathology] Early [defences](psychotherapy/defences) in this account include introjection of pleasure and projection of painful experience. These concepts differ from observed attachment behaviour. In young adulthood, fear of losing a sense of self can lead to isolation. **Distantiation** describes excluding what feels threatening. Difficulties at a particular stage cannot establish a mood, psychotic or personality disorder or make it inevitable.
+## freud | Drive satisfaction and conflict in historical theory
+[focus] In [Freud's model](psychotherapy/freud), shifts in the source of gratification accompany changes in conflict and its proposed resolution. [Piaget's stages](lifespan/piaget) address changes in cognitive operations over a similar period of childhood.
+| Stage | Historical account |
+[oral oral-outcome] | Oral, birth to about 18 months | Feeding, sucking and biting. The oral triad comprises wishes to eat, sleep and relax. Resolution was associated with trust, giving and receiving care and growing self-reliance. Fixation was said to involve demandingness, dependency or envy. |
+[anal urethral] | Anal, about 18–36 months or one to three years | Retention and release were linked with autonomy. Proposed fixation traits included orderliness, obstinacy and excessive frugality. Some accounts inserted a urethral phase before the phallic stage, though Freud did not define it separately. |
+[phallic] | Phallic, roughly three to five | Oedipal conflict involved attachment, rivalry and identification. The period was associated with ego and superego development. Its sex-specific assumptions reflect the period in which the theory arose. |
+[latency] | Latency, about five or six to puberty at 11–13 | Impulse regulation, learning and peer affiliation accompany proposed ego and superego maturation. |
+[genital] | Genital, from puberty | Earlier conflicts were thought to return, with renewed resolution supporting separation, adult identity and intimacy. |
+[interpretation] The proposed fixation outcomes lack individual diagnostic value. Sexual orientation is neither a disorder nor evidence of failed development. [Gender expression or identity](sexuality/gender) alone cannot establish gender dysphoria.
+
+# Kohlberg's stages of moral reasoning | Moral development, Conventional reasoning, Social contract
+[levels order] Kohlberg classified the reasoning behind a choice. Respecting a law through fear of punishment and respecting it out of concern for social order can lead to the same act by different routes.
+## morality | Levels of justification
+[levels] The sequence moves from personal consequences through shared expectations to evaluation of rules against principles. [Cognitive development](lifespan/piaget) matters more than a fixed birthday. Each of the three levels has two stages.
+| Level | Stage | Basis for judgement |
+[punishment] | Preconventional | 1 · Punishment and obedience | External authority and anticipated consequences determine what appears right. |
+[exchange] | Preconventional | 2 · Exchange | Different interests are recognized. Fairness rests on reciprocity and mutual benefit. |
+[relationships] | Conventional | 3 · Interpersonal relationships | Empathy and shared family or community expectations shape the wish to maintain good relationships. |
+[order] | Conventional | 4 · Law and order | Following duties and laws sustains society. Personal punishment is no longer the defining concern. |
+[rights] | Postconventional | 5 · Rights and social contract | Laws are judged by protection of fundamental rights and fairness. Democratic revision may be needed. |
+[universal] | Postconventional | 6 · Universal principles | Justice and equal dignity can support challenging a decision that disadvantages a minority. |
+[frequency universal seven] Historical estimates suggest 10–15% of adults reached postconventional reasoning. Very few interviewees reached stage six, leaving it largely theoretical. A proposed seventh stage grounds justice and connection beyond the self in spirituality and lies outside the usual sequence. Like other [developmental models](lifespan/erikson), the stages cannot assign a diagnosis from age or one response.
+
+# Siblings and parental separation | Birth order, Divorce, Shared parenting
+[context outcomes three] A child may experience parental separation as a welcome end to conflict, the loss of a secure home or both. The quality of care, continuity of the parent–child relationship and extent of continuing hostility are among the most useful targets for support.
+## family-change | Family relationships and adjustment
+[rivalry order] A new sibling can bring resentment or regression, especially if a firstborn experiences an abrupt loss of attention. Perceived favouritism can sustain rivalry. Sulloway associated firstborns with conformity and lastborns with independence or rebellion. Greater attention and expectations of achievement have also been proposed for firstborns. These historical birth-order hypotheses offer little predictive value for an individual.
+[structure context process] In 2011, about 64% of Canadian children lived with married parents, 16% with common-law parents and 19% with a lone parent. These proportions describe living arrangements. They cannot estimate the divorce rate. Children perceive prior conflict differently according to their [temperament](lifespan/temperament) and developmental stage.
+[process outcomes] Adjustment may unfold over years. Grief, anger, guilt, uncertainty, relief, divided loyalties and fear of abandonment can coexist. A child may hope for reunion and resent a parent's new partner. Most avoid major impairment. Older estimates of significant adjustment problems reach about 20–25%, while broader estimates of lasting distress reach a third. Differences in school performance, conduct, self-concept, mental health and later financial or relationship outcomes vary substantially between families.
+### Responses at different ages
+| Age | Presentation and support |
+[infants] | Infancy and toddlerhood | Distress may appear as irritability, regression or disrupted feeding and sleep. Selective attachment is often apparent at a developmental age of 7–9 months. Repeated long disruptions can compromise attachment. Preserve warm care, predictable routines and reliable contact with safe caregivers. |
+[preschool] | Preschool | Clinging, acting out and fear of abandonment are common at four to five. Explain who will provide care and that the adults made the decision. Reassure children who blame themselves. |
+[school] | School age | A child may feel pressed to take sides. Hear their concerns without drawing them into adult disputes. |
+[teens] | Adolescence | Some feel responsible for failing to prevent separation or become critical of their parents. Rigid schedules can conflict with school, friendships and autonomy. Make space for these commitments alongside supportive family relationships. |
+### Supporting the child and caregivers
+[three plan mediation] The 2013 Canadian Paediatric Society statement emphasizes safety, quality of care and dependable relationships. Assess the duration, frequency and intensity of conflict, including [violence](trauma/ipv-children) and hostility directed at the child. Structured exchanges can limit parental contact where conflict escalates. Evidence that shared care can work well does not establish one best schedule. Consider mediation when safe and seek appropriate clinical or legal support.
+[warmth self peers] Reliable one-to-one time, shared activities, affection and consistent limits provide continuity. Children may need room for silence as well as a chance to speak without judgement. Peer groups can reduce isolation, correct misunderstandings and build problem-solving skills. Follow anxiety, physical complaints and engagement at school.
+[self] Poor sleep, grief and conflict can reduce a parent's emotional availability. Support caregiver wellbeing and clear boundaries. Introducing a new partner gradually can help address fears of being replaced or losing another relationship.
+
+# Adolescent development and puberty | Tanner stages, Identity achievement, Moratorium
+[themes middle identity] Exploration of identity, close peer relationships, emerging sexual interests and increasing independence often proceed at different rates. Strong peer affiliation can coexist with lasting family ties. Physical maturation gives limited information about emotional readiness.
+## adolescence | Belonging, autonomy and decision-making
+[themes early middle late risk] Early adolescence around 12–14 often brings increased concern about privacy and appearance, testing family rules, and greater freedom with friends. Interest in relationships and experimentation with substances can emerge. At 14–16 abstract reasoning develops alongside strong peer influence and a sense of invulnerability. By 17–19, exploration of interests and commitments often brings a more coherent sense of belonging and identity.
+[grey white judgement] Older group studies placed peak total cortical grey matter near 11 years in girls and 13 in boys. White matter generally increases, supporting connectivity and new skills. Planning, social interpretation and inhibition continue developing. Admired peers and family members influence judgement even as [abstract reasoning](lifespan/piaget) advances. Group averages cannot establish individual capacity.
+### Identity exploration
+[identity exploration foreclosure] An identity crisis in the developmental sense is a period of exploring roles and values while bringing past experiences into a coherent sense of self. Persistent lack of direction can be described as diffusion or [role confusion](lifespan/erikson).
+| Identity status | Exploration | Commitment |
+[exploration] | Moratorium | Active exploration | Still open |
+[exploration] | Achievement | Explored alternatives | Commitments made |
+[foreclosure] | Foreclosure | Little exploration | Commitments made |
+[foreclosure] | Diffusion | Little exploration | Little commitment |
+[exploration risk] Moratorium can also describe the interval between concrete childhood thinking and later ethical development. Manageable challenges may build confidence and most adolescents adjust well. Admiring a public figure alone says little about functioning. Repeated danger, coercion, severe isolation, persistent distress or a decline in function merit assessment.
+### Physical maturation
+[growth] Pubertal acceleration of height and weight often begins near ten in girls and eleven to twelve in boys. Many girls experience menarche by thirteen. These are average landmarks within a wide range of development.
+| Tanner stage | Physical findings |
+[one] | 1 | Prepubertal development without pubic hair. |
+[two] | 2 | Breast buds with areolar widening or testicular and scrotal enlargement with skin changes. Pubic hair may be sparse and long. |
+[three] | 3 | Breast and areola enlarge within one contour, or penile length increases with continued testicular growth. Hair darkens and becomes coarser. |
+[four] | 4 | Areola and papilla form a secondary mound or genital enlargement continues. Coarse hair covers the pubic area without extension to the thighs. |
+[five] | 5 | Adult physical development. This stage gives little information about autonomy or readiness for sexual activity. |
+### Health assessment
+[timing safety] Private exploration may precede partnered activity, with variation in timing, sequence and orientation. Historical surveys found intercourse reported by about half of students in grades 9–12, with median age at first intercourse of 16 in boys and 17 in girls. These data cannot establish current Canadian norms. Explore [consent and unwanted contact](trauma/teen-dating), contraception, partners and infections sensitively. Earlier initiation can increase exposure to risk without implying individual harm.
+[pregnancy substances] In adolescent pregnancy, address prenatal access, nutrition, substance exposure and continuing education. Insufficient maternal weight gain, preterm birth and low birth weight are associated concerns.
+[substances] [Substance history](substances/youth-screening) begins in early adolescence. Historical alcohol surveys placed first exposure near eleven in boys and thirteen in girls. Binge and heavy drinking were particularly frequent at 18–25. Trends in nicotine and cannabis use depend on survey period and population.
+
+# Transitions in adult life | Vaillant, Midlife, Empty nest, Generativity, Ageism
+[twenties midlife context] Development continues as people renegotiate relationships, responsibility, health and priorities. Work, leisure, intimacy, caregiving and participation in a wider community can each give structure to adult life.
+## adulthood | From independence to generativity
+[twenties midlife context wellbeing] In young adulthood, independence and a sense of purpose evolve alongside mature friendships and relationships with parents. Intimacy, partnership and parenthood can bring new responsibilities. Middle adulthood is often placed at 40–65, with [Erikson's generativity](lifespan/erikson) commonly described at 40–60. Priorities may become clearer, including concern for the next generation and society. Established friendships can remain close despite less frequent contact.
+[wellbeing time] Midlife satisfaction is associated with physical health, emotional maturity, competence at work and rewarding relationships across generations. As time feels more finite, reassessment of priorities may occur with little outward change. A **midlife crisis** implies more disruptive changes in major commitments such as work or partnership.
+[nest] The departure of the youngest child can bring relief, loss or both. Depressive symptoms around an “empty nest” appear more likely when few other rewarding activities are available. Assess [major depression](depression/episode) on its own criteria.
+### Physical change and intimacy
+[climacterium menopause arousal] The climacterium describes an interval of age-related physiological change. Menopause is a distinct reproductive landmark. Vasomotor symptoms can last several years, with vaginal thinning, reduced lubrication and sometimes anxiety or depressive symptoms. In men, changes in androgen levels and reproductive function tend to be gradual.
+[arousal activity] Erections may become less reliable or firm, recovery time after ejaculation lengthens and ejaculatory force can decline. Semen volume and the number of viable sperm may also fall. Assess marked changes directly. [Sexual activity](sexuality/sexual-assessment) in later life depends on prior activity, health, interest, intimacy, cultural expectations, adjustment to bodily changes and a partner's availability and health.
+### Adaptation in later life
+[tasks prejudice traits] Retirement, bereavement, life review and physical change invite adjustments in identity and intimacy. Relationships with younger generations, grandparenting and the meaning of material possessions can change. Robert Butler used **ageism** for prejudice or discrimination on the basis of older age.
+[traits] Relative differences in extraversion, neuroticism, openness, agreeableness and conscientiousness often persist. Some studies describe modest average decreases in extraversion and increases in agreeableness alongside that individual stability.
+[predictors wellbeing] In Vaillant's Harvard cohort, physical and emotional health in midlife were closely associated. Close sibling ties in college and early pragmatism and dependability predicted better later adjustment. Depression at ages 21–50 predicted more difficulties. Early parental loss was a weak predictor in this particular cohort. Its findings cannot be extended to every group or form of adversity.
+[function mood] Historical estimates place chronic illness in about four in five older adults and lifetime use of long-term care near 35%. Meaningful involvement, mood, function and cognition all inform adaptation. Lower reported rates of some depressive illnesses in older populations can coexist with substantial [suicide mortality](late-life/suicide-risk), particularly in older men. The figures vary by age, period, setting and place.
+
+# Normal ageing and physiological reserve | Senescence, Presbycusis, Presbyopia, Cognitive ageing
+[meaning speed recognition] Senescence involves gradual change across organ systems at different rates. A person can remain a strong verbal learner while needing longer to shift attention or retrieve a name. Loss of everyday independence warrants closer investigation.
+## ageing | Variation across people and organ systems
+[meaning ages cell] One historical convention begins older age at 65, grouping ages 65–74 together and 85 and above as the oldest group. Function usually tells more than an age label. Genetic and environmental influences interact with limits on cell replication, changes in nucleic acids and organelles, receptor sensitivity and transmitter turnover. No single mechanism explains the full process.
+[longevity exercise] Longevity tends to run in families. Meaningful roles, satisfying work, nutrition, activity, preventive care and low alcohol intake also feature in descriptions of healthy ageing. Historical associations between alcohol and HDL provide no reason to start drinking for health. Activity such as a daily 30-minute walk supports cardiovascular and respiratory fitness, bones and weight maintenance. Reducing salt can help lower hypertension risk.
+### Cognition and brain structure
+[speed recognition] Psychomotor speed and learning can slow, particularly during shifts in attention. Encoding may be less efficient and free recall more vulnerable than recognition from choices. Verbal skills and capacity to learn can remain strong. A general claim that IQ remains stable until 80 misses differences between abilities. Investigate substantial [functional or cognitive decline](geriatrics/cognition).
+[anatomy perfusion transmitters] Group studies describe lower brain weight and volume, smaller gyri, wider sulci and larger ventricles. Temporal and precentral cortices can be affected. An older estimate suggested an average decline in brain weight of about 17% by age 80. Other described changes include lower cerebral perfusion and oxygenation and greater blood–brain barrier permeability.
+[transmitters] Early accounts proposed reduced central norepinephrine, increased monoamine oxidase activity and higher serotonin. These broad trends cannot predict an individual's transmitter function or medication response.
+### Sensory changes and mobility
+| System | Findings |
+[vision] | Vision | Reduced accommodation (presbyopia), a thicker and more yellow lens, slower adaptation between light and dark and diminished peripheral vision. |
+[hearing senses] | Hearing and other senses | Presbycusis affects high frequencies first. Historical estimates of hearing loss reach about one quarter by 60 and almost two thirds by 80. Check hearing before interpreting a [spoken cognitive test](geriatrics/cognitive-testing). Taste, smell and touch can also become less acute. |
+[skin muscle] | Skin and body composition | Less sweating, melanin and subcutaneous fat, with greying hair, slower nail growth and wrinkling. Total fat proportion can rise while lean mass and strength decline. |
+[muscle bone] | Skeleton and mobility | Spinal shortening can reduce height by about 5 cm across adulthood. Bone matrix loss predisposes to osteoporosis, joint degeneration to osteoarthritis and weakness to limited mobility. Historical estimates of hip fracture risk by 90 range from 10% to 25%. |
+### Medical assessment and medication tolerance
+[kidney urinary gut] Declining renal perfusion and glomerular filtration can reduce drug clearance. Check renal function when selecting doses. Prostatic enlargement and incontinence become more common. New leakage warrants review for illness, medication effects and changes in function. Lower gut and hepatic blood flow, altered absorption and reduced saliva accompany greater susceptibility to constipation. Consider atrophic gastritis, hiatal hernia, diverticulosis and vitamin deficits.
+[circulation airway] Pressure regulation changes and susceptibility to arrhythmia increases. Valves can stiffen, vessels accumulate collagen and the heart can gain weight and accumulate the lipid-derived pigment lipofuscin. Cardiac output may remain stable without coronary disease. Reduced respiratory reserve includes lower vital capacity, weaker cough and less effective bronchial ciliary clearance.
+[immune] T-cell numbers and responses to antigens may fall despite a stable total white count. Infection and malignancy become greater concerns. Autoantibodies and the nonspecific erythrocyte sedimentation rate can rise.
+[thyroid hormones] Thyroxine and TSH can remain relatively preserved despite lower triiodothyronine. Glucose tolerance can fall. Interpret [thyroid testing](medical/thyroid) in the clinical context. Estrogen falls after menopause while FSH and LH rise. Testosterone production declines in men, and adrenal androgen levels decrease with age.

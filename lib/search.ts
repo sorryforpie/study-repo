@@ -2,11 +2,13 @@ import searchTerms from '../content/shortcuts.json' with { type: 'json' };
 import MiniSearch, { type AsPlainObject, type Options } from 'minisearch';
 import {
   allReferences,
+  type Concept,
   type Library,
   type Section,
   type Topic,
 } from './curriculum.ts';
 import { references, sources, type Source } from './sources.ts';
+import type { WikiEntry } from './wiki.ts';
 
 // Fold common spellings and punctuation before tokenizing. Keep numeric strengths,
 // receptor names and Roman numerals distinct, even when they are only one character.
@@ -35,10 +37,22 @@ export function normalize(s: string) {
     .replaceAll('judgement', 'judgment')
     .replaceAll('organisation', 'organization')
     .replace(/(^|[\s(=<>])\.(?=\d)/g, (_, prefix: string) => prefix + '0.')
-    .replace(/μg\b/g, 'mcg')
+    .replace(/μg\b|(?<![a-z])ug\b/g, 'mcg')
     .replace(/μmol\b/g, 'umol')
+    .replace(/\bmilligrams?\b/g, 'mg')
+    .replace(/\bmicrograms?\b/g, 'mcg')
+    .replace(/\bnanograms?\b/g, 'ng')
+    .replace(/\bmillilit(?:re|er)s?\b/g, 'ml')
     .replace(
-      /\b(\d+),(\d{1,2})(?=\s*(?:mg|mcg|ml|kg|mmol|umol|g|iu|mol)\b)/g,
+      /\b0,(\d{3})(?=\s*(?:mg|mcg|ng|ml|kg|mmol|umol|nmol|meq|g|iu|mol)\b)/g,
+      '0.$1',
+    )
+    .replace(
+      /(\d),(?=\d{3}(?:\b|mg|mcg|ng|ml|kg|mmol|umol|nmol|meq|g|iu|mol))/g,
+      '$1',
+    )
+    .replace(
+      /\b(\d+),(\d{1,2})(?=\s*(?:mg|mcg|ng|ml|kg|mmol|umol|nmol|meq|g|iu|mol)\b)/g,
       '$1.$2',
     )
     .replaceAll('α', ' alpha ')
@@ -68,7 +82,11 @@ export function normalize(s: string) {
     .replace(/\bbipolar (?:type )?([12])\b/g, (_, n) =>
       n === '1' ? 'bipolar i' : 'bipolar ii',
     )
-    .replace(/(\d)(mg|mcg|ml|kg|mmol|umol|g|iu|mol)\b/g, '$1 $2')
+    .replace(/(\d)(mg|mcg|ng|ml|kg|mmol|umol|nmol|meq|g|iu|mol)\b/g, '$1 $2')
+    .replace(
+      /\b(mg|mcg|ng|ml|mmol|umol|nmol|meq|g|iu|mol) per (kg|ml|dl|l)\b/g,
+      '$1 $2',
+    )
     .replace(/\btubero[-\s‐‑–]+infundibular\b/g, 'tuberoinfundibular')
     .replace(/\b(5ht|d|h|m|gaba|nmda)[-\s‐‑–]+(\d+[a-z]?|[ab])\b/g, '$1$2')
     .replace(/\b([a-z])\.(?=[a-z]\.)/g, '$1')
@@ -322,7 +340,8 @@ const ignored = new Set([
   'by',
   'from',
 ]);
-const tokens = (s: string) => s.split(' ').filter((t) => t && !ignored.has(t));
+export const tokens = (s: string) =>
+  s.split(' ').filter((t) => t && !ignored.has(t));
 // Keep an explicit exact term ahead of common word-order variants. A
 // shortcut for "bupropion maximum dose" also matches "max dose of bupropion".
 const variants: Record<string, string> = {
@@ -510,6 +529,7 @@ class Row {
   context: string;
   sections: string[];
   publications: PublicationSet;
+  card?: Concept;
   private title?: string;
   private keywords?: string[];
   private fullText?: string;
@@ -577,7 +597,7 @@ type Doc = {
   publication: string;
 };
 
-function queryText(raw: string) {
+export function queryText(raw: string) {
   if (/^an$/i.test(raw.trim())) return 'anorexia nervosa';
   if (/^or$/i.test(raw.trim())) return 'odds ratio';
   const input = raw.replace(
@@ -607,6 +627,10 @@ function queryText(raw: string) {
     .replace(/\b(?:2nd line|secondline)\b/g, 'second line')
     .replace(/\b(?:3rd line|thirdline)\b/g, 'third line')
     .replace(
+      /\b(?:bipolar (?:disorder (?:type )?|type )|bd |bp )(1|2|i|ii)\b/g,
+      (_, n) => (n === '1' || n === 'i' ? 'bipolar i' : 'bipolar ii'),
+    )
+    .replace(
       /\bbipolar i (?:vs|versus|and) (?:2|ii)\b/g,
       'bipolar i vs bipolar ii',
     )
@@ -621,8 +645,61 @@ function queryText(raw: string) {
     .replace(/^how (?:do you |to |can you )?treat (.+)$/, '$1 treatment')
     .replace(/^how (?:is|are) (.+) treated$/, '$1 treatment');
 }
-function contains(text: string, phrase: string) {
+export function contains(text: string, phrase: string) {
   return (' ' + text + ' ').includes(' ' + phrase + ' ');
+}
+
+// A number elsewhere on the page (an age, reference, lab value or day of
+// treatment) must not combine with an unrelated unit to form a dose. Both
+// ends of a range share its unit. Never infer intermediate doses.
+export function quantityFilter(query: string) {
+  const measure =
+    /(?:^| )(\d+(?:\.\d+)?) (mg|mcg|ng|ml|kg|mmol|umol|nmol|meq|g|iu|mol)(?: (kg|ml|dl|l))?(?= |$)/g;
+  const wanted = [...query.matchAll(measure)];
+  if (!wanted.length) return undefined;
+  const patterns = wanted.map(
+    ([, number, unit, denominator]) =>
+      new RegExp(
+        '(?:^| )' +
+          number.replace('.', '\\.') +
+          '(?: (?:to|or|and) \\d+(?:\\.\\d+)?)? ' +
+          unit +
+          (denominator ? ' ' + denominator : '(?! (?:kg|ml|dl|l)\\b)') +
+          '(?: |$)',
+      ),
+  );
+  const qualifiers = tokens(query.replace(measure, ' '))
+    .filter((w) => !/^\d|^(day|daily|dose|dosage|doses|dosing)$/.test(w))
+    .map((w) => [w, ...expand(w)]);
+  const fits = (part: string) => patterns.every((re) => re.test(part));
+  return (s: string, context = '') => {
+    // Keep adjacent medication ranges and sentences separate. A later
+    // mention of a different agent does not inherit the preceding dose.
+    const parts = s
+      .replace(/(\d)\s*[-‐‑–—−]\s*(?=\d)/g, '$1 to ')
+      .split(/(?:[.;]\s+|\n)/);
+    for (const sentence of parts) {
+      const normalized = normalize(sentence);
+      if (!fits(normalized)) continue;
+      if (!qualifiers.length) return true;
+      const ranges = normalized.split(
+        /(?<=\b(?:mg|mcg|ng|g|ml|iu)(?: day| daily| kg| ml| dl| l)?) (?:and |or )?(?=[a-z]{4,} \d)/,
+      );
+      if (
+        ranges.some(
+          (part) =>
+            fits(part) &&
+            qualifiers.every((terms) =>
+              terms.some(
+                (term) => contains(part, term) || contains(context, term),
+              ),
+            ),
+        )
+      )
+        return true;
+    }
+    return false;
+  };
 }
 
 // Keep narrow clinical populations available, while preferring general
@@ -636,9 +713,7 @@ const clinicalLookup =
 // A section filter stays in reading order. Include nested headings, concept
 // labels and their alternative names, even before the full index is ready.
 const headings = new WeakMap<Section, Map<string, string[]>>();
-export function matchingTopics(data: Library, section: Section, input: string) {
-  const q = queryText(input);
-  if (!q) return section.topics;
+function topicWords(data: Library, section: Section) {
   let topics = headings.get(section);
   if (!topics) {
     topics = new Map();
@@ -660,18 +735,68 @@ export function matchingTopics(data: Library, section: Section, input: string) {
     }
     headings.set(section, topics);
   }
+  return topics;
+}
+function matchesPrefix(words: string[], terms: string[]) {
+  return terms.every((term) =>
+    words.some(
+      (word) => word === term || (!/\d/.test(term) && word.startsWith(term)),
+    ),
+  );
+}
+export function matchingTopics(data: Library, section: Section, input: string) {
+  const q = queryText(input);
+  if (!q) return section.topics;
+  const topics = topicWords(data, section);
   const terms = tokens(q);
   return section.topics.filter((t) => {
     const words = topics.get(t.id)!;
-    return terms.length
-      ? terms.every((term) =>
-          words.some(
-            (word) =>
-              word === term || (!/\d/.test(term) && word.startsWith(term)),
-          ),
-        )
-      : words.includes(q);
+    return terms.length ? matchesPrefix(words, terms) : words.includes(q);
   });
+}
+
+// Chapter browsing needs only the small directory and the current section.
+// Prefer a named article, then its headings, then narrower clinical terms.
+export function matchingArticles(
+  data: Library,
+  section: Section,
+  entries: WikiEntry[],
+  input: string,
+) {
+  const q = queryText(input);
+  if (!q) return entries;
+  const topics = topicWords(data, section);
+  const terms = tokens(q);
+  if (!terms.length) terms.push(q);
+  const ranked: WikiEntry[][] = [[], [], [], [], []];
+  for (const a of entries) {
+    const names = [a.title, ...a.aliases].map(normalize);
+    if (names.includes(q)) {
+      ranked[0].push(a);
+      continue;
+    }
+    if (names[0].startsWith(q)) {
+      ranked[1].push(a);
+      continue;
+    }
+    const words = names.join(' ').split(' ');
+    if (matchesPrefix(words, terms)) {
+      ranked[2].push(a);
+      continue;
+    }
+    for (const t of a.topics) words.push(...normalize(t.title).split(' '));
+    if (matchesPrefix(words, terms)) {
+      ranked[3].push(a);
+      continue;
+    }
+    if (
+      a.topics.some((t) =>
+        matchesPrefix(words.concat(topics.get(t.id)!), terms),
+      )
+    )
+      ranked[4].push(a);
+  }
+  return ranked.flat();
 }
 
 // Match the original spans so an accented name, a unit or a scale with
@@ -697,7 +822,7 @@ export function excerpts(query: string) {
     const found: { begin: number; end: number; score: number }[] = [];
     if (phrases.length) {
       for (const word of text.matchAll(
-        /[\p{L}\p{N}]+(?:[.*\-‐‑–’'][\p{L}\p{N}]+)*/gu,
+        /[\p{L}\p{N}]+(?:(?:[.*\-‐‑–’']|(?<=\d),(?=\d))[\p{L}\p{N}]+)*/gu,
       )) {
         const begin = word.index,
           end = word.index + word[0].length;
@@ -878,6 +1003,7 @@ export class SearchIndex {
     ];
     const row = new Row(id, heading, body, context, sections, references);
     this.rows.set(id, row);
+    if ('label' in item) row.card = item;
     if (!indexText) return;
     this.engine.add({
       id,
@@ -945,6 +1071,7 @@ export class SearchIndex {
     collection?: ReadonlySet<string>,
   ) {
     let q = queryText(input);
+    const quantity = quantityFilter(q);
     let highlight = input;
     const phrases = Array.from(input.matchAll(/["“]([^"”]+)["”]/g), (m) =>
       normalize(m[1]),
@@ -952,6 +1079,16 @@ export class SearchIndex {
     const filter = (id: string) => {
       if (collection && !collection.has(id)) return false;
       const row = this.rows.get(id)!;
+      if (quantity) {
+        const card = row.card;
+        if (!card) return false;
+        const text = card.question + ' ' + card.answer + ' ' + card.detail;
+        if (
+          !quantity(text, row.name) &&
+          !card.comparison?.some(([, fact]) => quantity(fact, row.name))
+        )
+          return false;
+      }
       return (
         (!section || row.sections.includes(section)) &&
         (!source || row.refs.includes(source)) &&
@@ -962,9 +1099,11 @@ export class SearchIndex {
       return {
         ids: input.trim() ? [] : [...this.rows.keys()].filter(filter),
         highlight,
+        preferred: 0,
       };
     let words = [...new Set(tokens(q))];
-    if (q.length < 2 || !words.length) return { ids: [], highlight };
+    if (q.length < 2 || !words.length)
+      return { ids: [], highlight, preferred: 0 };
     // Most differentials are written as two names or a clinical question.
     // Requiring the literal "vs" in an answer hides those comparisons.
     const criteria =
@@ -1091,11 +1230,15 @@ export class SearchIndex {
           ranked.push({ id, score: 0, exact: 4.5 });
       }
     }
+    ranked.sort((a, b) => b.exact - a.exact || b.score - a.score);
+    // Keep the explicit clinical shortcuts ahead of incidental keyword
+    // matches when the Wiki groups these results into articles.
+    let preferred = 0;
+    while (ranked[preferred]?.exact >= 4.5) preferred++;
     return {
-      ids: ranked
-        .sort((a, b) => b.exact - a.exact || b.score - a.score)
-        .map((x) => x.id),
+      ids: ranked.map((x) => x.id),
       highlight,
+      preferred,
     };
   }
 }

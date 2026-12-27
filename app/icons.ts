@@ -1,6 +1,10 @@
 export { default as ArrowLeft } from 'lucide-react/icons/arrow-left';
 export { default as ArrowRight } from 'lucide-react/icons/arrow-right';
 export { default as BookOpen } from 'lucide-react/icons/book-open';
+export { default as BookText } from 'lucide-react/icons/book-open-text';
+export { default as Flip } from 'lucide-react/icons/flip-horizontal-2';
+export { default as ArrowUp } from 'lucide-react/icons/arrow-up';
+export { default as Library } from 'lucide-react/icons/library';
 export { default as Bookmark } from 'lucide-react/icons/bookmark';
 export { default as BookmarkCheck } from 'lucide-react/icons/bookmark-check';
 export { default as CalendarDays } from 'lucide-react/icons/calendar-days';

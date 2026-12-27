@@ -217,3 +217,32 @@ void test('a device beyond the update window recovers a complete snapshot includ
   assert.deepEqual(laptop.cards[id], tablet.cards[id]);
   assert.deepEqual(laptop.days, tablet.days);
 });
+
+void test('Wiki bookmarks sync by account, with no permission to hide or rate an article', async () => {
+  const learner = synthetic + '-wiki';
+  const op = 'wiki/depression/episode';
+  const profile = await load(learner);
+  for (const action of [
+    { type: 'rate', id: op, reps: 0, grade: 3 },
+    { type: 'hide', id: op, hidden: true },
+    { type: 'save', id: 'wiki/depression/episode/threshold', saved: true },
+    { type: 'save', id: 'wiki/not-a/real-article', saved: true },
+  ] as Mutation[])
+    assert.equal((await post(learner, profile, action)).status, 400);
+  assert.equal(
+    (await post(learner, profile, { type: 'save', id: op, saved: true }))
+      .status,
+    200,
+  );
+  const otherDevice = await load(learner, 'America/Toronto');
+  assert.deepEqual(otherDevice.saved, [op]);
+  assert.deepEqual(otherDevice.cards, {});
+  assert.deepEqual(otherDevice.hidden, []);
+  assert.deepEqual((await load(synthetic + '-unrelated')).saved, []);
+  assert.equal(
+    (await post(learner, otherDevice, { type: 'save', id: op, saved: false }))
+      .status,
+    200,
+  );
+  assert.deepEqual((await load(learner)).saved, []);
+});

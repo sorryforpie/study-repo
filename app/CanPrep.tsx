@@ -8,7 +8,8 @@ import {
   Search,
   Sun,
   Moon,
-  BookOpen,
+  Layers,
+  BookText,
   Settings2,
   RefreshCw,
 } from './icons';
@@ -18,8 +19,11 @@ import { pendingSearch, readingHistory, type Visit } from './navigation';
 import { useProfile } from './useProfile';
 import { readCatalogue } from '@/lib/search-runner';
 import { prepareSearch } from './search-client';
-import { AppContext, useApp, focusConcept } from './ui';
+import { AppContext, useApp, focusConcept, title } from './ui';
 import { Home } from './Home';
+import { addArticleDecks } from '@/lib/wiki';
+import { wiki } from '@/lib/wiki-catalogue';
+import { Wiki } from './Wiki';
 import { Reader, Study, Progress, Saved, Sources, Dialogs } from './Views';
 
 function Header({ route, dark }: { route: string; dark: boolean }) {
@@ -28,8 +32,8 @@ function Header({ route, dark }: { route: string; dark: boolean }) {
     ? '⌘ K'
     : 'Ctrl K';
   const nav = [
-    ['', 'Study', BookOpen],
-    ['saved', 'Saved', Bookmark],
+    ['', 'Study', Layers],
+    ['wiki', 'Wiki', BookText],
     ['progress', 'Progress', ChartNoAxesColumn],
     ['sources', 'Sources', LibraryBig],
   ] as const;
@@ -80,6 +84,15 @@ function Header({ route, dark }: { route: string; dark: boolean }) {
             <span>Search </span>
             <kbd>{shortcut}</kbd>
           </button>
+          <a
+            href="#/saved"
+            className="icon saved-tool"
+            title="Saved"
+            aria-label="Saved"
+            aria-current={route === 'saved' ? 'page' : undefined}
+          >
+            <Bookmark size={20} />
+          </a>
           <button
             className="icon theme"
             type="button"
@@ -200,6 +213,7 @@ export function CanPrep() {
       .then((bytes) => {
         if (abort.signal.aborted) return;
         const library = readCatalogue(bytes);
+        addArticleDecks(library, wiki.entries);
         prepareSearch(library, version, bytes);
         setData(library);
       })
@@ -216,7 +230,27 @@ export function CanPrep() {
   }, [clock]);
   const loaded = !!profile;
   useEffect(() => {
-    if (!data || !loaded) return;
+    if (!data) return;
+    const [section, topic] = id.split('/');
+    const entry = data.items.get(topic ? section + '/' + topic : section);
+    const subject = data.parts.get(id)?.title ?? (entry && title(entry));
+    const labels: Record<string, string | undefined> = {
+      wiki:
+        wiki.byTopic.get(section + '/' + topic)?.title ??
+        subject ??
+        'Psychiatry Wiki',
+      read: subject,
+      study: subject ? subject + ' · Review' : 'Today’s review',
+      saved: 'Saved',
+      progress: 'Progress',
+      sources: 'Sources',
+    };
+    document.title = labels[route]
+      ? labels[route] + ' · CanPrep Psychiatry'
+      : 'CanPrep · Psychiatry';
+  }, [data, route, id]);
+  useEffect(() => {
+    if (!data || !loaded || route === 'wiki') return;
     // Apply after the router's fragment scroll, before the next paint.
     const position = route === 'study' ? undefined : visit.scroll;
     const frame = requestAnimationFrame(() => {
@@ -231,7 +265,12 @@ export function CanPrep() {
   }, [visit, id, route, data, loaded]);
   useEffect(() => {
     const hotkey = (e: KeyboardEvent) => {
-      if (!modal && (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      if (
+        !modal &&
+        !document.querySelector('dialog[open]') &&
+        (e.metaKey || e.ctrlKey) &&
+        e.key.toLowerCase() === 'k'
+      ) {
         e.preventDefault();
         setModal('search');
       }
@@ -271,6 +310,8 @@ export function CanPrep() {
   const current =
     route === 'read' ? (
       <Reader id={id} />
+    ) : route === 'wiki' ? (
+      <Wiki id={id} />
     ) : active ? (
       <Study id={id} />
     ) : route === 'progress' ? (

@@ -1,0 +1,275 @@
+# Synaptic signalling and receptor adaptation | Agonism, Second messengers, Autoreceptors
+[full partial location] The effect of a drug at a synapse depends on what it does to the occupied receptor, where that receptor sits on the neuron and how much signalling was already present. A partial agonist, for example, can increase activity when little transmitter is present yet reduce the response to a full agonist.
+## signalling | Ligand efficacy and basal activity
+[classes] Glutamate, aspartate, glycine and γ-aminobutyric acid (GABA) are amino acid transmitters. The [monoamines](neuroscience/dopamine) dopamine, noradrenaline and serotonin are synthesized from amino acid precursors. Peptide messengers include endorphins, enkephalins, oxytocin and vasopressin.
+[full partial antagonist inverse] A **ligand** is a molecule that binds to a receptor. Its intrinsic efficacy describes the response it can produce once bound. Some receptors signal even without a ligand. This **constitutive activity** makes it possible to distinguish a neutral antagonist from an inverse agonist.
+| Ligand | Effect at the receptor |
+[full] | Full agonist | Can elicit the maximum response available in the system. |
+[partial] | Partial agonist | Activates the receptor with lower intrinsic efficacy. Competition for the binding site can attenuate a full agonist's response. |
+[antagonist] | Neutral antagonist | Occupies the site without activating it. Blocks the effect of an agonist while leaving baseline activity unchanged. |
+[inverse] | Inverse agonist | Suppresses constitutive receptor activity below its resting level. |
+### From binding to a cellular response
+[ionotropic gpcr] In an **ionotropic receptor**, the ligand directly gates an ion channel. Examples include nicotinic acetylcholine, GABA-A and NMDA receptors and the 5-HT₃ receptor, an exception among [serotonin receptors](neuroscience/serotonin-receptors). Dopamine, adrenergic, muscarinic, GABA-B and most serotonergic receptors are **metabotropic**. They signal through G proteins.
+[ions timing] Sodium influx depolarizes the membrane, outward potassium current promotes repolarization and greater chloride conductance usually inhibits a mature neuron. A single release of [glutamate](neuroscience/glutamate) can elicit a fast sodium current through AMPA receptors followed by a slower NMDA response. Depolarization relieves the magnesium block of NMDA channels. Calcium entry couples excitation to intracellular signalling and synaptic plasticity.
+[second] G-protein-coupled receptors (GPCRs) can alter concentrations of second messengers such as cyclic AMP (cAMP) or inositol trisphosphate (IP₃). Effects often develop more slowly than direct channel responses and can extend to gene expression.
+[trophic nuclear] Receptor tyrosine kinases respond to signals such as brain-derived neurotrophic factor (BDNF) that influence neuronal survival, apoptosis, migration and plasticity. A lipid-soluble hormone can cross the membrane and bind an intracellular receptor. The resulting complex regulates transcription at DNA response elements.
+### Feedback and sustained exposure
+[auto location hetero] An **autoreceptor** detects its own neuron’s transmitter. Many provide negative feedback. Receptors on the cell body (soma) and dendrites, such as 5-HT₁A autoreceptors on raphe neurons, can slow firing. Terminal autoreceptors such as α₂ on noradrenergic axons can limit further release. A **heteroreceptor** responds to a different transmitter and can alter synthesis or release of the local transmitter.
+[desensitize down] With sustained agonist stimulation, phosphorylation and arrestin binding can uncouple a GPCR from its signalling machinery. During **desensitization**, the same stimulus produces less response. Subsequent internalization and degradation can reduce receptor numbers at the cell surface, a process called **downregulation**. Weaker inhibition by 5-HT₁A autoreceptors is one proposed explanation for delayed benefit from [SSRIs](pharmacology/ssri).
+[down dopamine-pathways/motor] Prolonged antagonism can produce the reverse adaptation, **upregulation**. Increased D₂ receptor availability and sensitivity during chronic dopamine blockade offer one explanation for [tardive dyskinesia](antipsychotics/tardive).
+
+# Serotonergic pathways and receptor families | Serotonin, 5-HT, Raphe nuclei, 5-HT1A, 5-HT2A, 5-HT2C, 5-HT3
+[projection motor one-a] The raphe nuclei send serotonin to regions involved in mood, movement and feeding. Feedback at cell bodies and at nerve endings can alter the effect of a drug that raises serotonin at the synapse.
+## serotonin | Synthesis, reuptake and feedback
+[projection motor] Serotonergic neurons in the brainstem raphe nuclei project widely. Frontal projections influence mood, limbic projections contribute to fear and panic, basal ganglia circuits regulate repetitive movements and hypothalamic connections contribute to eating and weight regulation.
+[precursor storage catabolism] Tryptophan hydroxylase catalyses the rate-limiting conversion of tryptophan to 5-hydroxytryptophan (5-HTP). The next product is **5-hydroxytryptamine (5-HT)**, or serotonin. Vesicular monoamine transporter 2 (VMAT2) moves cytoplasmic monoamines into vesicles. After release, the serotonin transporter (SERT) returns extracellular serotonin to the presynaptic terminal. Enzymatic breakdown depends chiefly on monoamine oxidase A (MAO-A), with a smaller possible role for MAO-B at high serotonin concentrations.
+### Different sites of 5-HT₁ feedback
+| Receptor and site | Consequence of stimulation |
+[one-a] | 5-HT₁A on raphe cell bodies and dendrites | Slower firing reduces delivery to projection areas. Sustained antidepressant exposure can weaken this feedback through desensitization. |
+[one-b] | 5-HT₁B and 5-HT₁D at serotonergic terminals | Less serotonin is released from the terminal. |
+[striatal] | Raphe 5-HT₁A autoreceptors and striatal dopamine | Slower raphe firing reduces serotonergic input to circuits that normally inhibit nigrostriatal dopamine release. Striatal dopamine can therefore increase. |
+[pyramidal] | Postsynaptic 5-HT₁A on cortical pyramidal cells | Lower glutamate output reduces activation of GABA neurons that inhibit dopamine release. This can increase striatal dopamine. Changes in prefrontal dopamine and norepinephrine may contribute to antidepressant effects. |
+[drugs] [Aripiprazole and brexpiprazole](antipsychotics/partial-agonists), buspirone and vilazodone illustrate 5-HT₁A partial agonism. Other atypical antipsychotics also act at this receptor. The antidepressant [vortioxetine](depression/antidepressants) combines 5-HT₁A agonism with serotonin reuptake inhibition and actions at several other serotonin receptors.
+[drugs] The 2026 pms-Buspirone monograph uses benzodiazepine language in its safety box, yet its pharmacology section specifies that [buspirone](anxiety/gad-drugs) lacks binding at the benzodiazepine–GABA receptor complex. The monograph advises gradual tapering under close monitoring. Reserve co-prescribing with opioids for situations without an alternative, minimize dose and duration, and monitor for sedation and respiratory depression.
+## serotonin-receptors | Cortical inhibition, appetite and other serotonin effects
+[two-a block] In one model, stimulation of cortical **5-HT₂A** receptors increases pyramidal glutamate output onto inhibitory GABA neurons. This suppresses downstream dopamine activity. Blockade can consequently increase dopamine transmission in the nigrostriatal and tuberoinfundibular pathways and partly offset D₂ antagonism. The effect varies across pathways. High D₂ occupancy can still produce [extrapyramidal symptoms](antipsychotics/acute-eps) or hyperprolactinaemia.
+[sexual] Increased 5-HT₂A stimulation has been linked to [sexual adverse effects](sexuality/sexual-effects) with SSRIs. Antagonism at this receptor may help explain why some of these effects are less frequent with mirtazapine or trazodone, though both can still cause adverse effects.
+[two-c appetite] **5-HT₂C** stimulation tends to reduce appetite and can inhibit mesolimbic dopamine release. Blockade can enhance prefrontal dopamine and norepinephrine transmission, one proposed antidepressant mechanism. Appetite and weight can also rise. Mirtazapine, olanzapine and quetiapine block 5-HT₂C, with histaminergic and other mechanisms contributing to their metabolic profiles.
+| Receptor | Functional associations | Pharmacology |
+[three interneuron] | 5-HT₃ | Ligand-gated channel involved in intestinal motility, central nausea and vomiting, and cortical interneuron activity | Ondansetron is an antiemetic antagonist. Mirtazapine and vortioxetine also block 5-HT₃. Reduced GABA interneuron activity may facilitate cortical release of acetylcholine, serotonin, norepinephrine, dopamine and histamine. |
+[six] | 5-HT₆ | Cholinergic transmission, learning and memory | Clozapine, olanzapine and asenapine antagonize this receptor. This proposed mechanism alone cannot establish clinical cognitive benefit. |
+[seven] | 5-HT₇ | Circadian rhythms, sleep and mood | Blockade by vortioxetine and several antipsychotics may facilitate serotonin release. Long-term SSRI exposure may downregulate 5-HT₇ receptors. |
+
+# Dopamine systems and the effects of D₂ blockade | Dopaminergic pathways, D2, DAT, Neurolepsis
+[d1 reuptake dopamine-pathways/motor dopamine-pathways/neurolepsis] Regional differences in dopamine receptors and transporters help explain how a treatment that attenuates psychotic symptoms can also affect movement, reward and endocrine function. The timing of a change in motivation relative to a medication change can be particularly informative.
+## dopamine | Synthesis and regional clearance
+[precursor reuptake degradation] Tyrosine gives rise to L-DOPA and then dopamine. Vesicular monoamine transporter 2 (VMAT2) packages dopamine into vesicles. The dopamine transporter (DAT) recaptures released dopamine but is relatively sparse in the prefrontal cortex (PFC). The norepinephrine transporter (NET) also takes up dopamine here, allowing [norepinephrine reuptake inhibition](neuroscience/norepinephrine) to affect both transmitters. Monoamine oxidases A and B act intracellularly. Catechol-O-methyltransferase (COMT) also contributes to metabolism outside neurons.
+### Receptor families
+| G-protein-coupled family | Cyclic AMP response | Distribution and function |
+[families d1 limbic] | D₁-like, including D₅ | Stimulate adenylyl cyclase and raise cAMP | D₁ is prominent in frontal cortex. D₅ is found in amygdala and hippocampus and implicated in memory consolidation. |
+[families d1 d2 limbic] | D₂-like, including D₃ and D₄ | Inhibit adenylyl cyclase and lower cAMP | D₂ is abundant in striatum and nucleus accumbens but sparser in prefrontal cortex. D₃ occurs in amygdala and hippocampus, D₄ in amygdala and frontal cortex. |
+[d2] D₂ autoreceptors on cell bodies and dendrites reduce firing, while those at terminals inhibit further release. Postsynaptic D₂ receptors mediate responses in the dorsal striatum and nucleus accumbens.
+## dopamine-pathways | Four major projections
+| Pathway | Connections | Clinical significance |
+[nigral motor] | Nigrostriatal | Substantia nigra pars compacta to dorsal striatum, including caudate and putamen | Modulates [movement](neuroscience/basal). Deficient activity contributes to hypokinesia and parkinsonism. Excess activity or supersensitivity can contribute to dyskinesia or chorea. D₂ blockade can provoke acute dystonia and akathisia. |
+[pituitary hypothalamus/reproductive] | Tuberoinfundibular | Dopamine from the arcuate nucleus of the hypothalamus acts on anterior pituitary lactotrophs | Tonic dopamine signalling restrains prolactin secretion. D₂ antagonism removes that restraint. Serotonergic stimulation can also [raise prolactin](antipsychotics/prolactin). |
+[mesolimbic] | Mesolimbic | Ventral tegmental area (VTA) to nucleus accumbens in the ventral striatum | Supports salience, reinforcement, reward and motivation. The dopamine model links excess activity to positive psychotic symptoms. |
+[mesocortical] | Mesocortical | Ventral tegmental area to prefrontal cortex | Dorsolateral projections contribute to executive cognition, ventromedial projections to emotional regulation. |
+[mesolimbic neurolepsis] Dampening mesolimbic dopamine signalling can relieve positive psychotic symptoms while diminishing interest, motivation and pleasure through reduced [reward signalling](neuroscience/limbic). This effect, sometimes termed **neurolepsis**, can resemble primary [negative symptoms](psychosis/negative). Review the timing of medication changes before attributing avolition or anhedonia to the illness.
+[thalamic] Several sources of dopamine reach the thalamus. Proposed effects on information gating, sleep and arousal are less well established. Dopamine transmission also occurs in the olfactory bulbs and retina.
+
+# Noradrenergic signalling | Norepinephrine, Noradrenaline, Locus coeruleus, Adrenergic receptors
+[origin targets attention] The **locus coeruleus** in the pons supplies much of the brain’s norepinephrine (noradrenaline). Its firing accompanies alertness and declines during sleep. Its projections influence attention, emotion and motor control.
+## norepinephrine | Catecholamine synthesis and transport
+[synthesis] Tyrosine hydroxylase catalyses the rate-limiting conversion of tyrosine to L-DOPA. Synthesis then proceeds through [dopamine](neuroscience/dopamine) to norepinephrine, the endpoint in noradrenergic neurons. Cells in the adrenal medulla can take the pathway one step further to epinephrine.
+[transport vmat] Vesicular monoamine transporters package transmitter inside the cell. VMAT2 is characteristic of central monoamine neurons and VMAT1 of adrenal chromaffin cells. At the plasma membrane, NET recaptures norepinephrine, DAT recaptures dopamine and SERT recaptures serotonin. Mitochondrial monoamine oxidase (MAO) acts within neurons. Catechol-O-methyltransferase (COMT) also contributes to catecholamine metabolism.
+[origin targets] Frontal projections influence attention and mood. Limbic projections contribute to emotional experience and energy, while cerebellar projections modulate movement and tremor. The locus coeruleus also sends fibres to the spinal cord.
+### Adrenergic receptor effects
+[alpha feedback] Norepinephrine can either promote or inhibit serotonin transmission. A projection from the locus coeruleus to the [raphe nuclei](neuroscience/serotonin) can stimulate serotonergic firing through α₁ receptors. At a serotonergic nerve ending, α₂ heteroreceptors can inhibit serotonin release.
+| Receptor | Key effects |
+[alpha a1] | α₁ | Peripheral vasoconstriction supports blood pressure on standing. Blockade can impair this response and cause [orthostatic hypotension](pharmacology/adverse). |
+[alpha feedback attention] | α₂ | Stimulation of autoreceptors on noradrenergic cell bodies, dendrites and terminals reduces cAMP signalling and limits further norepinephrine release. Clonidine is an agonist. Postsynaptic α₂ signalling supports prefrontal attention and cognitive control. Brainstem α₂ signalling contributes to blood pressure regulation. |
+[beta] | β₁ | Increases heart rate and cardiac output. Cortical β₁ downregulation has been described during antidepressant exposure. |
+[beta] | β₂ and β₃ | β₂ relaxes bronchial smooth muscle. β₃ promotes lipolysis and thermogenesis. All three β subtypes activate adenylyl cyclase and raise cAMP. |
+
+# Acetylcholine and cholinergic circuits | ACh, Muscarinic receptors, Nicotinic receptors, Meynert
+[meynert septum periphery] Acetylcholine (ACh) supports memory and attention through basal forebrain projections. It also mediates signalling at neuromuscular junctions and in the autonomic nervous system. Peripheral cholinergic effects help explain why a medicine intended to alter cognition can also affect digestion and secretions.
+## acetylcholine | Synthesis, release and recycling
+[synthesis transport] Neurons combine choline obtained from diet or recycling with acetyl coenzyme A derived from glucose metabolism in mitochondria. The vesicular acetylcholine transporter (VAChT) loads acetylcholine into vesicles. After release, enzymes rapidly hydrolyse it. The nerve terminal takes up the liberated **choline** for reuse.
+[enzymes periphery] Acetylcholinesterase (AChE) is widespread and accounts for most synaptic hydrolysis. Butyrylcholinesterase (BuChE) occurs in glia and can accumulate in amyloid plaques. Peripheral cholinesterase inhibition contributes to adverse effects of [cognitive enhancers](geriatrics/cholinesterase). Cholinergic output regulates digestion, sweating and other secretions. Muscarinic blockade can cause dry mouth and constipation.
+### Sites of cholinergic transmission
+[meynert septum] The **nucleus basalis of Meynert** projects to neocortex. Degeneration here is associated with memory impairment in Alzheimer disease. Medial septal neurons project to the hippocampus, supporting [memory](neuroscience/memory). Other circuits influence cortical attention, striatal activity and REM sleep.
+[classes] Nicotinic receptors are rapidly acting excitatory channels. Muscarinic receptors signal through G proteins, with facilitatory or inhibitory effects according to subtype and location.
+| Receptor | Associations |
+[alpha7] | Nicotinic α₇ | Auditory processing and prefrontal cognition. Presynaptic receptors can facilitate further acetylcholine release and modulate glutamate and dopamine transmission. Altered nicotinic function has been described in schizophrenia. |
+[alpha4] | Nicotinic α₄β₂ | Nicotine acts at this receptor to influence dopamine release in the nucleus accumbens, contributing to [tobacco reinforcement](substances/nicotine). |
+[m1] | Muscarinic M₁ | A postsynaptic receptor abundant in hippocampus and cortex. It can enhance glutamate transmission and supports learning and memory. |
+[m2] | Muscarinic M₂ | Presynaptic autoreceptor activation limits further acetylcholine release. |
+[m4] | Muscarinic M₄ | Striatal activity, cognition and behaviour. Its roles in schizophrenia and Alzheimer disease are under study. |
+
+# Chemical control of wakefulness and circadian timing | Histamine, Orexin, Hypocretin, Melatonin, SCN
+[origin orexin photic] Hypothalamic circuits sustain wakefulness through histamine and orexin, while a separate timing system links retinal light exposure to nocturnal melatonin secretion. These systems help distinguish an unstable waking state from a shifted sleep schedule.
+## wakefulness | Histamine and arousal
+[synthesis clearance origin] Decarboxylation of the amino acid **histidine** produces histamine. Neurons in the hypothalamic **tuberomammillary nucleus (TMN)** send projections throughout the brain and spinal cord. Histamine diffuses away and undergoes enzymatic clearance without a dedicated reuptake transporter. Histamine N-methyltransferase produces N-methylhistamine for subsequent metabolism by MAO-B.
+[h1 other] H₁ signalling promotes alertness, so antagonists that enter the brain often cause drowsiness. H₂ stimulates gastric acid secretion, while presynaptic H₃ autoreceptors reduce further histamine release. Peripherally, histamine released by mast cells and basophils contributes to itching and vasodilation during inflammation.
+[nmda] Histamine can also act as a positive allosteric modulator of [NMDA receptors](neuroscience/glutamate). Binding at a separate site enhances the response to glutamate without replacing glutamate or its co-agonist.
+### Orexin projections
+[orexin targets subtypes] Neurons in lateral, perifornical and posterior hypothalamic regions produce the neuropeptides orexin A and B, also called hypocretins. Orexin A acts at OX1 and OX2, whereas orexin B favours OX2. Input to the noradrenergic [locus coeruleus](neuroscience/norepinephrine) and histaminergic tuberomammillary nucleus helps stabilize wakefulness. Deficient orexin signalling is characteristic of [type 1 narcolepsy](sleep/narcolepsy). Orexin also influences feeding, craving and reward.
+### Pineal output and light
+[melatonin photic] The pineal gland is the major circadian source of melatonin. Its synthesis proceeds from tryptophan through 5-hydroxytryptophan, serotonin and N-acetylserotonin. Retinal signals travel along the retinohypothalamic tract to the [suprachiasmatic nucleus](sleep/regulation) (SCN) of the hypothalamus. Light at night suppresses melatonin output. Darkness permits a rise. Sympathetic noradrenergic input to the pineal gland and melatonin feedback to the SCN participate in this cycle.
+[receptors] **MT₁ and MT₂** denote melatonin receptors, as in descriptions of agomelatine. The older shorthand M₁ and M₂ risks confusion with the muscarinic receptors for [acetylcholine](neuroscience/acetylcholine).
+
+# Glutamate, plasticity and cortical circuits | Glutamatergic transmission, NMDA, AMPA, Long-term potentiation, CSTC
+[primary fast nmda] **Glutamate** is the main excitatory transmitter in the central nervous system. Rapid depolarization and longer-lasting changes in synaptic strength can begin with the same release of glutamate because its receptors differ in their requirements for activation.
+## glutamate | The glutamate–glutamine cycle
+[primary recycling] A neuron converts glutamine to glutamate and fills vesicles through vesicular glutamate transporters (VGLUTs). After release, excitatory amino acid transporters (EAATs) on glia clear most extracellular glutamate. Glial glutamine synthetase converts it back to glutamine, which returns to the neuron. Neuronal uptake also contributes to clearance.
+### Receptors and coincidence of inputs
+| Receptor | Signal |
+[fast] | AMPA and kainate | Rapid sodium influx depolarizes the postsynaptic membrane. |
+[nmda coagonist] | NMDA (N-methyl-D-aspartate) | Glutamate and a co-agonist, glycine or D-serine, must bind at separate sites. Once depolarization relieves the magnesium block, the channel conducts calcium and other ions. |
+[metabotropic] | Group I metabotropic | Often enhances the response of the postsynaptic cell. |
+[metabotropic] | Groups II and III metabotropic | Receptors at presynaptic sites can restrain further glutamate release. |
+[serine coagonist] Either glycine or D-serine can occupy the glycine site on an NMDA receptor. Both can arise from L-serine. Serine racemase interconverts L- and D-serine, while serine hydroxymethyltransferase (SHMT) can form glycine. Uptake through glycine transporter 1 (GlyT1) on glia and other cells regulates extracellular glycine.
+[nmda ltp] **Long-term potentiation (LTP)** is a lasting increase in synaptic strength. At an NMDA-dependent synapse, presynaptic glutamate release coinciding with postsynaptic depolarization allows calcium entry. The resulting signal can increase the number of functioning AMPA receptors. The same amount of glutamate may then evoke a larger response.
+[ltp pruning] Repeated correlated activity can stabilize connections, while weaker or unused synapses may be pruned. Remodelling is prominent in adolescence and continues in adult life, with regional variation.
+## glutamate-circuits | How excitatory projections can inhibit output
+[local] A cortical pyramidal neuron can excite another pyramidal neuron directly. If the same input recruits a [GABA interneuron](neuroscience/gaba) that inhibits the target, the net effect can be inhibition.
+[brainstem] Cortical projections to the brainstem can likewise influence monoamine release through direct excitation or an inhibitory relay. The target determines the transmitter affected. The [raphe nuclei](neuroscience/serotonin) supply serotonin, the ventral tegmental area and substantia nigra supply dopamine, and the locus coeruleus supplies norepinephrine.
+[striatal hippocampal] Cortex and hippocampus both send glutamatergic fibres to GABA neurons of the ventral striatum, including the nucleus accumbens. These neurons project to pallidal structures. The hippocampal–accumbens pathway features in models of altered striatal output in schizophrenia.
+[thalamo loop] Thalamocortical fibres relay sensory information to cortex. Corticothalamic fibres feed back to influence which signals the thalamus relays. In **cortico-striato-thalamo-cortical loops** (CSTC), cortical excitation works with inhibitory [basal ganglia circuits](neuroscience/basal) and thalamic feedback to regulate thought and action.
+
+# GABAergic inhibition and benzodiazepines | Gamma-aminobutyric acid, GABA-A, GABA-B, Allosteric modulation
+[synthesis distribution classes] γ-Aminobutyric acid (GABA) is the brain’s main inhibitory neurotransmitter. It regulates excitability through widespread local interneurons and longer forebrain and limbic projections. GABA-A receptors produce a rapid response through ion channels. GABA-B receptors act through G proteins.
+## gaba | Transmitter handling and inhibition
+[synthesis storage metabolism distribution] Glutamic acid decarboxylase (GAD) converts [glutamate](neuroscience/glutamate) to GABA. The vesicular inhibitory amino acid transporter (VIAAT, also called VGAT) loads GABA into vesicles. GABA transporters (GATs) on nerve terminals and glia recapture released transmitter. GABA transaminase mediates intracellular metabolism. These inhibitory circuits shape sleep as well as the output of other transmitter systems.
+[classes phasic] GABA-A receptors gate chloride channels. A short pulse of synaptic GABA produces **phasic inhibition**, distinct from more sustained tonic inhibition. The older designation GABA-C refers to ρ-containing ionotropic receptors. GABA-B receptors can act as presynaptic autoreceptors and participate in pain, mood and memory circuits.
+### Architecture of a benzodiazepine-sensitive receptor
+[pentamer site] Five subunits form a GABA-A channel. A common configuration has two α, two β and one γ subunit. Two GABA molecules bind at α–β interfaces. [Benzodiazepines](pharmacology/benzodiazepines) bind a separate α–γ interface whose subunit composition determines sensitivity. As positive allosteric modulators they enhance channel opening in response to GABA and depend on its presence.
+| Subunit or site | Association |
+[subunit phasic] | α₁ | Sedation and hypnosis. Benzodiazepine-sensitive receptors at synapses contribute to phasic inhibition. |
+[subunit site] | α₂ and α₃ | Anxiolysis. Conventional benzodiazepines engage several receptor subtypes, so anxiolytic and sedative effects can coexist. |
+[drugs] | γ₂, α₂ and δ | Changes in these and other subunits have been associated with seizure disorders. |
+[drugs] Several [sedative-hypnotics](substances/sedatives), barbiturates and alcohol also modulate GABA-A. Their binding sites and effects differ. With sustained [benzodiazepine use](substances/benzodiazepines), dependence and withdrawal risk become additional clinical considerations.
+
+# Endogenous opioids and cannabinoids | Endocannabinoids, Anandamide, 2-AG, CB1, CB2, Enkephalins
+[peptides reinforcement shared] Opioid and cannabinoid signalling both influence pain, stress and reward. Along with alcohol and nicotine, these systems can alter mesolimbic dopamine transmission from the ventral tegmental area to the nucleus accumbens through different molecular targets.
+## reward | Receptor systems in pain and reinforcement
+[peptides preferences reinforcement] Endorphins, enkephalins and dynorphins are endogenous opioid peptides. Their receptor preferences overlap. Endorphins are particularly associated with μ effects and dynorphins with κ effects. Enkephalins also modify pain and stress responses. The G-protein-coupled opioid receptors influence nociception and respiration alongside [mesolimbic reward](neuroscience/dopamine-pathways).
+[reinforcement shared] Opioid neurons in the hypothalamic arcuate nucleus project to the ventral tegmental area and nucleus accumbens. During sustained opioid exposure, receptor and circuit adaptations contribute to tolerance and [withdrawal](substances/opioid-acute).
+### Retrograde signalling
+[ligands ondemand retrograde] Health Canada distinguishes the endogenous lipids **anandamide** and **2-arachidonoylglycerol (2-AG)** from plant cannabinoids such as tetrahydrocannabinol (THC) and cannabidiol (CBD). Cells synthesize endocannabinoids on demand from membrane lipids. In **retrograde transmission** they travel from an activated postsynaptic cell to presynaptic CB1 receptors, briefly suppressing release of either GABA or glutamate.
+| Molecule or target | Principal association |
+[clearance] | Anandamide | Degraded chiefly by fatty acid amide hydrolase (FAAH). |
+[clearance] | 2-AG | Broken down mainly by monoacylglycerol lipase (MAGL). |
+[cb2] | CB2 receptors | Prominent on peripheral immune cells and on microglia in the brain. CB1 receptors are abundant on neurons. |
+[cbd] | CBD | Has low affinity for the main CB1 and CB2 binding sites. Proposed mechanisms include modulation of 5-HT₁A signalling, μ and δ opioid receptor activity and endocannabinoid degradation by FAAH. These mechanisms alone cannot establish [antidepressant or antipsychotic efficacy](substances/cannabinoid-psychiatry). |
+[cognition] THC can interfere with encoding new memories by disrupting hippocampal transmission and [long-term potentiation](neuroscience/glutamate). Endocannabinoid signalling also influences appetite, sleep and motivation.
+
+# Brain development, hemispheres and ventricular anatomy | Neural tube, Forebrain, Commissures, CSF, Blood–brain barrier
+[primary secondary] Three expansions at the anterior end of the neural tube give rise to five divisions of the developing brain. Their relationship to the ventricles remains recognizable in adult anatomy.
+## embryology | From brain vesicles to adult structures
+[primary secondary influences] Gene expression, epigenetic regulation, environment and psychosocial experience continue to shape organization during development. The prosencephalon (forebrain) and rhombencephalon (hindbrain) each divide in two. The mesencephalon (midbrain) keeps its name and remains the connection between them.
+| Primary vesicle | Secondary division | Derivatives and cavity |
+[telencephalon secondary] | Forebrain | Telencephalon | Cerebral cortex, striatum and pallidum of the [basal ganglia](neuroscience/basal), olfactory bulbs and much of the limbic system. The hemispheres contain the paired lateral ventricles. |
+[diencephalon secondary] | Forebrain | Diencephalon | Thalamus, [hypothalamus](neuroscience/hypothalamus), epithalamus and pineal gland around the third ventricle. |
+[midbrain] | Midbrain | Mesencephalon | The tectum lies dorsal and the tegmentum ventral to the cerebral aqueduct connecting the third and fourth ventricles. |
+[hindbrain secondary] | Hindbrain | Metencephalon | Pons and cerebellum, bordering the fourth ventricle. |
+[hindbrain secondary] | Hindbrain | Myelencephalon | Medulla, also related to the fourth ventricle. |
+### Cortical landmarks
+[landmarks] A **gyrus** is a raised fold of cortex. A sulcus forms a groove and a fissure a deeper cleft. The longitudinal fissure lies between the hemispheres. On the medial surface the parieto-occipital sulcus separates the parietal and occipital lobes.
+[frontal lobes] The frontal lobe integrates motor planning, [language production](neuroscience/sensation) and [executive control](neuroscience/prefrontal). Dopamine input contributes to attention, motivation, planning and reward. Parietal cortex integrates touch and spatial relationships. Temporal cortex supports analysis of sound, language and memory. Occipital cortex processes vision.
+[hemispheres planum] Language production and comprehension are usually left dominant. Visuospatial processing, face recognition and emotional prosody tend to rely more on right-sided networks. The **planum temporale** near auditory cortex is associated with phonological processing. A larger left planum was reported in about 70% of right-handed adults. Asymmetry has been observed by 39 weeks of gestation. Neither anatomy nor handedness determines an individual’s language dominance with certainty.
+## connections | Midline connections and protective layers
+[callosum anterior posterior] Commissures carry fibres across the midline. The largest, the **corpus callosum**, connects the hemispheres beneath the arch of the cingulate gyrus. The anterior commissure carries temporal and olfactory connections including fibres related to the amygdala. Near the pretectal region and cerebral aqueduct, the posterior commissure participates in the consensual pupillary light reflex.
+[fornix] The **hippocampal commissure** (commissure of the fornix) joins hippocampal regions across the midline. Other fibres of the fornix descend towards the mammillary bodies and carry hippocampal output in the [Papez circuit](neuroscience/memory).
+[habenula] Just anterior to the pineal gland, the habenular commissure joins nuclei involved in stress, reward and learning from aversive outcomes. The habenula influences monoamine pathways. Both NMDA receptor signalling and experimental deep brain stimulation of the lateral habenula have been studied in depression.
+### Meninges and cerebrospinal fluid
+[meninges folds] From skull to cortex the meninges are dura mater, arachnoid mater and pia mater. Vascular pia closely follows the cortical contours. Three dural reflections separate major structures. The falx cerebri divides the cerebral hemispheres, the tentorium cerebelli lies between cerebrum and cerebellum, and the falx cerebelli separates the cerebellar hemispheres.
+[csf ventricles] The choroid plexuses in the ventricles produce most **cerebrospinal fluid (CSF)**. CSF passes from the paired lateral ventricles through the interventricular foramina to the third ventricle, then through the cerebral aqueduct to the fourth. It also circulates in the subarachnoid space around the brain and spinal cord, transporting solutes and helping clear waste.
+[septum ventricles] On coronal imaging, the **septum pellucidum** separates the frontal horns of the lateral ventricles. The corpus callosum lies above this partition and the fornix below it. The caudate heads form the lateral borders of the frontal horns.
+[barrier] Tight junctions between cerebral capillary endothelial cells restrict passage between cells. Astrocytes and other nearby cells support this **blood–brain barrier (BBB)**. Lipid solubility often favours passage through cells. Specialized regions around the hypothalamic–pituitary axis, pineal gland and choroid plexus differ in vascular permeability. The choroid plexus maintains a distinct blood–CSF barrier.
+
+# Brainstem and cerebellum | Reticular activating system, Arbor vitae, Colliculi
+[parts inputs cerebellum] The brainstem carries sensory and motor information and sustains arousal and vital functions. The adjacent cerebellum uses sensory feedback to correct movement and refine learned motor sequences.
+## brainstem | Midbrain, pons and medulla
+[parts] From rostral to caudal the [brainstem](neuroscience/embryology) consists of midbrain, pons and medulla oblongata. The cerebellum shares a hindbrain origin with the pons and medulla but lies outside the brainstem.
+| Level | Selected structures and functions |
+[colliculi red] | Midbrain | The superior colliculus directs the eyes and head towards visual targets. The inferior colliculus processes auditory input and helps orient to sound. The red nucleus contributes to upper-limb positioning and muscle tone below conscious planning. |
+[pons] | Pons | Relays motor and sensory signals, links brainstem to cerebellum and modifies medullary respiratory activity. The [locus coeruleus](neuroscience/norepinephrine) contributes to arousal, stress and panic. |
+[medulla] | Medulla | Regulates respiratory rhythm, heart rate, blood pressure and blood flow. It also relays ascending sensory information. |
+### Ascending arousal
+[arousal inputs] The reticular formation extends from medulla to midbrain. Its **ascending reticular activating system (ARAS)** interacts with the raphe nuclei and locus coeruleus to regulate consciousness and attention. Sensory input reaches the reticular formation, whose ascending projections influence cortical activity widely. Touch, pain, light or sound can therefore increase alertness before the stimulus is identified. Descending motor projections carry signals towards the spinal cord.
+### Cerebellar organization
+[arbor peduncles] The anterior, posterior and flocculonodular lobes contain a folded cortex over the branching white matter of the **arbor vitae**, with deep nuclei embedded within it. Three paired peduncles, superior, middle and inferior, link the cerebellum to the brainstem. On a sagittal section the cerebellum sits behind the fourth ventricle. The pons and upper medulla lie in front of it.
+[cerebellum learning] The cerebellum compares motor commands from the [motor cortex](neuroscience/sensation) with proprioceptive feedback about actual limb position. This comparison permits fine adjustments as movement unfolds. The same system contributes to postural muscle control and the refinement of learned motor sequences.
+
+# Hypothalamic regulation and pituitary hormones | Neuroendocrinology, Infundibulum, ADH, Leptin, Ghrelin
+[anterior posterior] The hypothalamus regulates what the anterior pituitary secretes and produces the hormones released by the posterior pituitary.
+## hypothalamus | Anatomical relationships and endocrine control
+[homeostasis] The hypothalamus integrates light and other sensory cues with signals from the viscera, circulating hormones and responses to stress or infection. Its outputs coordinate temperature, thirst, eating, sleep and reproduction. Autonomic responses include changes in blood pressure, heart rate, gastrointestinal activity and pupil size.
+[stalk clock] At the base of the brain, the optic chiasm lies anterior to the infundibulum, or pituitary stalk, with the mammillary bodies behind it. The stalk connects hypothalamus and pituitary. Just above the chiasm, the suprachiasmatic nuclei receive retinal input and coordinate daily rhythms in temperature, cortisol and melatonin. Separate [orexin neurons](neuroscience/wakefulness) help maintain wakefulness.
+[anterior] Releasing and inhibitory factors from the hypothalamus regulate secretion by the anterior pituitary. Their targets determine the hormonal response.
+| Hypothalamic signal | Anterior pituitary response |
+[stress] | Corticotropin-releasing hormone (CRH) | Stimulates adrenocorticotropic hormone (ACTH). |
+[stress] | Thyrotropin-releasing hormone (TRH) | Stimulates thyroid-stimulating hormone (TSH). |
+[growth] | Growth hormone-releasing hormone (GHRH) | Stimulates growth hormone (GH). |
+[growth] | Somatostatin | Suppresses GH and can also inhibit TSH. |
+[reproductive] | Gonadotropin-releasing hormone (GnRH) | Promotes release of luteinizing hormone (LH) and follicle-stimulating hormone (FSH). |
+[reproductive] | [Dopamine](neuroscience/dopamine-pathways) from the arcuate nucleus | Tonically restrains [prolactin](antipsychotics/prolactin) release. |
+[nuclei posterior] The **posterior pituitary** stores and releases hormones synthesized in the supraoptic and paraventricular nuclei and transported down their axons. Oxytocin promotes uterine contractions and milk ejection. Vasopressin (antidiuretic hormone, ADH) increases renal water reabsorption and concentrates urine. Excess action can contribute to [hyponatraemia](medical/electrolytes).
+### Appetite and reward
+[arcuate leptin ghrelin] The arcuate nucleus integrates feeding signals with reproductive and metabolic control. Adipose tissue releases **leptin**, signalling energy sufficiency and reducing hunger. Leptin resistance can blunt satiety despite high circulating levels. The gastrointestinal tract releases **ghrelin**, which promotes hunger and influences [reward](neuroscience/limbic) through the ventral tegmental area and nucleus accumbens. Ghrelin secretion falls with gastric filling.
+
+# Sensory, motor and language networks | Thalamus, Visual fields, Broca, Wernicke, Arcuate fasciculus
+[relay other central] The thalamus directs most ascending sensory signals to the appropriate cortical area. It also integrates motor input from the basal ganglia and cerebellum and participates in the networks that regulate sleep, wakefulness and consciousness.
+## sensation | Sensory relays and association cortex
+[relay other] Olfaction is the main exception to the usual thalamic relay before primary sensory cortex. In vision and hearing, projections to the [midbrain](neuroscience/brainstem) also help orient the head and eyes to a stimulus. Connections back from cortex help regulate thalamic activity.
+| Modality | Ascending route | Cortical destination |
+[vision field] | Vision | Retina, optic nerve, chiasm and optic tract to the lateral geniculate nucleus (LGN) | Primary visual cortex (V1) in the occipital lobe. The lower visual field maps **above** the calcarine sulcus and the upper field below it. |
+[auditory] | Hearing | Auditory nerve to cochlear nuclei, then via the lateral lemniscus and inferior colliculus to the medial geniculate nucleus (MGN) | Primary auditory cortex in the superior temporal lobe analyses tone, pitch and other sound features. |
+[vision auditory] Other retinal fibres reach the superior colliculus for visual orienting and the [suprachiasmatic nucleus](neuroscience/wakefulness) for circadian entrainment. For the auditory route, “Listen to Interpret Meaning” recalls the lateral lemniscus, inferior colliculus and medial geniculate nucleus.
+### From edges to recognizable objects
+[features] V1 responds to features such as line orientation and V2 contributes to depth and contours. Later associations include direction and speed in V3, form in V4, motion particularly in V5/MT and visually guided movement in V6.
+[streams] The **ventral stream** projects to the temporal lobe and helps identify what an object is. The **dorsal stream** projects to posterior parietal cortex and uses location, motion and distance to guide action.
+[category word] Inferior temporal areas support object recognition. The fusiform face area shows a preference for faces and parahippocampal areas for scenes. A left ventral occipitotemporal region distinguishes written word forms, a specialization distinct from posterior temporal processing of spoken language.
+### Sensorimotor maps
+[central maps] The **precentral gyrus** in the frontal lobe contains primary motor cortex. Across the central sulcus, primary somatosensory cortex occupies the **postcentral gyrus** of the parietal lobe. Both maps predominantly represent the opposite side of the body. The leg and foot lie superiorly and medially on each map, the mouth and face inferiorly and laterally.
+[betz] Betz cells are large pyramidal neurons in primary motor cortex. Their axons descend in the corticospinal tract to influence spinal motor circuits.
+[planning] Premotor cortex lies anterior to primary motor cortex. It works with supplementary motor and posterior parietal areas to prepare actions and guide them in space.
+### Classical language network
+[broca wernicke arcuate] **Broca area** in the dominant inferior frontal gyrus, usually on the left, contributes to speech planning, syntax and processing complex language. The arcuate fasciculus connects posterior temporal language regions to frontal speech areas. In classical [Wernicke aphasia](geriatrics/aphasia-memory), dysfunction in the dominant posterior superior temporal region impairs comprehension, naming and repetition. Speech can remain fluent despite little meaningful content.
+
+# Prefrontal control and decision-making | DLPFC, Orbitofrontal cortex, Ventromedial cortex, Response inhibition
+[executive dorsal vm] The prefrontal cortex (PFC) helps translate goals into behaviour. Its executive functions include holding a goal in mind, comparing possible outcomes, anticipating consequences and suppressing responses that have become inappropriate.
+## prefrontal | Working memory, flexibility and inhibition
+[executive dorsal] The **dorsolateral prefrontal cortex** (DLPFC) maintains and manipulates information in [working memory](neuroscience/memory). It supports sustained attention, abstract thought, organization and switching strategies. These operations also help prepare movement and resist an immediate reward in favour of a planned outcome.
+[dorsal impairment] DLPFC maturation continues into adulthood. Its connections include orbitofrontal cortex, hippocampus, thalamus and [basal ganglia](neuroscience/basal). Stress can impair working memory and substance exposure can weaken control. Altered DLPFC function has also been described in depression and schizophrenia, with limited diagnostic specificity.
+| Network | Contribution to behaviour |
+[vm] | Ventromedial PFC (vmPFC) | Integrates fear, emotional inhibition and risk. Supports self-control and emotional aspects of moral judgement. |
+[vl] | Ventrolateral PFC (vlPFC) | Directs attention beyond the current focus. The right side is particularly associated with consciously stopping a motor response. |
+[ofc] | Orbitofrontal cortex (OFC) | Combines sensory, thalamic and amygdala input to estimate reward and emotional value. It helps adapt social behaviour to changing circumstances and contributes to the emotional context of autobiographical memories. |
+
+# Basal ganglia and movement selection | Direct and indirect pathways, Striatum, GPi, GPe, Subthalamic nucleus
+[roles tonic output] Motor loops through the basal ganglia facilitate selected actions while suppressing competing movements. Their main output nuclei continuously inhibit thalamic targets. Reducing that output can therefore increase thalamic activity, a process called **disinhibition**.
+## basal | Striatal and pallidal anatomy
+[roles striatum lentiform coronal] The **dorsal striatum** consists of the caudate nucleus and putamen. The ventral striatum includes the nucleus accumbens and olfactory tubercle. The term **lentiform nucleus** groups the putamen with the globus pallidus.
+[coronal lentiform] In coronal section the head of the caudate borders the lateral ventricle. Moving laterally, the next structures are the internal capsule, globus pallidus and putamen. The insula lies farther laterally and the amygdala lies inferiorly in the medial temporal lobe.
+[input] The cortex and thalamus excite dorsal striatal neurons through glutamatergic projections. Dopamine arrives from the substantia nigra pars compacta (SNc). The caudate integrates prefrontal, cingulate and amygdala signals to help select goal-directed actions.
+[ventral] The nucleus accumbens lies in the forebrain. Its [mesolimbic dopamine](neuroscience/dopamine-pathways) supply originates in the ventral tegmental area (VTA) of the midbrain. The hippocampus, amygdala and cortex provide excitatory input.
+[neurons] Striatal medium spiny neurons project to other basal ganglia nuclei. Most release GABA and some also express substance P, enkephalin or dynorphin. Local interneurons include cholinergic and GABAergic cells. Some signal through nitric oxide.
+[output] The internal segment of the globus pallidus (GPi) and substantia nigra pars reticulata (SNr) provide the main inhibitory output. The external pallidal segment (GPe), subthalamic nucleus (STN) and SNc regulate this output.
+### Clinical localization
+| Finding | Association |
+[ballism] | Sudden flinging movements of the limbs on one side | A contralateral subthalamic lesion can cause hemiballismus. |
+[huntington] | Chorea with caudate atrophy | [Huntington disease](medical/huntington). Rigidity and other motor abnormalities can occur as well. |
+[pallidum] | Pallidal injury with abnormal posture or movement | Consider carbon monoxide exposure. [Wilson disease](medical/wilson) can also injure the basal ganglia. |
+[roles behaviour] Corticostriatal networks contribute to habits, procedural learning, reinforcement, motivation, cognition and emotion. Their involvement in [OCD](ocd/recognition), [Tourette syndrome](development/motor) and addictions reflects circuit dysfunction that need not correspond to a discrete lesion.
+### Direct and indirect motor pathways
+[tonic direct] In the **direct pathway**, activated striatal neurons inhibit the GPi and SNr. Less inhibition reaches the thalamus, which can then excite motor cortex and facilitate movement.
+[indirect] In the **indirect pathway**, activated striatal neurons inhibit the GPe. This releases the STN from pallidal inhibition. Glutamatergic input from the STN excites the GPi, increasing inhibition of the thalamus and suppressing movement.
+[da] In the classic model, nigrostriatal dopamine promotes movement through both pathways. D₁ stimulation excites direct-pathway spiny neurons and D₂ stimulation inhibits indirect-pathway spiny neurons. Loss of this dopaminergic input contributes to bradykinesia in [Parkinson disease](medical/parkinson).
+
+# Limbic circuits of emotion and reward | Amygdala, Anterior cingulate, VTA, Nucleus accumbens, Incentive salience
+[cingulate amygdala salience] Emotional experience can change what attracts attention, what is remembered and what is pursued. Limbic networks link sensory cues with autonomic responses and the motivational value of an outcome.
+## limbic | Cingulate and amygdala connections
+[limbic-cortex cingulate] The cingulate gyrus arches above the corpus callosum and the parahippocampal gyrus continues the limbic arc in the medial temporal lobe. Cingulate cortex receives thalamic and neocortical input. The cingulum reaches parahippocampal regions involved in encoding, retrieval and scene recognition. Anterior cingulate functions include attention, impulse control, anticipation of reward, decisions, emotion and autonomic regulation.
+[amygdala input fear] Sensory and olfactory signals reach the medial temporal **amygdala**. Through hypothalamic, thalamic and brainstem connections it coordinates freezing, flight or defensive action with changes in heart rate, blood pressure and stress hormones. It supports fear conditioning and modulates [memory consolidation](neuroscience/memory) across distributed networks. Glutamatergic output to nucleus accumbens can influence approach or avoidance.
+### Incentive salience
+[vta] An estimated 50–60% of neurons in the midbrain ventral tegmental area (VTA) are dopaminergic. Local GABA neurons regulate their firing. Dopamine projections reach the nucleus accumbens, amygdala, hippocampus, cingulate and prefrontal cortex.
+[salience] **Incentive salience** describes how strongly a cue motivates pursuit of a reward. Dopamine in the nucleus accumbens can increase this motivation and reinforce the actions that obtain the reward. Wanting a reward and enjoying it can vary independently.
+[loop] A limbic [cortico-basal ganglia loop](neuroscience/basal) runs from cortex through ventral striatum, including nucleus accumbens, to pallidal output, thalamus and back to cortex. Glutamate and GABA convey excitatory and inhibitory signals, respectively. Midbrain dopamine modifies how the striatum integrates them.
+
+# Memory systems and the Papez circuit | Declarative memory, Hippocampus, Anterograde amnesia, Entorhinal cortex
+[working episodic implicit] Recalling a particular episode, knowing a fact, keeping a plan in mind and executing a well-learned movement rely on partly distinct memory systems. The pattern of abilities lost and preserved helps localize dysfunction.
+## memory | Forms of memory and their substrates
+[working declarative implicit] The dorsolateral prefrontal cortex supports [working memory](neuroscience/prefrontal), which holds a limited amount of information and actively rearranges or updates it to guide decisions. Long-term declarative (explicit) memory supports conscious recollection. Nondeclarative (implicit) memory can be evident in performance without conscious recall.
+| System | Information retained |
+[declarative episodic] | Episodic, explicit | Personal events with their temporal and spatial setting. |
+[declarative episodic] | Semantic, explicit | Meanings, general knowledge and facts independent of a particular episode. |
+[implicit] | Procedural, implicit | Skills and habits supported by striatal and cerebellar circuits. Performance can improve without conscious recall of practice. |
+### Hippocampal formation
+[formation entorhinal] The hippocampal formation lies in the medial temporal lobe and comprises the dentate gyrus, hippocampus proper (cornu ammonis) and subicular complex. The entorhinal cortex in the parahippocampal gyrus links this formation with neocortex. Together these structures contribute to memory consolidation, spatial learning and navigation.
+[amnesia implicit] Extensive bilateral hippocampal injury can cause profound **anterograde amnesia**. The person may struggle to form new declarative memories while retaining the capacity to learn skills. Hippocampal vulnerability is relevant to [Alzheimer disease](geriatrics/alzheimer) and [temporal lobe epilepsy](medical/epilepsy).
+### Diencephalic relays
+[papez perforant tract] In the classical **Papez circuit**, hippocampal output travels through the fornix to the mammillary bodies of the hypothalamus. Other fornix fibres reach the septal area. The mammillothalamic tract connects the mammillary bodies to the anterior thalamic nuclei, relays important for episodic memory. Thalamic fibres then traverse the anterior limb of the internal capsule to reach the cingulate gyrus.
+[papez perforant] The cingulum leads back towards entorhinal cortex. The perforant pathway returns information to the hippocampal formation. The [amygdala](neuroscience/limbic) appears in expanded models of the limbic system, outside this classical loop.

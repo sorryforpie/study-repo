@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import '@fontsource-variable/dm-sans';
 import '@fontsource-variable/source-serif-4';
 import './globals.css';
+import './wiki.css';
 export const metadata: Metadata = {
   title: 'CanPrep · Psychiatry',
   description:

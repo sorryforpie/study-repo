@@ -20,6 +20,7 @@ import {
 } from '@/lib/curriculum';
 import { studyQueue, type Mutation, type Profile } from '@/lib/study';
 import { references, type Source } from '@/lib/sources';
+import { comparisonAnchor, wikiKey } from '@/lib/wiki';
 
 export type ContextData = {
   data: Library;
@@ -55,7 +56,8 @@ export const plural = (n: number, unit: string) =>
   formatCount(n) + ' ' + unit + (n === 1 ? '' : 's');
 export const title = (entry: Entry) =>
   'label' in entry ? entry.label : entry.title;
-export const url = (id: string) => (id ? '#/read/' + id : '#/');
+export const url = (id: string) =>
+  !id || id.startsWith('wiki/') ? '#/' + id : '#/read/' + id;
 export function focusConcept(id: string) {
   const target = document.getElementById(id);
   if (!target) {
@@ -112,7 +114,9 @@ export function Save({
   const saved = user.saved.includes(id);
   const label =
     (saved ? 'Remove bookmark for ' : 'Bookmark ') +
-    (concealed ? 'this card' : title(data.items.get(id)!));
+    (concealed
+      ? 'this card'
+      : (data.parts.get(id)?.title ?? title(data.items.get(id)!)));
   return (
     <button
       className={'icon save' + (saved ? ' marked' : '')}
@@ -171,7 +175,7 @@ export function StudyButton({
   const part = data.parts.get(id);
   const ids =
     decks.get(id) ?? part!.ids.filter((key) => !user.hidden.includes(key));
-  const style = part ? 'part-study' : 'primary';
+  const style = part && !id.startsWith('wiki/') ? 'part-study' : 'primary';
   if (!ids.length)
     return (
       <button className={style} onClick={() => setModal('hidden')}>
@@ -240,11 +244,13 @@ export function Counts({ id = '' }: { id?: string }) {
 
 export function Modal({
   label,
+  heading,
   children,
   close,
   className = '',
 }: {
   label: string;
+  heading?: string;
   children: React.ReactNode;
   close: () => void;
   className?: string;
@@ -257,6 +263,11 @@ export function Modal({
     el.querySelector<HTMLInputElement>('input[role="combobox"]')?.focus();
     return () => el.close();
   }, []);
+  const dismiss = (
+    <button aria-label="Close" className="icon close" onClick={close}>
+      <X size={20} />
+    </button>
+  );
   return (
     <dialog
       aria-label={label}
@@ -275,9 +286,14 @@ export function Modal({
       }}
     >
       <div className="modal-inner">
-        <button aria-label="Close" className="icon close" onClick={close}>
-          <X size={20} />
-        </button>
+        {heading ? (
+          <div className="modal-heading">
+            <h2>{heading}</h2>
+            {dismiss}
+          </div>
+        ) : (
+          dismiss
+        )}
         {children}
       </div>
     </dialog>
@@ -352,27 +368,45 @@ export function useLocal<T extends string>(key: string, initial: T) {
 export function DoseComparison({
   card,
   expanded = false,
+  named = false,
+  anchor,
+  onSource,
 }: {
   card: Concept;
   expanded?: boolean;
+  named?: boolean;
+  anchor?: string;
+  onSource?: (id: string) => void;
 }) {
   const { setModal } = useApp();
   if (!card.comparison) return null;
+  const row = anchor
+    ? card.comparison.findIndex(
+        (_, i) => comparisonAnchor(card.id, i) === anchor,
+      )
+    : -1;
   return (
-    <details className="dose-compare" open={expanded}>
-      <summary>Compare sources</summary>
+    <details className="dose-compare" open={expanded || row >= 0}>
+      <summary>Compare sources{named && ' · ' + card.label}</summary>
       <dl>
-        {card.comparison.map(([ref, fact]) => {
+        {card.comparison.map(([ref, fact], i) => {
           const cited = references(ref);
           return (
-            <div key={ref + fact}>
+            <div
+              key={ref + fact}
+              {...(row === i && anchor
+                ? { id: wikiKey(anchor), className: 'wiki-match', tabIndex: -1 }
+                : {})}
+            >
               <dt>
                 {cited.length ? (
                   cited.map(({ id, source, locator }) => (
                     <div key={id + locator}>
                       <button
                         className="inline-link"
-                        onClick={() => setModal('ref:' + id)}
+                        onClick={() =>
+                          onSource ? onSource(id) : setModal('ref:' + id)
+                        }
                       >
                         {source.short}
                       </button>

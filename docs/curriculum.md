@@ -1,6 +1,6 @@
 # Curriculum maintenance
 
-The reader and the fixed decks share a source. Correcting a point in one place updates the study prompt, the reading view and every topic that links to it. See the [coverage report](coverage.md) for the current inventory and [source review](sources.md) for clinical scope and limitations.
+The Study reader and the fixed decks share a source. A correction under the existing card key updates the prompt and every topic that links to it. The [Wiki](wiki.md) has separately authored prose. Check it when changing a fact, even when the source appears in both views automatically. See the [coverage report](coverage.md) for the current inventory and [source review](sources.md) for clinical scope and limitations.
 
 ## Structure
 
@@ -23,7 +23,7 @@ Keys consist of lowercase ASCII letters, digits and hyphens. An existing key is 
 
 1. Find its ID in the reader URL. Find the card in its original section and topic.
 2. Change the wording under the same key. Identify the source, edition, population and clinical purpose for any changed claim. Preserve a meaningful competing recommendation in [comparisons.json](../content/comparisons.json).
-3. Check whether the fact also appears in [figures](../lib/figures.ts), [clinical comparisons](../lib/guides.ts), [dose tables](../lib/doses.ts) or search terms. Correct each representation together.
+3. Check the linked [Wiki passages](../wiki), [figures](../lib/figures.ts), [clinical comparisons](../lib/guides.ts), [dose tables](../lib/doses.ts) and search terms. Correct each representation together.
 4. Run `npm run check` and `npm run report`. Review the report change alongside the edit. For UI changes, also rebuild and run the browser tests.
 5. When a development server is already running, regenerate with `npm run content` and reload the page. This refreshes browser search and the profile API’s list of accepted IDs.
 
@@ -33,7 +33,7 @@ Search both the clinical term and its alternatives first. To include an existing
 
 For a distinct new recall target, add one row to the appropriate group. Add synonyms, abbreviations or common queries under its ID in [shortcuts.json](../content/shortcuts.json), separated by `|`. A title change does not need a new ID. Include tests for ambiguous terms, alternative spelling and relevant source or section filters. New section keys also need a category, a matching image in `public/art` and an update to the section inventory tests.
 
-Run `npm run lock:ids` after reviewing new IDs. This command extends [the register](../content/ids.json). Compilation rejects the loss of a registered card and the strict audit rejects unregistered additions. A necessary change of identity would require deliberate migration of stored memory, hidden cards, saved links and review history. Editing the register alone would leave existing users with orphaned records.
+Give each new topic a home in its [Wiki chapter](wiki.md#editing-an-article). Associate each new concept with the paragraph or table row that explains it. Run `npm run lock:ids` after reviewing new IDs. This command extends the [card register](../content/ids.json) and [article register](../wiki/ids.json). Compilation rejects the loss of a registered key and the strict audit rejects unregistered additions. A change of identity requires migration of stored memory, hidden cards, saved links and review history. Editing the register alone would leave existing users with orphaned records.
 
 ## Citations and comparisons
 

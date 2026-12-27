@@ -3,9 +3,14 @@ import { test } from 'node:test';
 import { readFileSync } from 'node:fs';
 import {
   charts,
+  hypnogram,
+  illustrateAfter,
+  psychosisTiming,
   circuit,
   measures,
   placements,
+  sleepMinutes,
+  sleepStages,
   thoughtColumns,
   withdrawalPeriods,
 } from '../lib/figures.ts';
@@ -22,6 +27,59 @@ import { indexContent } from '../lib/curriculum.ts';
 
 const raw = JSON.parse(readFileSync('public/curriculum.json', 'utf8'));
 const data = indexContent(raw.sections, raw.shared);
+void test('each Wiki figure follows an existing passage in its own topic', () => {
+  for (const [topic, card] of Object.entries(illustrateAfter)) {
+    const key = topic + '/' + card;
+    assert(data.concepts.has(key), key);
+    assert(data.decks.get(topic)?.includes(key), topic);
+  }
+  for (const topic of Object.keys(charts))
+    assert(illustrateAfter[topic], topic);
+});
+
+void test('the adult hypnogram separates latency and wake time from the four sleep percentages', () => {
+  const periods = hypnogram();
+  const totals = data.concepts.get('sleep/architecture/proportion')!.answer;
+  assert.equal(periods.at(-1)?.end, 8 * 60);
+  assert.equal(sleepMinutes() + sleepMinutes('awake'), 8 * 60);
+  assert.equal(periods[0].end, 10);
+  assert.equal(periods.filter((p) => p.key === 'awake').length, 3);
+  for (const stage of sleepStages) {
+    assert(data.concepts.has('sleep/architecture/' + stage.key));
+    if (stage.key !== 'awake') {
+      const share = (100 * sleepMinutes(stage.key)) / sleepMinutes();
+      assert(totals.includes(stage.label + ' ' + share + '%'));
+    }
+  }
+  const rem = periods.filter((p) => p.key === 'rem');
+  assert.equal(rem[0].start - periods[0].end, 90);
+  assert.deepEqual(
+    rem.map((p) => p.end - p.start),
+    [10, 16, 21, 30, 38],
+  );
+  for (const [i, p] of periods.entries()) {
+    if (p.key === 'n3' || p.key === 'rem')
+      assert.equal(periods[i - 1].key, 'n2');
+  }
+});
+
+void test('the schematic makes independent psychosis and majority mood duration distinct', () => {
+  const [schizoaffective, affective, schizophrenia] = psychosisTiming;
+  for (const course of psychosisTiming) {
+    assert(data.concepts.has('psychosis/schizoaffective/' + course.key));
+    for (const [start, end] of [course.mood, course.psychosis])
+      assert(start >= 0 && start < end && end <= 100);
+  }
+  assert(schizoaffective.mood[1] - schizoaffective.mood[0] > 50);
+  assert(schizoaffective.psychosis[0] < schizoaffective.mood[1]);
+  assert(schizoaffective.psychosis[1] > schizoaffective.mood[1]);
+  assert.match(schizoaffective.detail, /at least two weeks/);
+  assert(
+    affective.psychosis[0] >= affective.mood[0] &&
+      affective.psychosis[1] <= affective.mood[1],
+  );
+  assert(schizophrenia.mood[1] - schizophrenia.mood[0] < 50);
+});
 void test('dose grids link to shared cards and keep values tied to the correct source column', () => {
   for (const [topic, table] of Object.entries(doses)) {
     for (const view of table.views)

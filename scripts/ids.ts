@@ -5,7 +5,25 @@ import { fileURLToPath } from 'node:url';
 // Only keys are part of the compatibility contract. Edits to wording, study
 // order, topic groupings and additional deck memberships are independent.
 const path = 'content/ids.json';
+const articlePath = 'wiki/ids.json';
 type Register = Record<string, string[]>;
+export function verifyArticleIds(live: Iterable<string>) {
+  const previous: string[] = JSON.parse(readFileSync(articlePath, 'utf8'));
+  const registered = new Set(previous);
+  const current = new Set(live);
+  if (
+    registered.size !== previous.length ||
+    previous.some((id) => !/^wiki\/[a-z0-9-]+\/[a-z0-9-]+$/.test(id))
+  )
+    throw new Error('Invalid Wiki bookmark register');
+  const removed = previous.filter((id) => !current.has(id));
+  if (removed.length)
+    throw new Error(
+      'Restore permanent Wiki bookmark IDs before compiling. ' +
+        removed.join(', '),
+    );
+  return [...current].filter((id) => !registered.has(id));
+}
 export function verifyIds(live: Iterable<string>) {
   const previous = JSON.parse(readFileSync(path, 'utf8')) as Register;
   const registered = new Set<string>();
@@ -50,4 +68,11 @@ if (
     writeFileSync(path, '{\n' + lines.join(',\n') + '\n}\n');
   }
   console.log('Newly registered card IDs', additions.length);
+  const articles: string[] = JSON.parse(
+    readFileSync('.generated/wiki-ids.json', 'utf8'),
+  );
+  const newArticles = verifyArticleIds(articles);
+  if (newArticles.length)
+    writeFileSync(articlePath, JSON.stringify(articles.sort(), null, 2) + '\n');
+  console.log('Newly registered article IDs', newArticles.length);
 }

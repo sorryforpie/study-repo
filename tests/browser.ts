@@ -68,7 +68,7 @@ export async function fits(page: Page) {
     const elements = [
       root,
       ...document.querySelectorAll(
-        'dialog[open],.modal-inner,.hits,main,.reader-layout,.panel,.main-nav,.tools,.wrap,.search-filters,.solution,.grades,.topic-row,.mobile-deck,.row-title,.pager,.deck-list a,.session-meter,.publication,.illustration,.triangle,.trial-bars,.source-lists,.figure-switch,.circuit,.record-flow,.dose-compare,.section-top,.article-title,.part-heading',
+        'dialog[open],.modal-inner,.hits,main,.reader-layout,.panel,.main-nav,.tools,.wrap,.search-filters,.solution,.grades,.topic-row,.mobile-deck,.row-title,.pager,.deck-list a,.session-meter,.publication,.illustration,.triangle,.trial-bars,.source-lists,.figure-switch,.circuit,.record-flow,.dose-compare,.section-top,.article-title,.part-heading,.wiki-cover,.wiki-grid,.wiki-az,.wiki-side,.wiki-table,.wiki-prose,.wiki-spread,.chapter-entries,.wiki-pager,.diagnostic-table,.wiki-related-grid',
       ),
     ];
     return elements

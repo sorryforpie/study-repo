@@ -16,6 +16,7 @@ import {
   matchingTopics,
   navigationSearch,
   normalize,
+  quantityFilter,
   SearchIndex,
 } from '../lib/search.ts';
 
@@ -367,6 +368,47 @@ void test('common dose punctuation and unit spellings remain distinct after norm
   assert.equal(normalize('1,25 µmol/L'), '1.25 umol l');
   assert.notEqual(normalize('0.5mg'), normalize('5mg'));
   assert.notEqual(normalize('0.5µg'), normalize('0.5mg'));
+  assert.equal(normalize('1,800 mg'), '1800 mg');
+  assert.equal(normalize('0,125mg'), '0.125 mg');
+  assert.deepEqual(engine.find('1,800 mg'), engine.find('1800mg'));
+});
+void test('measurement searches require a quantity next to its own unit', () => {
+  const matches = (query: string, text: string) =>
+    quantityFilter(normalize(query))!(text);
+  assert(matches('.5 mg', '0.5–2 mg/day'));
+  assert(matches('2 mg', '0.5–2 mg/day'));
+  assert(matches('0.125mg', '0.125 to 0.25 mg'));
+  assert(matches('0.7 mmol/L', '0.7 mmol/L'));
+  assert(matches('125ug/mL', '50–125 µg/mL'));
+  assert(matches('125 micrograms per mL', '125 mcg/mL'));
+  assert(matches('350ng/ml', '350 ng/mL'));
+  assert(matches('10mEq/L', '8–10 mEq/L'));
+  assert(!matches('350 ng/mL', '350 mg in 20 mL. Check ng/mL.'));
+  assert(!matches('50 mg', '50 mg/mL'));
+  assert(!matches('50 mg/mL', '50 mg daily and 2 mg/mL'));
+  assert(!matches('5 mg/kg', '5 mg daily when body weight exceeds 50 kg'));
+  assert(!matches('10 mg/dL', '10 mg/L and 2 mg/dL'));
+  assert(
+    !matches(
+      'Aripiprazole 400 mg',
+      '300–400 mg chlorpromazine equivalents. Conversion is difficult for aripiprazole.',
+    ),
+  );
+  assert(!matches('1 mg', 'On day 1 take 10 mg'));
+  assert(!matches('25 mg', '0.25 mg'));
+  assert(!matches('13 mg', '13 participants received 200 mg.'));
+  assert(!matches('1 mg', '0.5–2 mg/day'));
+  assert(!matches('800 mg', '1,800 mg/day'));
+  assert(!matches('25 mcg', '25 mg and 10 mcg'));
+  const two = 'Quetiapine XR 150–300 mg/day and risperidone 1–3 mg/day';
+  assert(matches('Seroquel 150 mg', two));
+  assert(!matches('Seroquel 1 mg', two));
+  assert(matches('Risperidone 1 mg', two));
+  assert.deepEqual(engine.find('Seroquel 1 mg'), []);
+  assert.deepEqual(
+    engine.find('bipolar disorder type II'),
+    engine.find('bipolar 2'),
+  );
 });
 void test('publication titles, authors and section filters are searchable together', () => {
   const hits = engine.find('"Lieberman"', 'studies');

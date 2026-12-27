@@ -437,6 +437,15 @@
     ["prozac24 §7.1.2", "Discourages breastfeeding unless considered necessary by the treating clinician. Monitor the infant closely, including for irritability, sleep and gastrointestinal effects."],
     ["master pp. 155–156, 184", "The earlier comparison estimates a 7% relative infant dose and recommends avoiding fluoxetine where feasible."]
   ],
+  "perinatal/zuranolone/access": [
+    ["dpd26 DINs 02563525, 02563533 and 02563541", "The 20 mg and 25 mg capsules have marketed status from 17 March 2026. The 30 mg capsule has approved status. Local availability and coverage can vary."],
+    ["zurdecision25 Date of decision and DINs", "Health Canada authorized three strengths on 5 December 2025 for moderate or severe postpartum depression in adults after childbirth."],
+    ["perinatal24 Q6 following Table 11", "This earlier guideline, published in 2025, described zuranolone as unavailable in Canada at that time."]
+  ],
+  "perinatal/zuranolone/milk": [
+    ["zur26 §7.1.2", "Interrupt breastfeeding during treatment unless the benefits clearly outweigh possible infant harm after shared assessment. Monitor for excess sleepiness or poor feeding if breastfeeding continues. Estimated milk transfer is low, but effects on infants and milk production remain unknown."],
+    ["perinatal24 Table 11", "CANMAT rated the lactation safety data as insufficient to assign a treatment line."]
+  ],
   "perinatal/depression/first": [
     ["perinatal24 Tables 10–11", "First line for MDD in pregnancy and lactation includes citalopram, escitalopram and sertraline. The rankings compare options when medication is indicated."],
     ["celexa25 §§4.1, 7.1 pp. 6, 16–17", "Use only if the benefits markedly outweigh the risks. Monitor a nursing infant closely."],
@@ -574,7 +583,7 @@
   "psychosis/smoking/metabolism": [
     ["gencloz26 §§4.1, 9.4", "Tobacco smoke induces CYP1A2. Stopping combustible tobacco can increase clozapine exposure even with nicotine replacement. Reassess dose, levels and toxicity."],
     ["schizsud17 Recommendation 21", "Reassess medicines affected by smoking exposure, especially clozapine and olanzapine, when smoking changes."],
-    ["master p. 651", "The older CYP1A4 entry conflicts with the Canadian sources identifying CYP1A2."]
+    ["master p. 651", "The older CYP1A4 entry is an error. The Canadian GEN-CLOZAPINE monograph identifies CYP1A2."]
   ],
   "psychosis/smoking/options": [
     ["tob25 Table 1 and harms", "The adult menu includes nicotine replacement, bupropion, varenicline, cytisine and combined behavioural and medication support. Select according to risks and preferences."],
@@ -686,7 +695,7 @@
     ["osce Lamotrigine", "Adult bipolar example without interacting drugs, 25 mg/day for two weeks, 50 for the next two, 100 in week five and 200 in week six. Other schedules can be slower."]
   ],
   "stabilizers/lamotrigine-dose/valproate": [
-    ["lamictal25 §§1.1, 4.2 Table 1", "In the over-12 seizure table with valproate, 25 mg every other day in weeks one and two, then 25 mg daily in weeks three and four. The table does not broaden the paediatric indication."],
+    ["lamictal25 §§1.1, 4.2 p. 7", "For epilepsy over age 12, Table 1 lists 25 mg once daily for weeks 1–2 and 25 mg twice daily for weeks 3–4 with both valproate and an inducer. The paragraph below offers a more cautious option with any valproate regimen, 25 mg every other day then 25 mg daily for the same periods. The paediatric indication remains restricted."],
     ["osce Lamotrigine", "The earlier bipolar example begins at 25 mg daily for four weeks. Higher initial exposure with valproate increases concern about rash. Do not apply this as a universal regimen."]
   ],
   "stabilizers/lamotrigine-safety/response": [
@@ -1147,7 +1156,7 @@
   ],
   "forensics/community-care/review": [
     ["cpamot19 Rights and safeguards", "The CPA proposed annual independent review and a potential chart-based approach if the order is uncontested."],
-    ["form48 Parts 1–2", "Ontario provides an application route and requires notice for mandatory review at the second and each subsequent second renewal when no application has been made."],
+    ["onmha s. 39.1(1)–(5) + form48 Parts 1–2", "In Ontario, the physician must notify the Board at renewals 2, 4, 6 and so on, even if someone has already applied. At each such renewal the law deems an application made unless one has already been filed. A waiver is void."],
     ["form45 Part 4", "An Ontario order ordinarily lasts six months from signing unless ended sooner. This is the order’s duration, distinct from how the review is initiated."]
   ],
   "forensics/third-party/consequences": [
@@ -1357,7 +1366,7 @@
     ["apa06 p. 79, Kaye trial", "The 35-person trial used a mean of 40 mg/day. Unequal attrition of 37% versus 84% and incomplete weight restoration in some participants limit the early positive signal. These studies do not establish AN dosing."]
   ],
   "eating/bulimia-medication/dose": [
-    ["prozac24 §4.2 p. 7", "Adults with BN. Check electrolytes before starting. The Canadian recommended dose is 60 mg/day, although lower doses can help."],
+    ["prozac24 §4.2 p. 7 and Hypokalemia p. 12", "Adults with BN. Check electrolytes before starting and at regular intervals thereafter. The Canadian recommended dose is 60 mg/day, although lower doses can help."],
     ["master p. 385", "The BC treatment summary also describes greater efficacy with 60 mg/day."],
     ["apa06 pp. 20, 53, 83", "Acute trial evidence favoured 60 over 20 mg/day. The historical evidence discussion mentions 60–80 mg/day. The high end exceeds the recommended Canadian BN dose."]
   ],
@@ -1694,6 +1703,11 @@
     ["quillivant26 §4.2 pp. 6–7", "Ages 6–12. Weekly changes of 10 or 20 mg for suspension. Chewable tablets also allow 15 mg steps. Both have a maximum of 60 mg/day. Retitrate if switching formulations."],
     ["caddra26 Quillivant ER", "At ages 6–12 the chart summarizes the 10, 15 and 20 mg weekly steps together. Both formulations start at 20 mg each morning with a 60 mg/day maximum."]
   ],
+  "childhood/adhd-safety/variation": [
+    ["master p. 292", "CADDRA 2018, Table 5.3. The general ADHD medication table treats bipolar disorder and psychosis as precautions. The stimulant-specific column lists a history of mania or psychosis as a contraindication."],
+    ["master p. 296", "The 2018 quick reference specifies acute psychiatric conditions such as mania or psychosis in its psychostimulant contraindications."],
+    ["bip §7.2.2 + bipolar23 Children and adolescents", "For persistent ADHD in bipolar youth, stimulant use can be considered during sustained mood stability on optimized antimanic treatment, subject to the restrictions on the individual product."]
+  ],
   "childhood/adhd-safety/tic-labels": [
     ["biphentin26 §2", "Motor tics, a family history of Tourette syndrome or a Tourette diagnosis are contraindications."],
     ["jornay26 §2", "Motor tics and/or a family history or diagnosis of Tourette syndrome are contraindications."],
@@ -1819,6 +1833,10 @@
   "medical/catatonia-care/clozapine": [
     ["gencloz26 §4.2 p. 9", "After two or more days off this product, reassess eligibility. If restarting, the label specifies 12.5 mg once or twice on day one, followed by supervised retitration."],
     ["catwd18 Treatment guidelines for withdrawal catatonia", "The older review discusses restarting after more than two days and speculates about rapid titration. Case reports cannot establish safety or override Canadian product and registry requirements."]
+  ],
+  "childhood/nonstimulants/titrate": [
+    ["caddra26 Atomoxetine, English p. 1 and French p. 2", "For adults and youth over 70 kg, the English chart gives the next steps as 60 and then 80 mg/day. The French row appears to omit a zero from the intermediate dose."],
+    ["auroat18 pp. 24–25", "The Canadian monograph confirms 40, then 60, then 80 mg/day in this group. Allow 7–14 days at each of the first two steps. If response remains suboptimal after another 2–4 weeks, the ceiling is 100 mg/day."]
   ],
   "childhood/nonstimulants/maximum": [
     ["caddra26 Atomoxetine", "Lists 1.4 mg/kg/day or 100 mg/day for all ages. The chart switches to fixed-dose titration for patients over 70 kg or adults."],
@@ -1986,7 +2004,8 @@
     ["master p. 562", "Milk concentrations reported at 30–100% of maternal levels. The milk-to-serum ratio does not establish a weight-adjusted relative infant dose."]
   ],
   "perinatal/anticonvulsants/carb-milk": [
-    ["tegretol26 §7.1.2 pp. 19–20", "Milk levels around 25–60% of maternal plasma. Reports include neonatal cholestatic hepatitis. Review treatment and feeding options and monitor for adverse effects."],
+    ["tegretol26 Patient information p. 37", "The patient leaflet advises against breastfeeding during treatment with Tegretol tablets, CR tablets or suspension because of potential serious effects in the infant."],
+    ["tegretol26 §7.1.2 pp. 19–20", "The professional text weighs stopping nursing or treatment in light of maternal need. Milk levels are about 25–60% of maternal plasma. Reports include neonatal cholestatic hepatitis. Monitor exposed infants for sleepiness, allergic skin reactions and hepatobiliary effects."],
     ["perinatal24 Q6 Antiepileptics", "Infant carbamazepine can be detectable. Most reported effects in the evidence considered by CANMAT were minor."],
     ["master p. 192", "Carbamazepine and its active metabolite enter milk. Assess gastrointestinal symptoms, sedation and feeding."]
   ],

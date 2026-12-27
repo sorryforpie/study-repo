@@ -1,10 +1,13 @@
 import { StudyFigure } from './StudyFigures';
+import { wikiUrl } from '@/lib/wiki';
+import { wiki } from '@/lib/wiki-catalogue';
 import { useCollectionSearch } from './Search';
 import { useMemo } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  BookText,
   ChevronRight,
   CheckCircle2,
   Layers,
@@ -119,6 +122,9 @@ function Overview({ section: s }: { section: Section }) {
             <div>
               <div className="overline">
                 {s.category} · {plural(s.topics.length, 'topic')}
+                <a className="wiki-shortcut" href={wikiUrl(s.id)}>
+                  <BookText size={15} /> Wiki
+                </a>
               </div>
               <h1>{s.title}</h1>
             </div>
@@ -288,6 +294,9 @@ function Article({
           <div className="overline">
             <BookOpen size={15} />
             Topic {pos + 1} of {s.topics.length}
+            <a className="wiki-shortcut" href={wikiUrl(t.id)}>
+              <BookText size={15} /> Wiki
+            </a>
           </div>
           <div className="article-title">
             <h1>{t.title}</h1>
@@ -430,21 +439,21 @@ export function Saved() {
         <div className="panel rows">
           {saved.slice(0, limit).map((id) => {
             const item = data.items.get(id)!;
-            const parent = id.includes('/')
-              ? data.items.get(id.slice(0, id.lastIndexOf('/')))
-              : null;
+            const article = wiki.byKey.get(id);
+            const section = (article?.id ?? id).split('/')[0];
+            const parent = article
+              ? data.items.get(section)
+              : id.includes('/')
+                ? data.items.get(id.slice(0, id.lastIndexOf('/')))
+                : null;
             return (
               <div key={id} className="topic-row">
                 <a href={url(id)}>
-                  <img
-                    src={art(id.split('/')[0])}
-                    width="42"
-                    height="42"
-                    alt=""
-                  />
+                  <img src={art(section)} width="42" height="42" alt="" />
                   <div>
-                    <h3>{title(item)}</h3>
+                    <h3>{article?.title ?? title(item)}</h3>
                     <span className="muted">
+                      {article && 'Wiki · '}
                       {parent
                         ? title(parent)
                         : plural(decks.get(id)!.length, 'card')}

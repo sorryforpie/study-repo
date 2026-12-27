@@ -20,6 +20,8 @@ import { searchClient } from './search-client';
 import sourceTotals from '../.generated/source-totals.json';
 import { art, plural, url, useApp, focusConcept } from './ui';
 import { pendingSearch } from './navigation';
+import { wiki } from '@/lib/wiki-catalogue';
+import { wikiKey } from '@/lib/wiki';
 
 function marked(parts: ExcerptPart[]) {
   return parts.map((p, i) =>
@@ -33,20 +35,29 @@ const noSource = 'all';
 function useMatches(
   request: Query | undefined,
   onReply?: (reply: Reply) => void,
+  revision = 0,
 ) {
   const { data } = useApp();
-  const [state, setState] = useState<{ request: Query; reply: Reply }>();
-  const receive = useEffectEvent((sent: Query, reply: Reply) => {
-    if (sent !== request) return;
-    setState({ request: sent, reply });
-    onReply?.(reply);
-  });
+  const [state, setState] = useState<{
+    request: Query;
+    reply: Reply;
+    revision: number;
+  }>();
+  const receive = useEffectEvent(
+    (sent: Query, reply: Reply, attempt: number) => {
+      if (sent !== request || revision !== attempt) return;
+      setState({ request: sent, reply, revision });
+      onReply?.(reply);
+    },
+  );
   useEffect(() => {
     if (!request) return;
     const subscribe = searchClient(data);
-    return subscribe(request, (reply) => receive(request, reply));
-  }, [request, data]);
-  return state?.request === request ? state?.reply : undefined;
+    return subscribe(request, (reply) => receive(request, reply, revision));
+  }, [request, data, revision]);
+  return state?.request === request && state?.revision === revision
+    ? state.reply
+    : undefined;
 }
 
 export function useCollectionSearch(items: string[], raw: string) {
@@ -59,7 +70,9 @@ export function useCollectionSearch(items: string[], raw: string) {
   const result = useMatches(request);
   const ids = useMemo(
     () =>
-      request ? (result?.ids ?? []) : items.filter((id) => data.items.has(id)),
+      request
+        ? (result?.ids ?? [])
+        : items.filter((id) => data.items.has(id) || wiki.byKey.has(id)),
     [result, items, data, request],
   );
   return { ids, loading: !!request && !result };
@@ -75,11 +88,15 @@ export function Search({
   const { data, setModal, visit, user } = useApp();
   const previous = resume ? pendingSearch.get(visit) : undefined;
   const saved = previous?.account === user.account ? previous : undefined;
+  const [inWiki, setWiki] = useState(
+    saved?.wiki ?? (visit.hash === 'wiki' || visit.hash.startsWith('wiki/')),
+  );
   const [query, setQuery] = useState(saved?.query ?? '');
   const [filter, setFilter] = useState(saved?.section ?? '');
   const [ref, setRef] = useState(saved?.source ?? source);
   const [selectingSource, setSelectingSource] = useState(false);
   const [sourceQuery, setSourceQuery] = useState('');
+  const [retry, setRetry] = useState(0);
   const enter = useRef(false);
   const [active, setActive] = useState<number | string>(saved?.selected ?? 0);
   const [limit, setLimit] = useState(saved?.limit ?? batch);
@@ -95,9 +112,15 @@ export function Search({
   const request = useMemo(
     () =>
       searching || selectingSource
-        ? { text, section: filter, source: scope, counts: selectingSource }
+        ? {
+            text,
+            section: filter,
+            source: scope,
+            counts: selectingSource,
+            wiki: inWiki,
+          }
         : undefined,
-    [text, filter, scope, searching, selectingSource],
+    [text, filter, scope, searching, selectingSource, inWiki],
   );
   const reset = () => {
     enter.current = false;
@@ -128,6 +151,7 @@ export function Search({
     } else {
       pendingSearch.set(visit, {
         account: user.account,
+        wiki: inWiki,
         query,
         section: filter,
         source: ref,
@@ -137,11 +161,21 @@ export function Search({
       window.location.hash = url(id);
     }
   };
-  const answer = useMatches(request, (reply) => {
-    if (!enter.current || (!reply.complete && !reply.ids.length)) return;
-    enter.current = false;
-    if (reply.ids.length) select(reply.ids[0]);
-  });
+  const answer = useMatches(
+    request,
+    (reply) => {
+      if (!enter.current || (!reply.complete && (inWiki || !reply.ids.length)))
+        return;
+      enter.current = false;
+      if (reply.ids.length)
+        select(
+          typeof active === 'string' && reply.ids.includes(active)
+            ? active
+            : reply.ids[0],
+        );
+    },
+    retry,
+  );
   const index = answer?.complete;
   const counts = answer?.counts;
   const matched = answer?.highlight ?? query;
@@ -155,9 +189,9 @@ export function Search({
               .split(' ')
               .some((w) => w.startsWith(initial)),
         )
-        .map((s) => s.id);
+        .map((s) => (inWiki ? wikiKey(s.id) : s.id));
     return answer?.ids ?? [];
-  }, [answer, searching, data, initial]);
+  }, [answer, searching, data, initial, inWiki]);
   const previews = useMemo(() => new SearchIndex(), []);
   const publications = useMemo(() => {
     if (!selectingSource) return [];
@@ -184,7 +218,11 @@ export function Search({
   const value = selectingSource ? sourceQuery : query;
   const emphasis = selectingSource ? sourceQuery : matched;
   const highlight = useMemo(() => excerpts(emphasis), [emphasis]);
-  const label = selectingSource ? 'Find a source' : 'Search notes';
+  const label = selectingSource
+    ? 'Find a source'
+    : inWiki
+      ? 'Search Wiki'
+      : 'Search notes';
   const status = selectingSource
     ? plural(publications.length - Number(!sourceQuery), 'source')
     : !searching
@@ -197,6 +235,33 @@ export function Search({
       selectingSource
         ? []
         : ids.slice(0, limit).map((id) => {
+            if (inWiki) {
+              const chapter = id.split('/')[1];
+              const hit = answer?.articles?.get(id);
+              const title =
+                hit?.title ??
+                data.sections.find((s) => s.id === chapter)?.title ??
+                '';
+              return (
+                <>
+                  <img width="38" height="38" src={art(chapter)} alt="" />
+                  <div>
+                    {hit?.context && <small>{hit.context}</small>}
+                    <b>{marked(highlight(title))}</b>
+                    {hit?.text && <p>{marked(highlight(hit.text, 160))}</p>}
+                    {!hit && (
+                      <small>
+                        {plural(
+                          wiki.chapters.get(chapter)?.length ?? 0,
+                          'article',
+                        )}
+                      </small>
+                    )}
+                  </div>
+                  <ChevronRight size={16} className="end" />
+                </>
+              );
+            }
             if (!previews.rows.has(id)) previews.add(data, id, false);
             const row = previews.rows.get(id)!;
             const heading = highlight(row.heading);
@@ -234,7 +299,18 @@ export function Search({
               </>
             );
           }),
-    [ids, limit, previews, data, searching, value, highlight, selectingSource],
+    [
+      ids,
+      limit,
+      previews,
+      data,
+      searching,
+      value,
+      highlight,
+      selectingSource,
+      inWiki,
+      answer,
+    ],
   );
   return (
     <>
@@ -262,7 +338,11 @@ export function Search({
           value={value}
           aria-label={label}
           placeholder={
-            selectingSource ? 'Find a source…' : 'Search notes, cards, sources…'
+            selectingSource
+              ? 'Find a source…'
+              : inWiki
+                ? 'Search the Wiki…'
+                : 'Search notes, cards, sources…'
           }
           role="combobox"
           aria-expanded="true"
@@ -280,7 +360,9 @@ export function Search({
             }
             if (e.key === 'Enter') {
               e.preventDefault();
-              if (results[current]) select(results[current]);
+              if (inWiki && searching && !index && !selectingSource)
+                enter.current = true;
+              else if (results[current]) select(results[current]);
               else if (searching && !index && !selectingSource)
                 enter.current = true;
               return;
@@ -314,6 +396,21 @@ export function Search({
       </div>
       {!selectingSource && (
         <div className="search-filters">
+          <div className="search-scope">
+            {['Study', 'Wiki'].map((title) => (
+              <button
+                key={title}
+                aria-pressed={inWiki === (title === 'Wiki')}
+                onClick={() => {
+                  reset();
+                  setWiki(title === 'Wiki');
+                  input.current?.focus({ preventScroll: true });
+                }}
+              >
+                {title}
+              </button>
+            ))}
+          </div>
           <select
             aria-label="Search in section"
             value={filter}
@@ -358,6 +455,17 @@ export function Search({
       )}
       <div aria-live="polite" className="overline result-count">
         {status}
+        {answer?.limited && (
+          <button
+            className="inline-link"
+            onClick={() => {
+              setRetry((n) => n + 1);
+              input.current?.focus();
+            }}
+          >
+            Full text unavailable · Retry
+          </button>
+        )}
       </div>
       <div
         className={'hits' + (!results.length ? ' no-results' : '')}
@@ -396,7 +504,7 @@ export function Search({
                   </div>
                   {item && counts && (
                     <span className="muted">
-                      {plural(counts.get(id) ?? 0, 'card')}
+                      {plural(counts.get(id) ?? 0, inWiki ? 'article' : 'card')}
                     </span>
                   )}
                   {id === (ref || noSource) && <Check size={17} />}

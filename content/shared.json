@@ -588,6 +588,7 @@
     "antipsychotics/cariprazine/contraception"
   ],
   "perinatal/lactation": [
+    "perinatal/zuranolone/milk",
     "perinatal/lithium/avoid",
     "perinatal/antipsychotics/clozapine",
     "perinatal/anxiety/milk",
@@ -598,7 +599,15 @@
   ],
   "perinatal/depression": [
     "perinatal/screening/bipolar",
-    "perinatal/planning/dosing"
+    "perinatal/planning/dosing",
+    "perinatal/zuranolone/indication",
+    "perinatal/zuranolone/course",
+    "perinatal/zuranolone/driving",
+    "perinatal/zuranolone/milk"
+  ],
+  "perinatal/zuranolone": [
+    "perinatal/depression/mechanism",
+    "perinatal/depression/population"
   ],
   "perinatal/antidepressant-safety": [
     "perinatal/lactation/lowest",

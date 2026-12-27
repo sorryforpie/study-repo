@@ -1,3 +1,4 @@
+import { createContext, useContext } from 'react';
 import {
   antidepressants,
   classComparisons,
@@ -7,8 +8,12 @@ import {
 import {
   charts,
   circuit,
+  hypnogram,
   measures,
   placements,
+  psychosisTiming,
+  sleepMinutes,
+  sleepStages,
   thoughtColumns,
   withdrawalPeriods,
 } from '@/lib/figures';
@@ -18,8 +23,13 @@ import { sources } from '@/lib/sources';
 import { ArrowRight, ChevronRight, ChevronDown } from './icons';
 import { Citations, url, useApp, useVisitValue } from './ui';
 
-function useFigureSelection() {
-  const [value, select] = useVisitValue('figure', '0');
+// An article can contain several interactive illustrations on the same visit.
+const FigureTopic = createContext('');
+function useFigureSelection(initial = 0) {
+  const [value, select] = useVisitValue(
+    'figure/' + useContext(FigureTopic),
+    String(initial),
+  );
   return [Number(value), (n: number) => select(String(n))] as const;
 }
 
@@ -414,6 +424,72 @@ function RecordFlow() {
   );
 }
 
+function Activity({ label, rising }: { label: string; rising: boolean }) {
+  return (
+    <div className={rising ? 'motor-node rising' : 'motor-node falling'}>
+      {label}
+      <span aria-hidden="true">{rising ? '↑' : '↓'}</span>
+      <span className="sr-only">
+        {rising ? ' activity rises' : ' activity falls'}
+      </span>
+    </div>
+  );
+}
+
+function Connection({ excitatory = false }: { excitatory?: boolean }) {
+  return (
+    <div className={'motor-connection' + (excitatory ? ' excitatory' : '')}>
+      <span>{excitatory ? 'Excites' : 'Inhibits'}</span>
+    </div>
+  );
+}
+
+// The polarity of each individual projection is fixed. Only the direction
+// of the change in firing reverses with the nigrostriatal input.
+function MotorLoops() {
+  const { data } = useApp();
+  const [selected, change] = useFigureSelection();
+  const more = selected === 0;
+  return (
+    <figure className="illustration panel motor-loops">
+      <figcaption>Nigrostriatal dopamine</figcaption>
+      <Switch
+        name="Dopamine change"
+        selected={selected}
+        onChange={change}
+        labels={['Dopamine rises', 'Dopamine falls']}
+      />
+      <div className="motor-grid">
+        <div className="motor-path">
+          <strong>Direct</strong>
+          <Activity label="D₁ striatum" rising={more} />
+          <Connection />
+        </div>
+        <div className="motor-path">
+          <strong>Indirect</strong>
+          <Activity label="D₂ striatum" rising={!more} />
+          <Connection />
+          <Activity label="GPe" rising={more} />
+          <Connection />
+          <Activity label="Subthalamic nucleus" rising={!more} />
+          <Connection excitatory />
+        </div>
+        <Activity label="GPi and SNr" rising={!more} />
+        <Connection />
+        <Activity label="Thalamus" rising={more} />
+        <Connection excitatory />
+        <Activity label="Motor cortex" rising={more} />
+      </div>
+      <p aria-live="polite" aria-atomic="true">
+        {more
+          ? 'Both routes decrease inhibitory output to the thalamus, facilitating movement.'
+          : 'Both routes increase inhibitory output to the thalamus. Reduced motor activation contributes to bradykinesia.'}
+      </p>
+      <Citations refs={data.concepts.get('neuroscience/basal/da')!.refs} />
+    </figure>
+  );
+}
+
 function Papez() {
   const { data } = useApp();
   const topic = 'neuroscience/memory/';
@@ -642,6 +718,143 @@ function PlacementChart() {
   );
 }
 
+function PsychosisTimeline() {
+  const [value, select] = useFigureSelection();
+  const view = psychosisTiming[value];
+  const tracks = [
+    ['Major mood episode', view.mood],
+    ['Delusions or hallucinations', view.psychosis],
+  ] as const;
+  return (
+    <figure className="illustration panel course-plot">
+      <figcaption>Mood and psychosis over time</figcaption>
+      <Switch
+        labels={psychosisTiming.map((v) => v.label)}
+        selected={value}
+        onChange={select}
+        name="Illness pattern"
+      />
+      <div className="course-rails" aria-hidden="true">
+        {tracks.map(([title, [from, to]]) => (
+          <div key={title}>
+            <span>{title}</span>
+            <div className="course-band">
+              <span style={{ left: from + '%', width: to - from + '%' }} />
+              {value === 0 && title === tracks[1][0] && (
+                <b
+                  style={{
+                    left: view.mood[1] + '%',
+                    width: view.psychosis[1] - view.mood[1] + '%',
+                  }}
+                >
+                  ≥2 weeks
+                </b>
+              )}
+            </div>
+          </div>
+        ))}
+        <div className="course-axis">
+          Schematic course <ArrowRight size={15} />
+        </div>
+      </div>
+      <div className="course-caption" aria-live="polite" aria-atomic="true">
+        <strong>{view.heading}</strong>
+        <p>{view.detail}</p>
+      </div>
+      <Citations refs="dsm Schizoaffective disorder" />
+    </figure>
+  );
+}
+
+const trace = hypnogram();
+const sleepPath = trace
+  .map(({ start, end, y }) => start + ',' + y + ' ' + end + ',' + y)
+  .join(' ');
+
+function SleepChart() {
+  const { data } = useApp();
+  const [index, select] = useFigureSelection(1);
+  const stage = sleepStages[index];
+  const percent = Math.round((100 * sleepMinutes(stage.key)) / sleepMinutes());
+  return (
+    <figure className="illustration panel hypnogram">
+      <figcaption>Illustrative adult hypnogram</figcaption>
+      <span className="sr-only">
+        Five cycles with deep sleep concentrated early in the night, longer
+        periods of REM toward morning and two brief awakenings.
+      </span>
+      <fieldset aria-label="Sleep stage">
+        {sleepStages.map(({ label, key }, i) => (
+          <button
+            key={key}
+            type="button"
+            aria-pressed={i === index}
+            onClick={() => select(i)}
+          >
+            <span>{label}</span>
+          </button>
+        ))}
+        <svg
+          viewBox="0 0 480 220"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          {[0, 120, 240, 360, 480].map((x) => (
+            <line
+              key={x}
+              x1={x}
+              x2={x}
+              y1={10}
+              y2={210}
+              stroke="var(--line)"
+              strokeDasharray="4 4"
+            />
+          ))}
+          <polyline
+            points={sleepPath}
+            stroke="var(--muted)"
+            strokeWidth="2"
+            strokeLinejoin="round"
+            fill="none"
+            vectorEffect="non-scaling-stroke"
+          />
+          {trace
+            .filter((p) => p.key === stage.key)
+            .map(({ start, end, y }) => (
+              <line
+                key={start}
+                x1={start}
+                x2={end}
+                y1={y}
+                y2={y}
+                stroke="var(--accent)"
+                strokeWidth="6"
+                strokeLinecap="round"
+                vectorEffect="non-scaling-stroke"
+              />
+            ))}
+        </svg>
+      </fieldset>
+      <div className="sleep-hours" aria-hidden="true">
+        {[0, 2, 4, 6, 8].map((t) => (
+          <span key={t}>{t} h</span>
+        ))}
+      </div>
+      <div className="course-axis">
+        Hours since lights out <ArrowRight size={15} />
+      </div>
+      <div className="course-caption" aria-live="polite" aria-atomic="true">
+        <strong>
+          {stage.title}
+          {stage.key !== 'awake' && ' · ' + percent + '% of sleep'}
+        </strong>
+        <p>{stage.detail}</p>
+      </div>
+      <Citations refs={data.concepts.get('sleep/architecture/latency')!.refs} />
+    </figure>
+  );
+}
+
 function WithdrawalTimeline() {
   return (
     <figure className="illustration panel">
@@ -684,6 +897,15 @@ function WithdrawalTimeline() {
   );
 }
 export function StudyFigure({ topic }: { topic: string }) {
+  return (
+    <FigureTopic.Provider value={topic}>
+      <Diagram topic={topic} />
+    </FigureTopic.Provider>
+  );
+}
+function Diagram({ topic }: { topic: string }) {
+  if (topic === 'sleep/architecture') return <SleepChart />;
+  if (topic === 'psychosis/schizoaffective') return <PsychosisTimeline />;
   if (Object.hasOwn(doses, topic)) return <DoseGrid guide={doses[topic]} />;
   if (topic === 'ect/placement') return <PlacementChart />;
   if (topic === 'substances/withdrawal') return <WithdrawalTimeline />;
@@ -693,6 +915,7 @@ export function StudyFigure({ topic }: { topic: string }) {
   if (topic === 'psychotherapy/brief') return <Malan />;
   if (topic === 'psychotherapy/restructuring') return <RecordFlow />;
   if (topic === 'research/diagnosis') return <TwoByTwo />;
+  if (topic === 'neuroscience/basal') return <MotorLoops />;
   if (topic === 'neuroscience/memory') return <Papez />;
   if (topic === 'studies/cipriani') return <AntidepressantPlot />;
   if (topic === 'studies/cutlass') return <AntipsychoticPlot />;

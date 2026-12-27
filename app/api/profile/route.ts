@@ -2,8 +2,10 @@ import { getChatGPTUser } from '../../chatgpt-auth';
 import { mutate, read, storage } from '@/db';
 import { Conflict, validPreferences, type Mutation } from '@/lib/study';
 import ids from '../../../.generated/ids.json';
+import articles from '../../../.generated/wiki-ids.json';
 
 const known = new Set(ids);
+const bookmarkable = new Set(articles);
 const response = (data: unknown, status = 200) =>
   Response.json(data, {
     status,
@@ -15,8 +17,12 @@ const response = (data: unknown, status = 200) =>
 function valid(action: Mutation) {
   if (!action || typeof action !== 'object') return false;
   if (action.type === 'prefs') return Boolean(validPreferences(action.prefs));
+  if (action.type === 'save')
+    return (
+      typeof action.saved === 'boolean' &&
+      (known.has(action.id) || bookmarkable.has(action.id))
+    );
   if (!known.has(action.id)) return false;
-  if (action.type === 'save') return typeof action.saved === 'boolean';
   if (action.type === 'hide')
     return (
       action.id.split('/').length === 3 && typeof action.hidden === 'boolean'

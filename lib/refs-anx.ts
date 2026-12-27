@@ -83,6 +83,14 @@ export const extra = {
     group: 'Canadian guidance',
     url: 'https://www.camh.ca/en/health-info/mental-illness-and-addiction-index/caffeine',
   },
+  marvelon24: {
+    short: 'Marvelon 2024',
+    title:
+      'Organon Canada · Marvelon 21 and 28, desogestrel and ethinyl estradiol',
+    group: 'Canadian guidance',
+    url: 'https://www.organon.com/canada-en/wp-content/uploads/sites/5/2021/05/MARVELON-PM_E.pdf',
+    note: 'Canadian product monograph revised 20 November 2024. The caffeine interaction appears in the drug interaction table and patient information.',
+  },
   cpsgender23: {
     short: 'CPS 2023 · Gender care',
     title:

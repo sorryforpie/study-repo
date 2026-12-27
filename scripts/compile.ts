@@ -17,6 +17,7 @@ import {
 import { references, publicationRefs, sources } from '../lib/sources.ts';
 import { citedPages } from '../lib/attribution.ts';
 import { verifyIds } from './ids.ts';
+import { compileWiki } from './wiki.ts';
 const sections = readdirSync('content')
   .filter((f) => f.endsWith('.deck'))
   .map((file) => {
@@ -144,3 +145,4 @@ console.log(
   library.all.length,
   'concepts',
 );
+compileWiki(library);

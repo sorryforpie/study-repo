@@ -6,7 +6,7 @@ import {
 } from '../lib/curriculum.ts';
 import { references, sources } from '../lib/sources.ts';
 import { citedPages } from '../lib/attribution.ts';
-import { verifyIds } from './ids.ts';
+import { verifyIds, verifyArticleIds } from './ids.ts';
 
 const raw = JSON.parse(readFileSync('.generated/editorial.json', 'utf8')) as {
   sections: Section[];
@@ -15,6 +15,23 @@ const raw = JSON.parse(readFileSync('.generated/editorial.json', 'utf8')) as {
 const data = indexContent(raw.sections, raw.shared);
 const strict = process.argv.includes('--strict');
 const unregistered = verifyIds(data.all);
+const unregisteredArticles = verifyArticleIds(
+  JSON.parse(readFileSync('.generated/wiki-ids.json', 'utf8')),
+);
+const chapters: Record<
+  string,
+  {
+    articles: number;
+    topics: number;
+    tables: number;
+    concepts: number;
+    links: number;
+    passages: number;
+    words: number;
+  }
+> = JSON.parse(readFileSync('.generated/wiki-report.json', 'utf8'));
+const wikiTotal = (field: keyof (typeof chapters)[string]) =>
+  Object.values(chapters).reduce((sum, row) => sum + row[field], 0);
 const materials: Record<string, string> = {
   master: 'Four-volume compendium',
   osce: 'Oral examination supplement',
@@ -164,6 +181,10 @@ const report = {
   note: 'Counts measure traceability. Clinical accuracy and individual facts still need editorial review.',
   totals: {
     sections: data.sections.length,
+    articles: wikiTotal('articles'),
+    linkedConcepts: wikiTotal('concepts'),
+    articleTables: wikiTotal('tables'),
+    inlineLinks: wikiTotal('links'),
     headings: data.sections
       .flatMap((s) => s.topics)
       .reduce((n, t) => n + t.groups.length, 0),
@@ -194,6 +215,8 @@ const report = {
   sparse: slim,
   errors,
   unregistered,
+  unregisteredArticles,
+  chapters,
   unlabelled,
   inputs: Object.fromEntries(
     [...inputs].map(([id, ids]) => [
@@ -227,12 +250,21 @@ if (unregistered.length)
     'Unregistered cards. Review and run npm run lock:ids',
     unregistered.length,
   );
+if (unregisteredArticles.length)
+  console.log(
+    'Unregistered articles. Review and run npm run lock:ids',
+    unregisteredArticles.length,
+  );
 for (const message of errors) console.error(message);
 console.log('Details saved in .generated/coverage.json');
 if (
   errors.length ||
   (strict &&
-    (missing.length || broad.length || slim.length || unregistered.length))
+    (missing.length ||
+      broad.length ||
+      slim.length ||
+      unregistered.length ||
+      unregisteredArticles.length))
 )
   process.exitCode = 1;
 if (process.argv.includes('--report') && !process.exitCode) {
@@ -256,12 +288,24 @@ if (process.argv.includes('--report') && !process.exitCode) {
       num(totals.additionalLinks) +
       ' links. Each card retains a single ID and review history.',
     '',
-    '| Section | Topics | Cards first listed here | Unique cards in section |',
-    '| --- | ---: | ---: | ---: |',
+    'The [Wiki](wiki.md) contains ' +
+      num(totals.articles) +
+      ' articles with ' +
+      num(totals.articleTables) +
+      ' tables and ' +
+      num(totals.inlineLinks) +
+      ' inline links. Article bodies cite ' +
+      num(totals.linkedConcepts) +
+      ' distinct primary card IDs. An article review draws on the same decks and contributes no additional cards to the total.',
+    '',
+    '| Section | Wiki articles | Topics | Cards first listed here | Unique cards in section |',
+    '| --- | ---: | ---: | ---: | ---: |',
     ...report.sections.map(
       (s, i) =>
         '| ' +
         data.sections[i].title +
+        ' | ' +
+        num(chapters[s.id].articles) +
         ' | ' +
         num(s.topics) +
         ' | ' +

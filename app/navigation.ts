@@ -3,6 +3,7 @@
 export type Visit = {
   hash: string;
   scroll?: number;
+  articleOrigin?: string;
   filters: Map<string, string>;
 };
 // A result's originating search stays in this tab. Never put a learner's
@@ -10,6 +11,7 @@ export type Visit = {
 type SearchPosition = {
   account: string;
   query: string;
+  wiki: boolean;
   section: string;
   source: string;
   selected: string;
@@ -43,7 +45,13 @@ export function readingHistory(change: (entry: Visit) => void) {
     const previous = visits.get(key ?? history.state?.canprepVisit);
     if (previous && previous.hash === hash) current = previous;
     else {
-      current = { hash, filters: new Map() };
+      // A review launched from an article can return to the exact visit.
+      // Bookmarked review URLs and new tabs have no originating page.
+      const articleOrigin =
+        hash.startsWith('study/wiki/') && current?.hash.startsWith('wiki/')
+          ? current.hash
+          : undefined;
+      current = { hash, articleOrigin, filters: new Map() };
       if (key) visits.set(key, current);
       else {
         try {

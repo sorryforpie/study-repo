@@ -289,6 +289,22 @@ export const extra = {
     'Perinatal mood, anxiety and related disorders',
     '2024 clinical practice guideline published in 2025.',
   ),
+  zurdecision25: {
+    short: 'Health Canada · Zurzuvae 2025',
+    title:
+      'Regulatory Decision Summary for Zurzuvae (zuranolone), 5 December 2025',
+    group: 'Canadian guidance',
+    url: 'https://dhpp.hpfb-dgpsa.ca/review-documents/resource/RDS1770822495415/',
+    note: 'Canadian authorization, pivotal postpartum depression studies and safety review. Control number 290103.',
+  },
+  zur26: {
+    short: 'Zurzuvae 2026',
+    title:
+      'Biogen Canada · Zurzuvae (zuranolone), Canadian product monograph, 26 June 2026',
+    group: 'Canadian guidance',
+    url: 'https://www.biogen.ca/content/dam/corporate/americas/canada/en-ca/medicines/zurzuvae/ZURZUVAE_PM_EN.pdf',
+    note: 'Immediate-release capsules. Control number 306958. The monograph lists authorized strengths. The Drug Product Database distinguishes marketed products.',
+  },
   screen25: canadian(
     12534120,
     'CTFPHC 2025 · Depression',

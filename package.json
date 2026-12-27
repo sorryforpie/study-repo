@@ -19,6 +19,7 @@
     "typecheck": "npm run content && tsc --noEmit",
     "test": "npm run content && node --test tests/*.test.ts",
     "audit:coverage": "npm run content && node scripts/audit.ts",
+    "audit:wiki-search": "npm run content && node scripts/wiki-search.ts",
     "lock:ids": "npm run content && node scripts/ids.ts --write",
     "report": "npm run content && node scripts/audit.ts --strict --report",
     "check": "npm run typecheck && npm run lint && npm test && npm run audit:coverage -- --strict",
